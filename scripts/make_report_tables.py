@@ -47,7 +47,8 @@ def pct(x):
 
 def esc(s: str) -> str:
     rep = {"\\": r"\textbackslash{}", "&": r"\&", "%": r"\%", "$": r"\$", "#": r"\#", "_": r"\_",
-           "{": r"\{", "}": r"\}", "~": r"\textasciitilde{}", "^": r"\textasciicircum{}"}
+           "{": r"\{", "}": r"\}", "~": r"\textasciitilde{}", "^": r"\textasciicircum{}",
+           "'": r"\textquotesingle{}"}  # keep '' from merging into a curly quote
     return "".join(rep.get(c, c) for c in s)
 
 

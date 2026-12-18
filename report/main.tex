@@ -23,7 +23,7 @@
 \begin{document}
 
 \title{Text-to-Triples Knowledge Graph Construction:\\
-From-Scratch Transformer vs.\ Fine-Tuned Small LLM}
+From-Scratch Transformer vs.\ Fine-Tuned LLM}
 
 \author{
 \IEEEauthorblockN{Nguyen Van Bien}
@@ -155,20 +155,22 @@ this format, the parser and the scorer (Fig.~\ref{fig:pipeline}).
 
 \begin{figure}[t]
 \centering
+\resizebox{\linewidth}{!}{%
 \begin{tikzpicture}[font=\scriptsize, node distance=3mm,
   box/.style={draw, rounded corners=2pt, align=center, minimum height=6mm, fill=#1},
   box/.default=white, >=Stealth]
-\node[box=gray!10] (txt) {English text\\(WebNLG+ 2020)};
-\node[box=blue!10, right=6mm of txt, yshift=5mm] (tf) {Transformer\\from scratch};
-\node[box=orange!15, right=6mm of txt, yshift=-5mm] (llm) {Qwen2.5-1.5B\\LoRA SFT (+GRPO)};
-\node[box=gray!10, right=6mm of tf, yshift=-5mm] (lin) {\texttt{s | p | o}\\per line};
-\node[box=green!10, right=4mm of lin] (parse) {parse +\\normalise};
-\node[box=green!10, below=4mm of parse] (eval) {P/R/F1,\\error analysis};
-\node[box=yellow!20, below=4mm of lin] (kg) {merge \&\\de-dup $\to$ KG};
+\node[box=gray!10] (txt) at (0,0) {English\\text};
+\node[box=blue!10, minimum width=20mm] (tf) at (2.05,0.42) {Transformer\\(from scratch)};
+\node[box=orange!15, minimum width=20mm] (llm) at (2.05,-0.42) {Qwen2.5-1.5B\\LoRA SFT + GRPO};
+\node[box=gray!10] (lin) at (4.05,0) {triples\\\texttt{s|p|o}};
+\node[box=green!10] (parse) at (5.55,0) {parse +\\normalise};
+\node[box=green!10, minimum width=17mm] (eval) at (7.5,0.42) {P/R/F1,\\error analysis};
+\node[box=yellow!20, minimum width=17mm] (kg) at (7.5,-0.42) {merge, de-dup\\$\to$ KG};
 \draw[->] (txt.east) -- (tf.west); \draw[->] (txt.east) -- (llm.west);
 \draw[->] (tf.east) -- (lin.west); \draw[->] (llm.east) -- (lin.west);
-\draw[->] (lin) -- (parse); \draw[->] (parse) -- (eval); \draw[->] (parse) |- (kg);
-\end{tikzpicture}
+\draw[->] (lin) -- (parse);
+\draw[->] (parse.east) -- (eval.west); \draw[->] (parse.east) -- (kg.west);
+\end{tikzpicture}}
 \caption{Overall pipeline. Both systems generate the same linearised format and
 are scored by the same code; triples of all texts are merged into one KG.}
 \label{fig:pipeline}
@@ -261,8 +263,8 @@ a 37k vocabulary).
 \draw[->] (dsa)--(dln1); \draw[->] (dln1)--(dca); \draw[->] (dca)--(dln2);
 \draw[->] (dln2)--(dff); \draw[->] (dff)--(dln3); \draw[->] (dln3)--(proj); \draw[->] (proj)--(soft);
 \coordinate (mid) at ($(eln2.east)!0.5!(dca.west)$);
-\draw[->, thick] (eln2.north) -- ++(0,2.5mm) -| (mid |- dca.west) -- (dca.west);
-\node[font=\tiny, rotate=90, anchor=south] at (mid) {memory};
+\draw[->, thick] (eln2.north) -- ++(0,2.5mm) -| node[pos=0.25, above, font=\tiny] {memory}
+  (mid |- dca.west) -- (dca.west);
 \end{tikzpicture}
 \caption{Block diagram of the implemented Transformer encoder--decoder (baseline,
 Post-LN). The improved variant moves normalisation before each sub-layer (RMSNorm),
