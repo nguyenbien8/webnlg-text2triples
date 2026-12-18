@@ -305,7 +305,8 @@ measurements.
 Keeping the size identical (6+6 layers, $d{=}512$, $h{=}8$, $d_{ff}{=}2048$), we
 change five things, each motivated by the small-data, set-output nature of the task:
 \begin{enumerate}
-\item \textbf{Pre-LN + RMSNorm.} $x+\mathrm{Dropout}(F(\mathrm{RMSNorm}(x)))$ with
+\item \textbf{Pre-LN + RMSNorm.} Each sub-layer computes
+$x+\mathrm{Dropout}(F(\mathrm{RMSNorm}(x)))$ with
 $\mathrm{RMSNorm}(x)=g\odot x/\sqrt{\tfrac1d\sum_i x_i^2+\epsilon}$ and a final norm
 after each stack. Pre-LN keeps an identity path through the residual stream, so
 gradients are well-scaled at initialisation and training is far less sensitive to

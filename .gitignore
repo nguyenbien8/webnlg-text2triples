@@ -17,3 +17,4 @@ report_overleaf.zip
 !adapters/**/adapter_model.safetensors
 # assignment statement (not published)
 *.docx
+report_overleaf*.pdf
