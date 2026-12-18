@@ -13,6 +13,25 @@ with two approaches trained on [WebNLG+ 2020 (GEM/web_nlg)](https://huggingface.
 
 Report (IEEE, LaTeX): [report/main.tex](report/main.tex).
 
+## Results (WebNLG+ 2020 test set, 1,779 texts)
+
+Full-triple micro-F1 (subject, predicate and object must all match), single seed (42), Kaggle 2×T4.
+
+| System | Params (trained) | Micro-P | Micro-R | **Micro-F1** | Macro-F1 | Exact-set | Unparsable | Seen / unseen categories F1 |
+|---|---|---|---|---|---|---|---|---|
+| Transformer-base (from scratch), beam 4 | 52.2M | 24.1 | 22.3 | 23.2 | 19.8 | 3.8 | 0.34 | 40.2 / 0.4 |
+| Improved Transformer, beam 4 | 52.9M | 33.5 | 31.8 | 32.6 | 26.4 | 15.2 | 0.22 | 55.2 / 0.8 |
+| Improved + copy + entity substitution, beam 4 | 52.2M | 34.8 | 34.2 | 34.5 | 29.8 | 16.7 | 0.28 | 55.7 / 5.4 |
+| Qwen2.5-1.5B-Instruct zero-shot | 0 | 12.8 | 13.0 | 12.9 | 13.3 | 3.8 | 1.97 | 14.4 / 10.9 |
+| Qwen2.5-1.5B-Instruct 3-shot | 0 | 23.3 | 21.3 | 22.2 | 22.6 | 7.3 | 0.79 | 24.2 / 19.5 |
+| Qwen2.5-1.5B LoRA-SFT | 18.5M | 41.2 | 46.4 | 43.7 | 44.3 | 25.1 | 0.56 | 62.6 / 19.1 |
+| **Qwen2.5-1.5B SFT + GRPO** | 18.5M | **44.6** | **48.7** | **46.6** | **47.0** | **28.2** | 0.51 | **64.5 / 22.9** |
+
+Validation micro-F1 is about 93% for both the improved Transformer and Qwen: validation shares 99% of its triples with
+training, whereas 46% of the test texts come from unseen categories. The difference on test comes from new entities;
+see the report (Sections IV–V) for the analysis. All numbers are produced by `scripts/make_report_tables.py` from
+the files in `results/`. The LoRA adapters are in [adapters/](adapters/).
+
 ## Task format
 
 Input: the text. Output: one triple per line, DBpedia surface forms:

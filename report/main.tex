@@ -370,7 +370,29 @@ WebNLG's unseen categories.
 a system message, a user message containing the instructions (one triple per line,
 \texttt{subject | predicate | object}, DBpedia-style names, output nothing else)
 followed by \texttt{Text: $x$}, and an assistant message containing $y$ followed by
-the end-of-turn token \texttt{<|im\_end|>}.
+the end-of-turn token \texttt{<|im\_end|>} (Fig.~\ref{fig:prompt}). The same prompt is
+used for zero-shot, three-shot (three training pairs as earlier chat turns), SFT and
+GRPO, so the systems differ only in their weights.
+
+\begin{figure}[t]
+\centering
+\fbox{\parbox{0.95\linewidth}{\scriptsize\ttfamily\raggedright
+\textbf{system:} You are an information extraction system that converts English
+text into knowledge-graph triples.\\[2pt]
+\textbf{user:} Extract every fact stated in the text as a knowledge-graph triple.\\
+Rules:\\
+- Write exactly one triple per line in the format: subject | predicate | object\\
+- Use DBpedia-style names: entities with underscores instead of spaces
+(e.g.\ Alan\_Bean), camelCase predicates (e.g.\ birthPlace), literal values in
+double quotes when needed.\\
+- Output only the triples, nothing else.\\[2pt]
+Text: Alan Bean was born in Wheeler, Texas.\\[2pt]
+\textbf{assistant:} Alan\_Bean | birthPlace | Wheeler,\_Texas<|im\_end|>
+}}
+\caption{Prompt template of the Qwen system (ChatML roles in bold; the assistant
+turn is the training target and the only part that receives loss).}
+\label{fig:prompt}
+\end{figure}
 
 \textbf{Loss on the answer only.} Let the token sequence be the concatenation
 $[u;y]$ of prompt $u$ and answer $y$. The SFT loss is
