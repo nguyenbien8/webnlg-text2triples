@@ -19,6 +19,8 @@ import matplotlib.pyplot as plt  # noqa: E402
 plt.rcParams.update({"font.size": 8, "axes.spines.top": False, "axes.spines.right": False})
 C = {"base": "#4C72B0", "improved": "#C44E52", "copy_sub": "#55A868", "train": "#4C72B0", "val": "#DD8452", "f1": "#55A868"}
 
+LBL = {"copy_sub": "copy+subst."}
+
 
 def load(path):
     return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else None
@@ -42,10 +44,10 @@ def transformer(res, out):
     fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.5))
     for k, h in runs.items():
         ep = [e["epoch"] for e in h["epochs"]]
-        axes[0].plot(ep, [e["train_loss"] for e in h["epochs"]], "-", color=C[k], label=f"{k} train")
-        axes[0].plot(ep, [e["val_loss"] for e in h["epochs"]], "--", color=C[k], label=f"{k} val")
+        axes[0].plot(ep, [e["train_loss"] for e in h["epochs"]], "-", color=C[k], label=f"{LBL.get(k,k)} train")
+        axes[0].plot(ep, [e["val_loss"] for e in h["epochs"]], "--", color=C[k], label=f"{LBL.get(k,k)} val")
         f1 = [(e["epoch"], e["val_micro_f1"]) for e in h["epochs"] if "val_micro_f1" in e]
-        axes[1].plot(*zip(*f1), "o-", ms=3, color=C[k], label=k)
+        axes[1].plot(*zip(*f1), "o-", ms=3, color=C[k], label=LBL.get(k, k))
     axes[0].set_xlabel("epoch"); axes[0].set_ylabel("cross-entropy (train: label-smoothed)")
     axes[0].legend(fontsize=6, frameon=False)
     axes[1].set_xlabel("epoch"); axes[1].set_ylabel("validation micro-F1 (greedy)")

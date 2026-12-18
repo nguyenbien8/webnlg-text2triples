@@ -77,7 +77,10 @@ def table_main(res, out):
         colvals = bold_best([r[j] for r in rows], higher=cols[j - 1] != "unparsable_rate")
         for r, v in zip(rows, colvals):
             r[j] = v
-    body = "\n".join(" & ".join(r) + r" \\" + (r" \midrule" if i in (3, 5) else "") for i, r in enumerate(rows))
+    # rules separate: main Transformers | Transformer ablations (\quad rows) | LLM systems
+    abl = [i for i, r in enumerate(rows) if r[0].startswith("\\quad")]
+    cuts = {abl[0] - 1, abl[-1]} if abl else {3}
+    body = "\n".join(" & ".join(r) + r" \\" + (r" \midrule" if i in cuts else "") for i, r in enumerate(rows))
     write(os.path.join(out, "tab_main.tex"), rf"""\begin{{table*}}[t]
 \centering
 \caption{{Test results on WebNLG+ 2020 (1,779 texts). Micro P/R/F1 at the full-triple level (subject, predicate and object must all match, after normalisation), macro F1 over texts, exact-set accuracy, unparsable-output rate (lower is better) and strict micro F1 on raw strings. All numbers in \%.}}

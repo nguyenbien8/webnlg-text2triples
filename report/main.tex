@@ -44,15 +44,11 @@ Vietnam National University, Hanoi, Vietnam}
 We build a Text-to-Triples system that reads an English passage and outputs the set of
 (subject, predicate, object) facts it states; the triples of many passages are
 de-duplicated and merged into a knowledge graph (KG). Two approaches are developed
-in parallel on WebNLG+ 2020. (1) A Transformer encoder--decoder written from scratch
-in PyTorch, following the original base configuration (6+6 layers,
-$d_{\text{model}}{=}512$, 8 heads, $d_{ff}{=}2048$), trained with a byte-level BPE
-tokenizer learnt on the training split only; an improved variant adds Pre-LN with
-RMSNorm, rotary position embeddings, SwiGLU feed-forward layers and
-triple-order permutation augmentation. (2) Qwen2.5-1.5B-Instruct fine-tuned with LoRA
-(supervised fine-tuning with the loss restricted to the answer), followed by
-Group Relative Policy Optimisation (GRPO) whose reward is the triple-level F1.
-On the official test set (1,779 texts, 46\% from categories unseen in training) the
+on WebNLG+ 2020: (1) a Transformer encoder--decoder written from scratch (base
+configuration, 6+6 layers, $d_{\text{model}}{=}512$), improved with Pre-LN/RMSNorm,
+rotary embeddings, SwiGLU, triple-order augmentation and a pointer-generator; (2)
+Qwen2.5-1.5B-Instruct fine-tuned with LoRA (loss on the answer only), followed by
+GRPO with a triple-level F1 reward. On the official test set (1,779 texts, 46\% from categories unseen in training) the
 from-scratch Transformer reaches 23.2\% full-triple micro-F1 (32.6\% with
 architectural improvements and 34.5\% with a pointer-generator trained with
 entity-substitution augmentation), and the fine-tuned LLM reaches 43.7\% (46.6\% after GRPO, +2.9). On the
@@ -103,7 +99,8 @@ ${<}3$B parameters) adapted by supervised fine-tuning (SFT) with LoRA
 Our contributions are: (1) a complete, unit-tested implementation of the original
 Transformer (no \texttt{nn.Transformer}) with greedy and beam decoding;
 (2) improvements for both systems---an architecturally modernised Transformer with
-order-invariant target augmentation, and a GRPO \cite{shao2024deepseekmath}
+order-invariant target augmentation and a pointer-generator trained with
+entity-substitution augmentation, and a GRPO \cite{shao2024deepseekmath}
 reinforcement-learning stage that directly optimises triple F1;
 (3) a full evaluation protocol (micro/macro F1, exact-set accuracy, parse failures,
 breakdowns by triple count, domain, relation and error type) and KG merging;
@@ -192,8 +189,10 @@ embeddings are scaled by $\sqrt{d}$.
 
 \textbf{Positional encoding.} The baseline adds sinusoidal encodings
 \begin{equation}
-PE_{(pos,2i)}=\sin\!\big(pos/10000^{2i/d}\big),\;
-PE_{(pos,2i+1)}=\cos\!\big(pos/10000^{2i/d}\big).
+\begin{aligned}
+PE_{(pos,2i)}&=\sin\!\big(pos/10000^{2i/d}\big),\\
+PE_{(pos,2i+1)}&=\cos\!\big(pos/10000^{2i/d}\big).
+\end{aligned}
 \end{equation}
 
 \textbf{Scaled dot-product and multi-head attention.}
@@ -277,9 +276,11 @@ shifted right ($\langle s\rangle, y_1,\ldots,y_{n-1}$) and the target is
 $y_1,\ldots,y_n,\langle/s\rangle$. We minimise label-smoothed cross-entropy
 \cite{szegedy2016rethinking} over non-pad target tokens,
 \begin{equation}
-\mathcal{L}=-\frac{1}{|\mathcal{T}|}\sum_{t\in\mathcal{T}}\sum_{v}
-\tilde q_t(v)\log p_\theta(v\mid y_{<t},x),\quad
-\tilde q_t=(1-\varepsilon)\mathbb{1}_{y_t}+\tfrac{\varepsilon}{V},
+\begin{aligned}
+\mathcal{L}&=-\frac{1}{|\mathcal{T}|}\sum_{t\in\mathcal{T}}\sum_{v}
+\tilde q_t(v)\log p_\theta(v\mid y_{<t},x),\\
+\tilde q_t&=(1-\varepsilon)\,\mathbb{1}_{y_t}+\varepsilon/V,
+\end{aligned}
 \end{equation}
 $\varepsilon=0.1$, with Adam ($\beta=(0.9,0.98)$, $\epsilon=10^{-9}$
 \cite{kingma2015adam}) and the Noam schedule
@@ -339,8 +340,10 @@ for every element that is not a literal); and (ii) add a pointer-generator
 output layer \cite{see2017pointer}. With $a_{t,i}$ the head-averaged cross-attention
 of the last decoder layer and $h_t$ its output,
 \begin{equation}
-P(w)=p_{\text{gen}}P_{\text{vocab}}(w)+(1-p_{\text{gen}})\!\!\sum_{i:\,x_i=w}\!\!a_{t,i},
-\quad p_{\text{gen}}=\sigma(w_g^\top h_t+b_g),
+\begin{aligned}
+P(w)&=p_{\text{gen}}P_{\text{vocab}}(w)+(1-p_{\text{gen}})\!\!\sum_{i:\,x_i=w}\!\!a_{t,i},\\
+p_{\text{gen}}&=\sigma(w_g^\top h_t+b_g),
+\end{aligned}
 \end{equation}
 so any source token can be produced with probability mass taken directly from
 attention. The model is trained with the negative log of this mixture, and it adds
@@ -716,7 +719,7 @@ Fig.~\ref{fig:kg} shows a fragment around the highest-degree entity.
 \end{figure}
 
 \subsection{Qualitative evaluation}
-Table~\ref{tab:examples} shows real outputs of the four main systems on three test
+Table~\ref{tab:examples} shows real outputs of the five main systems on three test
 texts: a short seen-category text, a text with many overlapping triples, and a text
 from an unseen category. Both LLM systems reproduce all three sets exactly,
 including the Portuguese names and the nickname literal. The from-scratch models show
@@ -725,7 +728,11 @@ attach them to a memorised entity (\texttt{William\_Anders}, \texttt{N.\_R.\_Pog
 Nie Haisheng) and invent a matching date. On an unseen domain (Film) they output
 unrelated training facts (\texttt{Batagor | dishVariation | Siomay}). For the
 SportsTeam text the improved Transformer extracts four of the five facts correctly,
-but it omits the nickname and adds a memorised fact (\texttt{champions}). The LLM
+but it omits the nickname and adds a memorised fact (\texttt{champions}). The copy model with entity substitution shows the
+intermediate behaviour of Section~\ref{sec:exp}. It now reads the entities from the
+text (\texttt{Super\_Capers}, \texttt{Lionsgate}, the date \texttt{1964-10-13}). But it
+copies a truncated span (\texttt{Nie\_Ha}) and still picks wrong relations in the
+unseen Film domain (\texttt{Super\_Capers | subsidiary | Lionsgate}). The LLM
 is not error-free on unseen domains, however. For the asteroid \emph{1147
 Stavropolis} it writes \texttt{1147\_Stavropol} (a known city) in every triple, and
 \emph{Velvet Underground} becomes \texttt{Velvet\_Undertow}. Each such corruption
