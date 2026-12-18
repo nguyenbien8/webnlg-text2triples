@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+outputs/
+*.pt
+*.safetensors
+checkpoints/
+results/*/kg/*.graphml
+report/*.aux
+report/*.log
+report/*.out
+report/*.bbl
+report/*.blg
+report/*.synctex.gz
+report_overleaf.zip
+# keep the two final LoRA adapters (reproducibility), ignore other weights
+!adapters/**/adapter_model.safetensors
+# assignment statement (not published)
+*.docx

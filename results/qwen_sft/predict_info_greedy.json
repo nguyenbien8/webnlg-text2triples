@@ -1,0 +1,59 @@
+{
+  "base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "outputs/qwen_sft/adapter",
+  "few_shot": 0,
+  "results": {
+    "validation_greedy": {
+      "n": 1667,
+      "micro_precision": 0.9219422249539029,
+      "micro_recall": 0.9295600082627556,
+      "micro_f1": 0.9257354453816088,
+      "macro_precision": 0.9247618008865759,
+      "macro_recall": 0.9289956294455395,
+      "macro_f1": 0.9253653118468391,
+      "exact_set_acc": 0.7918416316736653,
+      "unparsable_rate": 0.0,
+      "n_pred": 4881,
+      "n_gold": 4841,
+      "tp": 4500,
+      "strict_micro_f1": 0.9242954124665705,
+      "duplicate_rate": 0.00040958427196395656,
+      "decode_time_s": 232.67309951782227
+    },
+    "test_greedy": {
+      "n": 1779,
+      "micro_precision": 0.4123857548061771,
+      "micro_recall": 0.46408937754921087,
+      "micro_f1": 0.4367125573633709,
+      "macro_precision": 0.4394716254328396,
+      "macro_recall": 0.4496600551406622,
+      "macro_f1": 0.4425672195263506,
+      "exact_set_acc": 0.2507026419336706,
+      "unparsable_rate": 0.005621135469364812,
+      "n_pred": 6346,
+      "n_gold": 5639,
+      "tp": 2617,
+      "strict_micro_f1": 0.41668752607425946,
+      "duplicate_rate": 0.0037676609105180532,
+      "decode_time_s": 342.0822584629059
+    }
+  },
+  "peak_gpu_mem_gb": 3.58,
+  "hardware": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "cpu_count": 4,
+    "cuda_available": true,
+    "cuda": "13.0",
+    "gpus": [
+      {
+        "name": "Tesla T4",
+        "memory_gb": 14.6
+      }
+    ],
+    "transformers": "5.20.2",
+    "peft": "0.21.2"
+  }
+}

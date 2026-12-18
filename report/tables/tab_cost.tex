@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering
+\caption{Model size and compute cost. Train time is wall-clock hours of the training run; decode time is minutes for the 1,779 test texts (beam=4 for Transformers, greedy for Qwen). Best epoch (Transformers) / best GRPO step selected on validation.}
+\label{tab:cost}
+\begin{tabular}{lccccccc}
+\toprule
+Model & Params & Trainable & GPU & Train (h) & Peak mem (GB) & Decode (min) & Best ep./step \\
+\midrule
+Transformer-base & 52.2M & 52.2M & 1$\times$T4 & 1.03 & 6.5 & 0.8 & 40 \\
+Improved Transformer & 52.9M & 52.9M & 1$\times$T4 & 1.11 & 6.4 & 0.8 & 40 \\
+\quad + surface + copy & 52.2M & 52.2M & 1$\times$T4 & 1.14 & 7.1 & 0.8 & 34 \\
+\quad + surface + copy + ent.\ subst. & 52.2M & 52.2M & 1$\times$T4 & 1.90 & 11.5 & 1.0 & 36 \\
+Qwen2.5-1.5B LoRA-SFT & 1.56B & 18.5M & 2$\times$T4 & 2.29 & 8.8 & 5.7 & -- \\
++ GRPO & -- & -- & 1$\times$T4 & 1.08 & 4.5 & 5.7 & 50 \\
+\bottomrule
+\end{tabular}
+\end{table*}

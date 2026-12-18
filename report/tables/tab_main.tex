@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{Test results on WebNLG+ 2020 (1,779 texts). Micro P/R/F1 at the full-triple level (subject, predicate and object must all match, after normalisation), macro F1 over texts, exact-set accuracy, unparsable-output rate (lower is better) and strict micro F1 on raw strings. All numbers in \%.}
+\label{tab:main}
+\begin{tabular}{lccccccc}
+\toprule
+System & Micro-P & Micro-R & Micro-F1 & Macro-F1 & Exact-set & Unparsable$\downarrow$ & Strict-F1 \\
+\midrule
+Transformer-base, greedy & 23.37 & 22.66 & 23.01 & 19.99 & 3.82 & 0.90 & 23.01 \\
+Transformer-base, beam=4 & 24.11 & 22.27 & 23.16 & 19.84 & 3.77 & 0.34 & 23.15 \\
+Improved Transformer, greedy & 31.93 & 31.60 & 31.76 & 26.21 & 14.50 & \textbf{0.17} & 31.76 \\
+Improved Transformer, beam=4 & 33.53 & 31.76 & 32.62 & 26.36 & 15.18 & 0.22 & 32.62 \\ \midrule
+\quad + surface targets, beam=4 & 33.64 & 31.23 & 32.39 & 26.17 & 14.56 & 0.96 & 32.22 \\
+\quad + surface + copy, beam=4 & 33.82 & 31.34 & 32.53 & 26.20 & 15.46 & 1.01 & 32.40 \\ \midrule
+\quad + surface + ent.\ subst., beam=4 & 31.38 & 31.74 & 31.56 & 26.47 & 15.63 & 0.84 & 31.40 \\
+\quad + surface + copy + ent.\ subst., beam=4 & 34.80 & 34.15 & 34.48 & 29.75 & 16.69 & 0.28 & 34.23 \\
+Qwen2.5-1.5B zero-shot & 12.79 & 13.03 & 12.91 & 13.34 & 3.82 & 1.97 & 2.48 \\
+Qwen2.5-1.5B 3-shot & 23.30 & 21.28 & 22.24 & 22.64 & 7.31 & 0.79 & 17.50 \\
+Qwen2.5-1.5B LoRA-SFT & 41.24 & 46.41 & 43.67 & 44.26 & 25.07 & 0.56 & 41.67 \\
+Qwen2.5-1.5B SFT+GRPO & \textbf{44.58} & \textbf{48.73} & \textbf{46.56} & \textbf{47.03} & \textbf{28.16} & 0.51 & \textbf{44.90} \\
+\bottomrule
+\end{tabular}
+\end{table*}

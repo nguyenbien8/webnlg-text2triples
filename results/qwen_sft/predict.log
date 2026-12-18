@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<07:00,  1.25s/it]Loading weights:  43%|████▎     | 147/338 [00:01<00:01, 142.09it/s]Loading weights:  60%|█████▉    | 202/338 [00:01<00:00, 144.25it/s]Loading weights:  71%|███████   | 239/338 [00:02<00:00, 144.31it/s]Loading weights:  79%|███████▉  | 267/338 [00:02<00:00, 138.90it/s]Loading weights:  86%|████████▌ | 291/338 [00:02<00:00, 137.72it/s]Loading weights:  93%|█████████▎| 315/338 [00:02<00:00, 139.04it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 124.84it/s]
+  generated 32/1667
+  generated 352/1667
+  generated 672/1667
+  generated 992/1667
+  generated 1312/1667
+  generated 1632/1667
+[validation/greedy] P=0.9219 R=0.9296 F1=0.9257 | macroF1=0.9254 exact=0.7918 unparsable=0.0000 (233s)
+  generated 32/1779
+  generated 352/1779
+  generated 672/1779
+  generated 992/1779
+  generated 1312/1779
+  generated 1632/1779
+[test/greedy] P=0.4124 R=0.4641 F1=0.4367 | macroF1=0.4426 exact=0.2507 unparsable=0.0056 (342s)

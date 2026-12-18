@@ -1,0 +1,20 @@
+{
+  "predicted": {
+    "n_input_triples": 5746,
+    "n_unique_triples": 4106,
+    "n_entities": 1720,
+    "n_relations": 1604,
+    "dedup_ratio": 0.28541594152453886
+  },
+  "gold": {
+    "n_input_triples": 5639,
+    "n_unique_triples": 770,
+    "n_entities": 718,
+    "n_relations": 220,
+    "dedup_ratio": 0.863450966483419
+  },
+  "kg_precision": 0.05723331709693132,
+  "kg_recall": 0.3051948051948052,
+  "kg_f1": 0.09639048400328139,
+  "figure_center": "mermaid"
+}

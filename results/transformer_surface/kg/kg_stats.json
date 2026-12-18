@@ -1,0 +1,20 @@
+{
+  "predicted": {
+    "n_input_triples": 5235,
+    "n_unique_triples": 1836,
+    "n_entities": 1386,
+    "n_relations": 245,
+    "dedup_ratio": 0.6492836676217766
+  },
+  "gold": {
+    "n_input_triples": 5639,
+    "n_unique_triples": 770,
+    "n_entities": 718,
+    "n_relations": 220,
+    "dedup_ratio": 0.863450966483419
+  },
+  "kg_precision": 0.1503267973856209,
+  "kg_recall": 0.35844155844155845,
+  "kg_f1": 0.21181887950882577,
+  "figure_center": "united states"
+}

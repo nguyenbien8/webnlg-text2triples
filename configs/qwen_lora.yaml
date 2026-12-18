@@ -1,0 +1,31 @@
+# Supervised fine-tuning of Qwen2.5-1.5B-Instruct with LoRA (Kaggle 2x T4 16GB, fp16)
+model_name: Qwen/Qwen2.5-1.5B-Instruct
+seed: 42
+dtype: auto                 # bf16 if supported (A100/L4), else fp16 (T4/P100)
+finetune: lora              # lora | qlora | full
+
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+max_seq_len: 512            # prompt+answer; train p99 is far below (see run_info.json)
+epochs: 2
+lr: 2.0e-4
+per_device_batch_size: 8
+grad_accum: 2               # effective batch = 8 x 2 x n_gpu
+warmup_ratio: 0.03
+scheduler: cosine
+weight_decay: 0.0
+max_grad_norm: 1.0
+gradient_checkpointing: true
+
+logging_steps: 20
+eval_steps: 400
+val_subset: 500             # validation examples used for eval loss / best checkpoint
+triple_shuffle: false
+
+predict_after: true         # only when launched with a single process
+predict_splits: [validation, test]
+predict_batch_size: 32
+max_new_tokens: 320

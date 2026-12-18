@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<03:45,  1.49it/s]Loading weights:  40%|████      | 136/338 [00:00<00:00, 237.45it/s]Loading weights:  63%|██████▎   | 214/338 [00:01<00:00, 248.75it/s]Loading weights:  80%|███████▉  | 269/338 [00:01<00:00, 239.57it/s]Loading weights:  92%|█████████▏| 311/338 [00:01<00:00, 253.57it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 218.47it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  generated 32/1779
+  generated 352/1779
+  generated 672/1779
+  generated 992/1779
+  generated 1312/1779
+  generated 1632/1779
+[test/greedy_3shot] P=0.2330 R=0.2128 F1=0.2224 | macroF1=0.2264 exact=0.0731 unparsable=0.0079 (614s)

@@ -1,0 +1,890 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{amssymb}
+\usepackage{tikz}
+\usetikzlibrary{positioning,fit,arrows.meta,calc,backgrounds}
+\usepackage[hidelinks]{hyperref}
+
+% red marker for numbers that are filled in after the Kaggle runs
+\newcommand{\tbd}[1]{\textcolor{red}{#1}}
+\graphicspath{{figures/}}
+% include a figure if it exists, otherwise a placeholder box (figures are produced by scripts/)
+\newcommand{\safegraphics}[2][]{\IfFileExists{figures/#2}{\includegraphics[#1]{#2}}{\fbox{\parbox{0.9\linewidth}{\centering\vspace{8mm}\textcolor{red}{[#2 -- generated after the Kaggle runs]}\vspace{8mm}}}}}
+
+\begin{document}
+
+\title{Text-to-Triples for Knowledge Graph Construction on WebNLG+ 2020:\\
+A From-Scratch Transformer versus a Fine-Tuned Small LLM}
+
+\author{
+\IEEEauthorblockN{Nguyen Van Bien}
+\IEEEauthorblockA{Student ID: 23021477}
+\and
+\IEEEauthorblockN{Le Tung Duong}
+\IEEEauthorblockA{Student ID: 23021509}
+}
+
+\maketitle
+
+% =====================================================================
+\begin{abstract}
+We build a Text-to-Triples system that reads an English passage and outputs the set of
+(subject, predicate, object) facts it states; the triples of many passages are
+de-duplicated and merged into a knowledge graph (KG). Two approaches are developed
+in parallel on WebNLG+ 2020. (1) A Transformer encoder--decoder written from scratch
+in PyTorch, following the original base configuration (6+6 layers,
+$d_{\text{model}}{=}512$, 8 heads, $d_{ff}{=}2048$), trained with a byte-level BPE
+tokenizer learnt on the training split only; an improved variant adds Pre-LN with
+RMSNorm, rotary position embeddings, SwiGLU feed-forward layers and
+triple-order permutation augmentation. (2) Qwen2.5-1.5B-Instruct fine-tuned with LoRA
+(supervised fine-tuning with the loss restricted to the answer), followed by
+Group Relative Policy Optimisation (GRPO) whose reward is the triple-level F1.
+On the official test set (1,779 texts, 46\% from categories unseen in training) the
+from-scratch Transformer reaches 23.2\% full-triple micro-F1 (32.6\% with
+architectural improvements and 34.5\% with a pointer-generator trained with
+entity-substitution augmentation), and the fine-tuned LLM reaches 43.7\% (46.6\% after GRPO, +2.9). On the
+validation split, which shares its entities with training, the improved Transformer
+and the LLM both score about 93\%. An analysis by number of triples, domain, relation and error type shows that
+the test gap comes from new entities. The from-scratch models recall 87\% of the test
+triples seen in training but almost none of the novel ones, and they replace unknown
+names with memorised ones. The LLM recovers 26\% of the novel triples; its remaining
+errors are mostly near-copies of the names in the text and relations outside the
+training ontology.
+\end{abstract}
+
+\begin{IEEEkeywords}
+knowledge graph construction, relation extraction, Transformer, large language models, LoRA, GRPO, WebNLG
+\end{IEEEkeywords}
+
+% =====================================================================
+\section{Introduction}
+Knowledge graphs (KGs) store facts as directed labelled edges
+$(s,p,o)$ between entities and literal values, and underpin
+search, question answering, recommendation and, more recently, retrieval-augmented
+LLMs \cite{hogan2021knowledge,ji2021survey}. Curating them by hand does not scale, so
+a central problem is to \emph{construct} KGs automatically from text. Given the
+sentence \textit{``Alan Bean, born in Wheeler, Texas, was a test pilot.''} a
+Text-to-Triples system should output
+\texttt{Alan\_Bean | birthPlace | Wheeler,\_Texas} and
+\texttt{Alan\_Bean | occupation | Test\_pilot}.
+
+The task is harder than it looks: (i) a text may express one to seven facts, which
+overlap (several facts share the same subject); (ii) entity names must be
+normalised to KG identifiers (\textit{U.S.}$\to$\texttt{United\_States}); (iii) the
+relation vocabulary is fixed (DBpedia properties), so paraphrases such as
+\textit{``graduated from''} must be mapped to \texttt{almaMater}; (iv) facts are
+often implicit (a nickname in an apposition, a date in parentheses).
+
+We formulate the problem as conditional sequence generation: the model reads the
+text and generates the linearised triple set, one triple per line. This formulation
+handles overlapping triples and literal values naturally and lets us compare two
+families under exactly the same input/output format and evaluation:
+\begin{itemize}
+\item a Transformer encoder--decoder \cite{vaswani2017attention} implemented and
+trained \emph{from scratch}, which isolates what can be learnt from the 35k training
+pairs alone;
+\item a small pre-trained LLM (Qwen2.5-1.5B-Instruct \cite{qwen2025qwen25},
+${<}3$B parameters) adapted by supervised fine-tuning (SFT) with LoRA
+\cite{hu2022lora}.
+\end{itemize}
+Our contributions are: (1) a complete, unit-tested implementation of the original
+Transformer (no \texttt{nn.Transformer}) with greedy and beam decoding;
+(2) improvements for both systems---an architecturally modernised Transformer with
+order-invariant target augmentation, and a GRPO \cite{shao2024deepseekmath}
+reinforcement-learning stage that directly optimises triple F1;
+(3) a full evaluation protocol (micro/macro F1, exact-set accuracy, parse failures,
+breakdowns by triple count, domain, relation and error type) and KG merging;
+(4) an error analysis contrasting learning from scratch with transfer from pre-training.
+
+% =====================================================================
+\section{Related Work}
+\textbf{Pipeline and tagging approaches.} Early KG population relied on Open IE
+\cite{banko2007open} and distant supervision \cite{mintz2009distant}, extracting
+entities first and classifying relations between pairs afterwards, which propagates
+errors. Joint models tag entities and relations together
+\cite{zheng2017joint}; CasRel \cite{wei2020casrel} and TPLinker
+\cite{wang2020tplinker} explicitly target \emph{overlapping} triples that share
+entities---a phenomenon that is pervasive in WebNLG.
+
+\textbf{Generative extraction.} CopyRE \cite{zeng2018copyre} first cast relation
+extraction as sequence-to-sequence generation with a copy mechanism. With
+pre-trained encoder--decoders (BART \cite{lewis2020bart}, T5 \cite{raffel2020t5}),
+REBEL \cite{huguetcabot2021rebel} and GenIE \cite{josifoski2022genie} generate
+linearised triples end-to-end and reach state-of-the-art results; GenIE further
+constrains decoding to valid KG identifiers.
+
+\textbf{WebNLG.} WebNLG \cite{gardent2017webnlg} pairs DBpedia triple sets with
+crowd-sourced verbalisations. The WebNLG+ 2020 challenge
+\cite{castroferreira2020webnlg} added the reverse Text-to-RDF direction; the best
+systems were based on pre-trained seq2seq models and cycle training
+\cite{guo2020cyclegt}. Its official metrics are NER-style partial-match scores, so
+our strict full-triple scores are not directly comparable.
+
+\textbf{Transformers and pre-trained LMs.} The Transformer
+\cite{vaswani2017attention} replaced recurrence by self-attention and became the
+backbone of BERT \cite{devlin2019bert}, BART/T5 and decoder-only LLMs
+\cite{brown2020gpt3}. Later refinements that we adopt include Pre-LN
+\cite{xiong2020preln}, RMSNorm \cite{zhang2019rmsnorm}, rotary embeddings
+\cite{su2024roformer} and gated FFNs \cite{shazeer2020glu}. Parameter-efficient
+fine-tuning (LoRA \cite{hu2022lora}, QLoRA \cite{dettmers2023qlora}) makes
+adapting billion-parameter models affordable, and reinforcement learning
+(PPO \cite{schulman2017ppo,ouyang2022instructgpt}, GRPO
+\cite{shao2024deepseekmath,deepseek2025r1}) can optimise non-differentiable,
+task-specific rewards.
+
+% =====================================================================
+\section{Methodology}
+\subsection{Task formulation and linearisation}
+Let $x$ be a text and $T=\{(s_k,p_k,o_k)\}_{k=1}^{K}$ its gold triple set. We
+linearise $T$ as $y=$ ``$s_1\,|\,p_1\,|\,o_1$\textbackslash n$\ldots$\textbackslash n$s_K\,|\,p_K\,|\,o_K$''
+keeping DBpedia surface forms (\texttt{Alan\_Bean}, camelCase relations, quoted
+literals), and model $p_\theta(y\mid x)=\prod_t p_\theta(y_t\mid y_{<t},x)$.
+Outputs are parsed line by line; a line that does not split into three non-empty
+fields is dropped and the output is flagged \emph{unparsable}. Both systems share
+this format, the parser and the scorer (Fig.~\ref{fig:pipeline}).
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize, node distance=3mm,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=6mm, fill=#1},
+  box/.default=white, >=Stealth]
+\node[box=gray!10] (txt) {English text\\(WebNLG+ 2020)};
+\node[box=blue!10, right=6mm of txt, yshift=5mm] (tf) {Transformer\\from scratch};
+\node[box=orange!15, right=6mm of txt, yshift=-5mm] (llm) {Qwen2.5-1.5B\\LoRA SFT (+GRPO)};
+\node[box=gray!10, right=6mm of tf, yshift=-5mm] (lin) {\texttt{s | p | o}\\per line};
+\node[box=green!10, right=4mm of lin] (parse) {parse +\\normalise};
+\node[box=green!10, below=4mm of parse] (eval) {P/R/F1,\\error analysis};
+\node[box=yellow!20, below=4mm of lin] (kg) {merge \&\\de-dup $\to$ KG};
+\draw[->] (txt.east) -- (tf.west); \draw[->] (txt.east) -- (llm.west);
+\draw[->] (tf.east) -- (lin.west); \draw[->] (llm.east) -- (lin.west);
+\draw[->] (lin) -- (parse); \draw[->] (parse) -- (eval); \draw[->] (parse) |- (kg);
+\end{tikzpicture}
+\caption{Overall pipeline. Both systems generate the same linearised format and
+are scored by the same code; triples of all texts are merged into one KG.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Transformer implemented from scratch}
+Every component below is written explicitly; PyTorch is used only for tensors,
+\texttt{nn.Linear}, autograd and the optimiser (unit tests check that our attention
+matches a reference implementation and that the causal mask prevents any
+information flow from future positions).
+
+\textbf{Tokenizer and embeddings.} A byte-level BPE \cite{sennrich2016bpe} with
+16k merges is trained on training texts and linearised training targets only, and
+is shared by encoder and decoder. Since entity names are largely copied from the
+source, a shared vocabulary lets us tie the encoder embedding, decoder embedding
+and pre-softmax projection $E\in\mathbb{R}^{V\times d}$ as in the original paper;
+embeddings are scaled by $\sqrt{d}$.
+
+\textbf{Positional encoding.} The baseline adds sinusoidal encodings
+\begin{equation}
+PE_{(pos,2i)}=\sin\!\big(pos/10000^{2i/d}\big),\;
+PE_{(pos,2i+1)}=\cos\!\big(pos/10000^{2i/d}\big).
+\end{equation}
+
+\textbf{Scaled dot-product and multi-head attention.}
+\begin{gather}
+\mathrm{Attn}(Q,K,V)=\mathrm{softmax}\!\Big(\frac{QK^\top}{\sqrt{d_k}}+M\Big)V,\\
+\mathrm{MHA}(X,Y)=\mathrm{Concat}(\mathrm{head}_1,\ldots,\mathrm{head}_h)W^O,\\
+\mathrm{head}_i=\mathrm{Attn}(XW_i^Q,\,YW_i^K,\,YW_i^V),
+\end{gather}
+with $h=8$, $d_k=d/h=64$. The additive mask $M$ is $0$ where attention is
+allowed and $-\infty$ otherwise. The \emph{padding mask} removes padded source or
+target keys; the decoder self-attention additionally uses the \emph{causal mask}
+$M_{ij}=-\infty$ for $j>i$, so position $i$ only sees $y_{\le i}$. Encoder
+self-attention uses $X=Y=$ encoder states; decoder \emph{cross-attention} uses
+queries from the decoder and keys/values from the encoder output (memory).
+
+\textbf{Feed-forward, residual and normalisation.}
+$\mathrm{FFN}(x)=\max(0,xW_1+b_1)W_2+b_2$ with $d_{ff}=2048$. Each sub-layer
+$F$ is wrapped by a residual connection \cite{he2016resnet} and layer
+normalisation \cite{ba2016layernorm}: $\mathrm{LN}(x+\mathrm{Dropout}(F(x)))$
+(Post-LN, as in \cite{vaswani2017attention}), where
+$\mathrm{LN}(x)=\gamma\odot(x-\mu)/\sqrt{\sigma^2+\epsilon}+\beta$.
+
+\textbf{Architecture.} The encoder stacks $N{=}6$ layers [self-attention, FFN];
+the decoder stacks $N{=}6$ layers [masked self-attention, cross-attention, FFN],
+followed by the output projection and softmax (Fig.~\ref{fig:arch}). With the
+15.7k tied vocabulary learnt by our BPE the model has 52.2M parameters (52.9M for the improved variant) (the paper's 65M includes
+a 37k vocabulary).
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\tiny, >=Stealth,
+  blk/.style={draw, rounded corners=1.5pt, minimum width=21mm, minimum height=3.6mm, align=center, fill=#1},
+  blk/.default=white, add/.style={draw, circle, inner sep=0.5pt}]
+% encoder
+\node[blk=gray!10] (ein) at (0,0) {source tokens $x$};
+\node[blk=pink!30, above=2mm of ein] (eemb) {Input embedding $\times\sqrt{d}$};
+\node[add, above=1.5mm of eemb] (epe) {$+$};
+\node[left=1mm of epe, align=right] {positional\\encoding};
+\node[blk=orange!20, above=3mm of epe] (esa) {Multi-head self-attention};
+\node[blk=yellow!25, above=1.5mm of esa] (eln1) {Add \& LayerNorm};
+\node[blk=blue!12, above=1.5mm of eln1] (eff) {Feed-forward (ReLU)};
+\node[blk=yellow!25, above=1.5mm of eff] (eln2) {Add \& LayerNorm};
+\begin{scope}[on background layer]
+\node[draw, dashed, rounded corners, fit=(esa)(eln2), inner sep=2mm, fill=gray!4] (encbox) {};
+\end{scope}
+\node[left=0mm of encbox, align=center] {$N{=}6\times$};
+% decoder
+\node[blk=gray!10] (din) at (3.4,0) {$[\langle s\rangle, y_1, \ldots]$ (shifted)};
+\node[blk=pink!30, above=2mm of din] (demb) {Output embedding $\times\sqrt{d}$};
+\node[add, above=1.5mm of demb] (dpe) {$+$};
+\node[blk=orange!20, above=3mm of dpe] (dsa) {Masked multi-head self-attn.};
+\node[blk=yellow!25, above=1.5mm of dsa] (dln1) {Add \& LayerNorm};
+\node[blk=orange!35, above=1.5mm of dln1] (dca) {Cross-attention (enc--dec)};
+\node[blk=yellow!25, above=1.5mm of dca] (dln2) {Add \& LayerNorm};
+\node[blk=blue!12, above=1.5mm of dln2] (dff) {Feed-forward (ReLU)};
+\node[blk=yellow!25, above=1.5mm of dff] (dln3) {Add \& LayerNorm};
+\begin{scope}[on background layer]
+\node[draw, dashed, rounded corners, fit=(dsa)(dln3), inner sep=2mm, fill=gray!4] (decbox) {};
+\end{scope}
+\node[right=0mm of decbox, align=center] {$\times N{=}6$};
+\node[blk=green!15, above=3mm of dln3] (proj) {Linear (tied $E^\top$)};
+\node[blk=green!25, above=1.5mm of proj] (soft) {Softmax $\to p(y_t|y_{<t},x)$};
+\draw[->] (ein)--(eemb); \draw[->] (eemb)--(epe); \draw[->] (epe)--(esa);
+\draw[->] (esa)--(eln1); \draw[->] (eln1)--(eff); \draw[->] (eff)--(eln2);
+\draw[->] (din)--(demb); \draw[->] (demb)--(dpe); \draw[->] (dpe)--(dsa);
+\draw[->] (dsa)--(dln1); \draw[->] (dln1)--(dca); \draw[->] (dca)--(dln2);
+\draw[->] (dln2)--(dff); \draw[->] (dff)--(dln3); \draw[->] (dln3)--(proj); \draw[->] (proj)--(soft);
+\coordinate (mid) at ($(eln2.east)!0.5!(dca.west)$);
+\draw[->, thick] (eln2.north) -- ++(0,2.5mm) -| (mid |- dca.west) -- (dca.west);
+\node[font=\tiny, rotate=90, anchor=south] at (mid) {memory};
+\end{tikzpicture}
+\caption{Block diagram of the implemented Transformer encoder--decoder (baseline,
+Post-LN). The improved variant moves normalisation before each sub-layer (RMSNorm),
+replaces the additive positional encoding by RoPE inside self-attention and the
+ReLU FFN by SwiGLU.}
+\label{fig:arch}
+\end{figure}
+
+\textbf{Training.} With teacher forcing the decoder input is the gold sequence
+shifted right ($\langle s\rangle, y_1,\ldots,y_{n-1}$) and the target is
+$y_1,\ldots,y_n,\langle/s\rangle$. We minimise label-smoothed cross-entropy
+\cite{szegedy2016rethinking} over non-pad target tokens,
+\begin{equation}
+\mathcal{L}=-\frac{1}{|\mathcal{T}|}\sum_{t\in\mathcal{T}}\sum_{v}
+\tilde q_t(v)\log p_\theta(v\mid y_{<t},x),\quad
+\tilde q_t=(1-\varepsilon)\mathbb{1}_{y_t}+\tfrac{\varepsilon}{V},
+\end{equation}
+$\varepsilon=0.1$, with Adam ($\beta=(0.9,0.98)$, $\epsilon=10^{-9}$
+\cite{kingma2015adam}) and the Noam schedule
+$\eta=d^{-0.5}\min(\text{step}^{-0.5},\text{step}\cdot\text{warmup}^{-1.5})$,
+warm-up 4,000 steps, mixed precision and gradient clipping at 1.0.
+
+\textbf{Decoding.} Inference is autoregressive: greedy
+$y_t=\arg\max_v p(v\mid y_{<t},x)$, or beam search (beam 4) ranking finished
+hypotheses by $\log p(Y\mid x)/lp(Y)$ with the GNMT length penalty
+$lp(Y)=((5+|Y|)/6)^{\alpha}$, $\alpha=0.6$ \cite{wu2016gnmt}. Both decoders use
+incremental decoding with a key/value cache: at step $t$ only the new token is
+passed through the decoder, the self-attention keys/values of positions $<t$ are
+reused (so the causal mask becomes implicit) and the encoder keys/values of every
+cross-attention are projected once. A unit test checks that cached and full
+re-computation produce identical outputs; the cache reduces the per-step cost from
+$O(t)$ to $O(1)$ decoder positions and gave a $7\times$ speed-up in our
+measurements.
+
+\subsection{Improved Transformer}
+Keeping the size identical (6+6 layers, $d{=}512$, $h{=}8$, $d_{ff}{=}2048$), we
+change five things, each motivated by the small-data, set-output nature of the task:
+\begin{enumerate}
+\item \textbf{Pre-LN + RMSNorm.} $x+\mathrm{Dropout}(F(\mathrm{RMSNorm}(x)))$ with
+$\mathrm{RMSNorm}(x)=g\odot x/\sqrt{\tfrac1d\sum_i x_i^2+\epsilon}$ and a final norm
+after each stack. Pre-LN keeps an identity path through the residual stream, so
+gradients are well-scaled at initialisation and training is far less sensitive to
+the warm-up \cite{xiong2020preln}.
+\item \textbf{Rotary position embeddings.} Instead of adding $PE$ to the input,
+queries and keys of every self-attention are rotated,
+$\tilde q_m=R_{\Theta,m}q_m$, $\tilde k_n=R_{\Theta,n}k_n$, so that
+$\tilde q_m^\top\tilde k_n=q_m^\top R_{\Theta,n-m}k_n$ depends only on the relative
+offset \cite{su2024roformer}. Triples are local patterns (a relation phrase
+between two entity mentions), for which relative position is the useful signal.
+\item \textbf{SwiGLU FFN.} $\mathrm{FFN}(x)=(\mathrm{Swish}(xW_1)\odot xW_3)W_2$ with
+hidden size $\lceil\tfrac23 d_{ff}\rceil_{64}=1408$, matching the parameter count
+\cite{shazeer2020glu}.
+\item \textbf{Triple-order permutation augmentation.} The target is a \emph{set},
+but cross-entropy penalises any order different from the reference. Each epoch we
+randomly permute the triples of every target. This removes a spurious learning
+signal, multiplies the effective number of targets for multi-triple texts
+($K!$ orderings) and regularises the decoder.
+\item \textbf{Regularisation and schedule.} Dropout 0.2 (35k pairs is small for a
+52M-parameter model) and linear warm-up (2k steps) to $5{\times}10^{-4}$ followed by
+cosine decay, which Pre-LN tolerates.
+\end{enumerate}
+
+\textbf{Copy mechanism and surface-form targets (follow-up).} The analysis in
+Section~\ref{sec:exp} shows that the improved model almost never produces an entity
+that is absent from its training targets. Two causes are structural. First, a
+softmax over a fixed vocabulary can only emit a rare name if the decoder learned
+to generate its sub-words, and only from the target side. Second, the target writes
+\texttt{Alan\_Bean} while the text says ``Alan Bean'', so the byte-level BPE splits
+the two forms differently and nothing is shared between source and target tokens.
+We therefore (i) train on \emph{surface-form} targets, with underscores replaced by
+spaces, and map them back to DBpedia identifiers at inference time (spaces$\to$\_
+for every element that is not a literal); and (ii) add a pointer-generator
+output layer \cite{see2017pointer}. With $a_{t,i}$ the head-averaged cross-attention
+of the last decoder layer and $h_t$ its output,
+\begin{equation}
+P(w)=p_{\text{gen}}P_{\text{vocab}}(w)+(1-p_{\text{gen}})\!\!\sum_{i:\,x_i=w}\!\!a_{t,i},
+\quad p_{\text{gen}}=\sigma(w_g^\top h_t+b_g),
+\end{equation}
+so any source token can be produced with probability mass taken directly from
+attention. The model is trained with the negative log of this mixture, and it adds
+only $d{+}1$ parameters. Greedy decoding, beam search and the KV cache work unchanged
+because both terms are computed from the current step. Finally, (iii)
+\emph{entity-substitution augmentation} replaces, in a random 50\% of the training
+pairs and anew every epoch, each entity whose surface form occurs in the text by a
+random pseudo-name, consistently in source and target. This forces the model to copy
+(Section~\ref{sec:exp} explains why the pointer alone is not enough). The three
+changes are evaluated cumulatively and with/without copying.
+
+\subsection{Pre-trained LLM: Qwen2.5-1.5B-Instruct}
+\textbf{Choice.} Qwen2.5-1.5B-Instruct \cite{qwen2025qwen25} is a decoder-only
+Transformer (28 layers, GQA attention, RoPE, SwiGLU, RMSNorm, 1.54B parameters,
+151k-token BPE vocabulary) pre-trained on 18T tokens and instruction-tuned. It is
+well under the 3B limit, fits a 16\,GB T4 in fp16 for LoRA training, follows
+output-format instructions zero-shot, and its multilingual pre-training covers the
+DBpedia entities (football clubs, Brazilian stadiums, films) that appear in
+WebNLG's unseen categories.
+
+\textbf{Prompt and data format.} Each pair becomes a chat in Qwen's ChatML template:
+a system message, a user message containing the instructions (one triple per line,
+\texttt{subject | predicate | object}, DBpedia-style names, output nothing else)
+followed by \texttt{Text: $x$}, and an assistant message containing $y$ followed by
+the end-of-turn token \texttt{<|im\_end|>}.
+
+\textbf{Loss on the answer only.} Let the token sequence be the concatenation
+$[u;y]$ of prompt $u$ and answer $y$. The SFT loss is
+\begin{equation}
+\mathcal{L}_{\text{SFT}}=-\frac{1}{|y|}\sum_{t=1}^{|y|}\log p_\theta(y_t\mid u,y_{<t}),
+\end{equation}
+implemented by setting the label of every prompt token to $-100$ (ignored).
+
+\textbf{LoRA.} Each frozen projection $W_0\in\mathbb{R}^{d\times k}$
+(q, k, v, o, gate, up, down in all 28 layers) is augmented with a trainable
+low-rank update \cite{hu2022lora},
+\begin{equation}
+h=W_0x+\frac{\alpha}{r}BAx,\quad B\in\mathbb{R}^{d\times r},A\in\mathbb{R}^{r\times k},
+\end{equation}
+$r{=}16$, $\alpha{=}32$, dropout 0.05, $B$ initialised to zero so training starts
+from the pre-trained model. Only 18.5M parameters (1.2\%) are trained;
+adapters are kept in fp32 while the frozen base runs in fp16.
+
+\subsection{LLM improvement: GRPO with a triple-F1 reward}
+SFT maximises the likelihood of one particular linearisation; the evaluation,
+however, rewards the \emph{set} of correct triples and is not differentiable. We
+therefore add a reinforcement-learning stage initialised from the SFT policy
+$\pi_{\text{ref}}$. For each prompt $q$ we sample a group of $G{=}4$ completions
+$o_1..o_G\sim\pi_\theta(\cdot\mid q)$ (temperature 0.9) and compute
+\begin{equation}
+r_i=\mathrm{F1}\big(\mathrm{parse}(o_i),T\big)-0.5\cdot\mathbb{1}[o_i\text{ unparsable}].
+\end{equation}
+GRPO \cite{shao2024deepseekmath} replaces PPO's learned critic by the group
+baseline, $\hat A_i=(r_i-\mathrm{mean}(\mathbf r))/(\mathrm{std}(\mathbf r)+\epsilon)$,
+and maximises
+\begin{equation}
+\mathcal{J}(\theta)=\frac{1}{\sum_i|o_i|}\sum_{i=1}^{G}\sum_{t=1}^{|o_i|}
+\Big[\hat A_i\log\pi_\theta(o_{i,t}\mid q,o_{i,<t})-\beta\,\mathbb{D}_{i,t}\Big],
+\end{equation}
+with the per-token KL estimator $\mathbb{D}=e^{\delta}-\delta-1$,
+$\delta=\log\pi_{\text{ref}}-\log\pi_\theta$, $\beta=0.04$. We perform one
+on-policy update per batch (so the PPO ratio is 1 and clipping is inactive);
+the gradient is then the REINFORCE \cite{williams1992reinforce} estimator with a
+group baseline. Completions with better precision \emph{and} recall than their
+siblings are reinforced; hallucinated or missing triples are penalised in
+proportion to their effect on F1. Groups whose rewards are all equal carry no
+signal and are skipped. Both the policy and the reference are LoRA adapters on the
+same frozen base, so the reference costs no extra memory. The best policy is
+selected by validation micro-F1 (greedy decoding).
+
+\subsection{Design rationale}
+Table~\ref{tab:design} summarises the key design decisions, the alternatives we
+considered and why we chose as we did; choices specific to one model (tokenizer,
+architectural improvements, decoding, checkpoint selection) are justified in the
+subsections above. The experiments supporting them (zero/few-shot vs.\ SFT, SFT
+vs.\ GRPO, baseline vs.\ improved Transformer, greedy vs.\ beam) are reported in
+Section~\ref{sec:exp}.
+
+\begin{table*}[t]
+\centering
+\caption{Design decisions, alternatives and justification.}
+\label{tab:design}
+\scriptsize
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{p{0.15\textwidth}p{0.2\textwidth}p{0.59\textwidth}}
+\toprule
+Decision & Alternatives & Why \\
+\midrule
+Generative seq2seq formulation & NER + pairwise relation classification; tagging (CasRel, TPLinker) & Pipelines propagate entity errors to relations; tagging requires entities to be text spans, but WebNLG objects are often normalised identifiers or literals that do not appear verbatim (\texttt{United\_States} for ``U.S.''). Generation handles overlapping triples, normalisation and literals in one model \cite{zeng2018copyre,huguetcabot2021rebel}, and lets both systems share the same output format. \\
+One triple per line, \texttt{s | p | o} & Special tokens \texttt{<S><P><O>}; JSON & Plain text is natural for an instruction-tuned LLM (no unseen tokens), cheap in tokens (JSON adds braces/quotes/keys), trivially parsable and robust: one malformed line does not invalidate the others. \\
+Qwen2.5-1.5B-Instruct & Flan-T5-large (0.8B), Llama-3.2-1B, Gemma-2-2B & Strongest open model at this size in our budget, Apache-2.0, fits a 16\,GB T4 in fp16 with LoRA; instruction tuning gives a usable zero-shot baseline; Gemma-2 needs bf16 (unavailable on T4) and is larger; Llama-3.2-1B and Flan-T5 are weaker generalists. \\
+LoRA $r$=16 on all linear layers & Full fine-tuning; QLoRA & Full fine-tuning with Adam needs $\approx$16 bytes/param ($\approx$25\,GB) $>$ 16\,GB; QLoRA saves memory but de-quantisation slows training and is unnecessary at 1.5B. Adapting all linear layers (not only $W_q,W_v$) is the recommended setting \cite{dettmers2023qlora}. \\
+Loss on answer tokens only & Loss on the whole sequence & The prompt is identical for all examples; including it wastes gradient on predicting instructions and dilutes the task signal (standard SFT practice \cite{ouyang2022instructgpt}). \\
+Pointer-generator copy + surface-form targets + entity substitution & Larger BPE vocabulary; character-level model; entity dictionary/lexicon & A bigger vocabulary or characters still have to \emph{generate} unseen names token by token from target-side statistics; a lexicon covers only known entities. Copying moves source tokens to the output directly and is the standard fix for out-of-vocabulary names in seq2seq models \cite{see2017pointer,zeng2018copyre}; writing targets in surface form makes source and target share the same sub-words, so copying is possible at all; substituting random pseudo-names (online delexicalisation \cite{gardent2017webnlg}) removes the shortcut of memorising entities, so copying is actually learnt. \\
+GRPO with F1 reward & PPO; DPO; more SFT epochs & PPO needs a value network (another 1.5B model in memory); DPO optimises preferences between fixed pairs rather than the metric; GRPO optimises the verifiable, non-differentiable set-F1 directly with a cheap group baseline \cite{shao2024deepseekmath}. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Knowledge graph merging}
+All predicted triples of the test texts are normalised (underscores$\to$spaces,
+quotes removed, whitespace collapsed, lower-cased), de-duplicated and stored in a
+directed multigraph whose nodes are entities/literals and whose edges are labelled
+by relations, with the number of supporting texts as edge weight. The KG is exported
+as TSV/JSON/GraphML and compared with the gold KG built the same way.
+
+% =====================================================================
+\section{Experiments and Results}\label{sec:exp}
+\subsection{Dataset}
+We use the English part of WebNLG+ 2020 as distributed by GEM
+\cite{gehrmann2021gem} (\url{https://huggingface.co/datasets/GEM/web_nlg}),
+swapping input and output. Train contains one example per
+(triple set, lexicalisation); for validation and test we use the first reference
+text of each triple set (Table~\ref{tab:data}). The test set is deliberately harder:
+3 of its 19 DBpedia categories (Film, MusicalWork, Scientist; 813 texts, 45.7\%)
+never occur in training, and 942 of its 5,639 triples (16.7\%) use a relation that
+never occurs in training---these cannot be produced by a model that only memorises
+the training relation inventory. Fig.~\ref{fig:ntrip} shows the distribution of
+triples per text.
+
+\textbf{Overlap with the training set.} The two evaluation splits differ sharply in
+how much of their content was seen during training: 99.2\% of validation triples
+(and 99.8\% of their entity mentions) occur verbatim in train, against only 36.6\%
+of test triples (41.7\% of entity mentions); only 29.2\% of test texts mention
+exclusively known entities. Validation therefore measures fitting of the training
+distribution, while the test set mostly measures generalisation to new entities and
+relations. The overlap also varies with the number of triples: only 4\% of the
+triples of single-triple test texts occur in train (17\% of their entities), against
+30--40\% for 2--5 triples and 63\% for 7 triples. This composition effect is essential
+to interpret the per-size results below.
+
+\begin{table}[t]
+\centering
+\caption{WebNLG+ 2020 (English) statistics as used in this work.}
+\label{tab:data}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\toprule
+ & Train & Validation & Test \\
+\midrule
+Texts & 35,426 & 1,667 & 1,779 \\
+Triples & 104,799 & 4,841 & 5,639 \\
+Triples / text (1--7) & 2.96 & 2.90 & 3.17 \\
+Words / text & 19.8 & 19.7 & 22.0 \\
+Distinct relations & 372 & 290 & 220 \\
+Categories (unseen) & 16 (0) & 16 (0) & 19 (3) \\
+Texts in unseen categories & 0 & 0 & 813 \\
+Triples with unseen relation & 0 & 0 & 942 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\safegraphics[width=0.85\linewidth]{data_ntriples.pdf}
+\caption{Share of texts by number of gold triples.}
+\label{fig:ntrip}
+\end{figure}
+
+\subsection{Evaluation metrics}
+The primary metrics are \textbf{micro} precision, recall and F1 at the
+\textbf{full-triple} level: a predicted triple is correct only if subject,
+predicate and object all match a gold triple of the same text after normalisation
+(underscores/spaces, quotes, case). Predictions are sets---duplicates count once and
+order is irrelevant. Summing over texts,
+$P=\sum|\hat T\cap T|/\sum|\hat T|$, $R=\sum|\hat T\cap T|/\sum|T|$,
+$F1=2PR/(P+R)$. We also report \textbf{macro} F1 (average of per-text F1),
+\textbf{exact-set accuracy} ($\hat T=T$), the \textbf{unparsable} rate,
+strict micro-F1 on raw strings, and breakdowns by number of gold triples
+(1, 2, $\ge$3), by category, seen/unseen and by relation.
+
+\subsection{Experimental setup}
+All runs use seed 42 on Kaggle (2$\times$NVIDIA Tesla T4 16\,GB, 4 vCPUs,
+Python 3.13, PyTorch 2.11 with CUDA 13.0, Transformers 5.20, PEFT 0.21). The T4 has
+no native bf16 support, so all GPU computation uses fp16 mixed precision (emulated
+bf16 was measured to be $6\times$ slower). The two Transformers are trained
+concurrently, one per GPU; Qwen SFT uses both GPUs with DDP and GRPO one GPU.
+Table~\ref{tab:hparams} lists the hyper-parameters. For the from-scratch models the
+checkpoint with the best validation micro-F1 (greedy decoding of the whole
+validation set every 2 epochs; early stopping after 5 evaluations without
+improvement) is kept; for SFT the checkpoint with the lowest validation loss on 500
+held-out validation examples; for GRPO the best validation micro-F1 on 300 examples.
+Maximum lengths were chosen from training statistics so that nothing is truncated:
+with the learnt BPE (15,655 tokens) training sources have p99 = 56 and max = 84
+tokens and linearised targets p99 = 90 and max = 137 tokens, well below the limits of
+192 and 256. For Qwen, prompt+answer sequences have p99 = 306 and max = 358 tokens
+(limit 512).
+
+\begin{table}[t]
+\centering
+\caption{Hyper-parameters.}
+\label{tab:hparams}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lll}
+\toprule
+ & Transformer base / improved & Qwen2.5-1.5B \\
+\midrule
+Layers, $d$, heads, $d_{ff}$ & 6+6, 512, 8, 2048 & 28, 1536, 12 (2 KV), 8960 \\
+Norm / position / FFN & Post-LN / sinus. / ReLU & \multirow{2}{*}{(pre-trained)} \\
+ & Pre-RMSNorm / RoPE / SwiGLU & \\
+Tokenizer & BPE 16k, train only & Qwen BPE 151k \\
+Max length & src 192, tgt 256 & seq 512, new 320 \\
+Fine-tuning & -- & LoRA $r$=16, $\alpha$=32, all linear \\
+Optimiser & Adam (0.9, 0.98) & AdamW \\
+LR schedule & Noam, warm-up 4k / & $2{\times}10^{-4}$, cosine, 3\% warm-up \\
+ & cosine $5{\times}10^{-4}$, warm-up 2k & GRPO: $2{\times}10^{-5}$ const. \\
+Batch size & 64 texts & $8\times2$ accum.$\times2$ GPUs = 32 \\
+Epochs / steps & $\le$40, early stop & 2 epochs; GRPO 300 steps \\
+Dropout, label smooth. & 0.1 / 0.2, 0.1 & LoRA dropout 0.05 \\
+Precision & fp16 AMP & fp16 (base), fp32 adapters \\
+Decoding & greedy, beam 4 ($\alpha$=0.6) & greedy \\
+GRPO & -- & $G$=4, 8 prompts/step, $T$=0.9, $\beta$=0.04 \\
+Seed & 42 & 42 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\input{tables/tab_cost.tex}
+
+\subsection{Results}
+Table~\ref{tab:main} reports test results for all systems; Table~\ref{tab:cost}
+gives parameter counts, run time and GPU cost; Fig.~\ref{fig:loss_tf} and
+Fig.~\ref{fig:loss_llm} show the training curves.
+
+\input{tables/tab_main.tex}
+
+\begin{figure*}[t]
+\centering
+\safegraphics[width=0.8\textwidth]{loss_transformer.pdf}
+\caption{From-scratch Transformers (baseline, improved, and improved with copy +
+entity substitution): training (label-smoothed) and validation cross-entropy per
+epoch (left) and validation micro-F1 with greedy decoding (right).}
+\label{fig:loss_tf}
+\end{figure*}
+
+\begin{figure}[t]
+\centering
+\safegraphics[width=\linewidth]{loss_qwen_sft.pdf}\\[1mm]
+\safegraphics[width=\linewidth]{grpo_reward.pdf}
+\caption{Top: Qwen2.5-1.5B LoRA-SFT loss on answer tokens (train, smoothed) and
+validation. Bottom: GRPO mean reward and sampled F1 per step, and validation F1.}
+\label{fig:loss_llm}
+\end{figure}
+
+\textbf{From-scratch Transformer.} Both models train for the full 40 epochs (about
+1.1\,h each on one T4); the best validation F1 is reached at the last evaluation,
+so early stopping never triggers. The baseline reaches 77.0\% validation micro-F1 but
+its curve shows the typical Post-LN behaviour: a plateau around 49\% between epochs
+4 and 8 while the learning rate is still warming up, and a noisy validation loss
+(minimum 0.187 at epoch 33) that no longer tracks F1. The improved variant learns
+much faster (86.0\% F1 at epoch 10 vs.\ 58.5\%), its validation loss decreases
+monotonically to 0.170, and it ends at \textbf{93.4\%} validation F1 (+16.4) and
+77.7\% exact-set accuracy (vs.\ 32.2\%). The training loss stays around 1.35
+because it includes label smoothing over a 15.7k vocabulary. On the test set the
+ranking is the same but the absolute level collapses: 32.6\% vs.\ 23.2\% micro-F1
+with beam search. Beam search helps the improved model (+0.9 F1, +0.7 exact-set over
+greedy) more than the baseline (+0.2). With the key/value cache, decoding the 1,779
+test texts takes 12\,s greedily and 47\,s with beam 4.
+
+The val--test gap is explained by Table~\ref{tab:generalization}: on gold triples
+that occur in train, the improved model recalls 86.6\% (baseline 60.8\%), but on
+novel triples its recall is 0.06\% (baseline 0.0\%). Its micro-F1 is 88.5\% on test
+texts whose entities are all known and 0.6\% on texts with a new entity. A model
+trained from scratch on 35k pairs thus learns to \emph{recognise and reproduce} the
+facts of its training KG very well---the architectural improvements raise this
+ability substantially---but it does not learn to \emph{copy} unseen entity names
+from the input into the output.
+
+\textbf{Copy ablation.} Surface-form targets alone leave the scores unchanged (32.4\%
+test F1, 93.4\% validation F1). Adding the pointer-generator gives 32.5\% test F1 and
+the best exact-set accuracy among the from-scratch models (15.5\%), but recall on
+novel triples stays at 0.06\%. The mechanism is used, but not for new entities. The
+share of false positives that are verbatim training triples drops from 53\% to 23\%,
+and hallucinated FPs fall from 3,049 to 2,664. The copied fragments, however, are
+usually incomplete (e.g.\ \texttt{V.\_P.\_al.}). This is not an upper-bound problem:
+46.5\% of the novel test triples have a relation seen in training \emph{and} a subject
+and object that occur verbatim in the text, so they could in principle be produced by
+copying. The cause is the training signal. Every training entity recurs many times
+(99.8\% of validation entity mentions are seen in train), so generating a memorised
+name is always at least as cheap as copying it, and $p_{\text{gen}}$ has no incentive
+to move away from the vocabulary. We therefore add \emph{entity-substitution
+augmentation}: in 50\% of the training pairs, every entity whose surface form occurs
+in the text is replaced, consistently in the text and in the triples, by a random
+pronounceable pseudo-name (``Ciwori Pujugi''). This is an online form of the
+delexicalisation used by the original WebNLG baselines \cite{gardent2017webnlg}. A
+substituted name can only be produced by reading it from the input.
+The two ingredients work only together. Substitution without
+the pointer gives 31.6\% test F1 (\textminus1.0): the model sees pseudo-names but has no
+mechanism to emit them, so it learns to generate pseudo-name-like strings even for real entities
+(\texttt{Buruginat | city | Dijon} for the University of Burgundy). The same
+augmentation \emph{with} the pointer gives the best from-scratch result:
+\textbf{34.5\%} test micro-F1 (+1.9 over the improved Transformer), 29.8\% macro-F1
+(+3.4) and 16.7\% exact-set accuracy (+1.5). Validation F1 drops slightly
+(92.1 vs.\ 93.4\%), as expected when half of the training pairs no longer reward
+recalling memorised entities. Recall on novel triples
+rises from 0.06\% to 4.7\%, and F1 on texts with a new entity from 0.6\% to 5.1\%
+(Table~\ref{tab:generalization}). Hallucinated FPs fall by 47\% (3,049$\rightarrow$1,618),
+and only 3.4\% of the FPs are training triples (52.6\% before). The error profile
+moves towards that of the LLM, with fewer ungrounded and more grounded (spurious,
+near-miss) errors (Table~\ref{tab:errors}). In the unseen Scientist category F1 rises
+from 1.8\% to 17.4\%. Where the improved model answered
+``\emph{Darinka Dentcheva} is known for stochastic programming \ldots{} her alma mater
+is Humboldt University'' with
+\texttt{14th\_New\_Jersey\_Volunteer\_Infantry\_Monument | state | New\_Jersey}, the
+copy model now outputs \texttt{Darinka\_Dentcheva | almaMater | Humboldt\_University}
+and \texttt{Darinka\_Dentcheva | residence | New\_Jersey}. The remaining gap to the LLM
+(4.7 vs.\ 25.8\% novel recall) has three causes. Relations of unseen domains are not
+in the training targets. Many gold identifiers are not written in the text. And the
+pointer still copies partial spans (\texttt{Darinka\_Dentcheva | discoverer |
+Darinka}).
+
+\input{tables/tab_generalization.tex}
+
+\textbf{Fine-tuned LLM.} Zero-shot, Qwen produces well-formed lines (2.0\%
+unparsable) but invents its own relation names (\texttt{inhabitantOf},
+\texttt{currencyUsedForDessert}, \texttt{architect\_of}) and writes plain names,
+so only 12.9\% micro-F1 survives normalised matching (2.5\% strict). Three
+demonstrations raise this to 22.2\%: the model imitates the DBpedia style
+(\texttt{Alan\_B.\_Miller\_Hall | architect | \ldots}), but its relation inventory is
+still guessed. LoRA-SFT (2 epochs, 4.6 GPU-hours) reaches 43.7\% micro-F1, 25.1\%
+exact-set accuracy and 0.56\% unparsable outputs. Its validation F1 is on par with that of
+the improved Transformer (92.6 vs.\ 93.4\%), but on the test set it is 11 points
+better. GRPO starts
+from the SFT adapter and runs 300 steps (1.1 GPU-hours); the adapter selected on
+validation (step 50) raises test micro-F1 to \textbf{46.6\%} (+2.9). Both precision
+(+3.3) and recall (+2.3) improve, exact-set accuracy rises from 25.1 to 28.2\%, and the
+gain is largest on unseen categories (19.1$\rightarrow$22.9\%). The training signal is
+sparse: the SFT policy already scores 0.95 F1 on its own training prompts, so in 72\%
+of the groups all four samples receive the same reward and contribute no gradient
+(Fig.~\ref{fig:loss_llm}). Validation F1 changes by less than one point during RL
+(92.7$\rightarrow$93.4\%), so the test gain should be read with the single-seed
+caveat. It is, however, broad: GRPO improves 18 of the 24 subsets of
+Table~\ref{tab:breakdown}, and none of the six decreases exceeds 1.5 points.
+
+\textbf{Comparison.} The best LLM outperforms the improved Transformer by 14.0 F1
+overall (46.6 vs.\ 32.6), and the best from-scratch variant (copy + substitution) by 12.1. The gap is 9.2 points on seen categories (64.5 vs.\
+55.2) and 22.1 points on unseen categories (22.9 vs.\ 0.8; Table~\ref{tab:breakdown}).
+On several seen domains the from-scratch model is as good as or better than the LLM
+(Building 93.2 vs.\ 79.2, Food 90.7 vs.\ 89.0, Monument 95.0 vs.\ 93.7, Company 93.8
+vs.\ 93.1). When entities and relations are known, a 53M-parameter model trained
+for one hour is competitive with a 1.5B LLM. The advantage of pre-training appears
+only once the input leaves the training distribution.
+
+\input{tables/tab_breakdown.tex}
+\input{tables/tab_predicates.tex}
+
+\subsection{Knowledge graph}
+Table~\ref{tab:kg} summarises the KG obtained by merging the predictions of all
+1,779 test texts. WebNLG builds its texts from overlapping subsets of the same
+DBpedia subgraphs: the 5,639 gold triple mentions contain only 770 distinct triples
+(86\% duplicates). De-duplication removes 62\% of the Qwen-GRPO predictions
+(6,164$\rightarrow$2,328) and 65\% of those of the improved Transformer. KG recall is
+much higher than text-level recall (65.2\% vs.\ 48.7\% for Qwen-GRPO), because a fact
+needs to be extracted correctly from only one of the texts that mention it. KG
+precision is much lower (21.6\%), because every erroneous variant (a misspelt name, a
+different relation) becomes a separate node or edge. The predicted KG therefore has
+1.8$\times$ as many entities and 2.0$\times$ as many relations as the gold KG. KG-level
+F1 ranks the systems in the same order as text-level F1 (Table~\ref{tab:kg}). This
+fragmentation is the main obstacle to using the merged graph directly: entity
+linking or canonicalisation before merging would remove most of it.
+Fig.~\ref{fig:kg} shows a fragment around the highest-degree entity.
+
+\input{tables/tab_kg.tex}
+
+\begin{figure}[t]
+\centering
+\safegraphics[width=\linewidth]{kg_qwen_grpo.png}
+\caption{Fragment of the KG built from Qwen-GRPO predictions on the test set
+(ego-graph of the highest-degree node).}
+\label{fig:kg}
+\end{figure}
+
+\subsection{Qualitative evaluation}
+Table~\ref{tab:examples} shows real outputs of the four main systems on three test
+texts: a short seen-category text, a text with many overlapping triples, and a text
+from an unseen category. Both LLM systems reproduce all three sets exactly,
+including the Portuguese names and the nickname literal. The from-scratch models show
+the two typical failures. When the subject is new, they keep the relations but
+attach them to a memorised entity (\texttt{William\_Anders}, \texttt{N.\_R.\_Pogson} for
+Nie Haisheng) and invent a matching date. On an unseen domain (Film) they output
+unrelated training facts (\texttt{Batagor | dishVariation | Siomay}). For the
+SportsTeam text the improved Transformer extracts four of the five facts correctly,
+but it omits the nickname and adds a memorised fact (\texttt{champions}). The LLM
+is not error-free on unseen domains, however. For the asteroid \emph{1147
+Stavropolis} it writes \texttt{1147\_Stavropol} (a known city) in every triple, and
+\emph{Velvet Underground} becomes \texttt{Velvet\_Undertow}. Each such corruption
+turns every triple of the text into an FP.
+
+\input{tables/tab_examples.tex}
+
+% =====================================================================
+\section{Discussion and Error Analysis}
+Table~\ref{tab:errors} classifies every false positive (FP) by its relation to the
+gold set---wrong relation (same subject and object), wrong subject/object (two of
+three elements correct), inverted direction, hallucination (subject or object not
+grounded in the text) or spurious (grounded but not annotated)---and every false
+negative (FN) as a near miss (a 1-element-off prediction exists) or missing.
+
+\input{tables/tab_errors.tex}
+
+\textbf{Single vs.\ multiple triples.} Contrary to the usual expectation, micro-F1
+does \emph{not} decrease with the number of facts. In distribution (validation) the
+improved Transformer scores 87.9 / 92.8 / 94.1\% micro-F1 for $K{=}1$ / 2 /
+$\ge$3, while exact-set accuracy falls from 87.1 to 83.1 and 71.9\%: one error
+suffices to miss a whole set, and the chance of at least one error grows with $K$.
+On the test set the same model scores 3.7 / 26.6 / 36.3\% (baseline 2.1 / 19.2 /
+26.0). The LLMs depend less on $K$ (Qwen-GRPO: 38.9 / 48.4 / 46.9\%), but single-fact
+texts are still their hardest subset. The
+reason is the composition of the test split, not the difficulty of long texts. Only
+4\% of the gold triples of single-triple test texts occur in the training data,
+against 30\% for $K{=}2$ and 32--63\% for $K\ge3$. Single-fact test texts mostly
+describe new entities, which the from-scratch model cannot produce (see
+\emph{Hallucination}). Longer texts aggregate facts in relative clauses and refer
+back to entities with pronouns (``He graduated\ldots''), but in WebNLG they also
+repeat a known subject (a star-shaped set), which gives more anchors to recognise.
+
+\textbf{Overlapping relations.} In WebNLG most multi-triple texts are star-shaped
+(one subject with several properties) or chains (\texttt{club | ground | stadium},
+\texttt{stadium | location | city}). A generative decoder handles overlap natively,
+since an entity may be emitted any number of times. Direction errors are
+practically absent (2 \emph{inverted} FPs on validation, none on test): DBpedia
+relations have a canonical direction that the decoder learns. The attachment errors
+that remain are \emph{wrong subject} errors in chains and star sets (65 on
+validation, 157 on test for the improved model), e.g.\ \texttt{Atlantic\_City} instead
+of \texttt{Atlantic\_County} as the subject of \texttt{country}.
+
+\textbf{Entity and relation errors.} \emph{Wrong relation} errors are rare (10 FPs
+on test, 28 on validation for the improved model): when the subject and object are
+right, the relation is almost always right as well. In distribution the most
+frequent FP type is \emph{wrong object} (94 of 291 validation FPs). Three patterns
+dominate: (i) the wrong level of granularity (\texttt{birthPlace} \texttt{Iraq}
+instead of \texttt{Baghdad}, \texttt{Tampere,\_Finland} instead of
+\texttt{Finland}); (ii) a different entity of the same type that occurs in the same
+training subgraph (\texttt{leader} \texttt{Michel\_Temer} instead of
+\texttt{Cármen\_Lúcia}, \texttt{cuttlefish} instead of \texttt{squid}); and (iii)
+numeric literals (\texttt{16.16} instead of \texttt{16.86} km/s, elevation
+\texttt{48.0} instead of \texttt{13.0}). Pattern (ii) shows that the model partly
+\emph{memorises} the training KG instead of reading the value from the text.
+Normalisation by itself matters little: strict and normalised F1 differ by less
+than 0.1 points for the from-scratch models (Table~\ref{tab:main}).
+
+\textbf{Hallucination.} Hallucination dominates on the test set: 3,049 of the 3,550
+FPs of the improved Transformer (86\%) and 3,688 of 3,953 for the baseline (93\%)
+contain a subject or object that is not grounded in the text. It is a direct
+consequence of the generalisation failure in Table~\ref{tab:generalization}. 53\%
+of the improved model's FPs (81\% for the baseline) are triples copied verbatim
+from the training set, and 68\% of all its predictions are training triples. When
+the text mentions an unknown entity, the decoder replaces it with a known one: for
+example, a test text about \emph{Bootleg Series Volume 1: The Quine Tapes} receives
+the subject \texttt{Elliot\_See}, and one about \texttt{Ciudad\_Ayala} receives
+\texttt{Bionico}. The improved model's lower copy rate (53\% vs.\ 81\%) shows that
+it relies more on the input, but without a mechanism to move unseen strings into
+the output it still cannot express new entities. This motivates the copy ablation
+(Section~\ref{sec:exp}). The LLM hallucinates far less: ungrounded entities account
+for 586 of 3,416 FPs after GRPO (17\%), down from 831 after SFT, and only 3\% of its
+FPs are copies of training triples. Its characteristic error is instead a
+\emph{near-copy}: 23\% of Qwen-GRPO's FPs contain an entity string that is at least
+80\% similar to, but not equal to, a gold entity (1.4\% for the improved Transformer).
+These are spelling corruptions pulled towards more frequent names
+(\texttt{Stavropolis}$\rightarrow$\texttt{Stavropol}), formatting variants
+(spacing and punctuation of initials, units appended to numbers) and partial names
+(\texttt{The\_Quine\_Tapes} for \texttt{Bootleg\_Series\_Volume\_1:\_The\_Quine\_Tapes}).
+The last kind is partly an annotation artefact: the gold uses DBpedia identifiers
+that do not occur in the text. A further source is \emph{spurious} triples (1,302
+FPs): grounded in the text but absent from the reference. Many are reasonable facts
+that the annotation omits, or that use a neighbouring relation.
+
+\textbf{Missing triples.} In distribution, false negatives are split between near
+misses (185 of 347 validation FNs of the improved model, so a prediction differs from
+the gold triple in one element) and triples that are entirely missing (162). On the
+test set 94\% of the FNs (3,630 of 3,848) have no near-miss prediction: the model
+does not extract a wrong version of a novel fact; it does not extract the fact at all.
+Recall on novel triples is therefore the main lever for improvement. The LLMs
+show the opposite profile: their recall exceeds their precision (48.7 vs.\ 44.6\%), and
+only 1,400 of 2,891 FNs are completely missing; the others are near misses. GRPO reduces
+completely missing triples by 9\% (1,546$\rightarrow$1,400) and over-generation from
+29.2\% to 24.6\%, because the F1 reward penalises extra and missing triples
+symmetrically, unlike token-level likelihood.
+
+\textbf{Format errors.} Format is the easiest part of the task. Every trained
+system produces parsable output for at least 99\% of the texts: 0.17--1.0\% of the
+outputs are unparsable for the Transformers, 0.56\% for Qwen-SFT and 0.51\% after
+GRPO. The rare failures share two patterns: a line with two or four fields instead of
+three (a qualifier appended as an extra field, e.g.\
+\texttt{Nord | album | "\ldots" | label | \ldots}, or a predicate without an object),
+and a last line truncated by the length limit. The parser drops only the malformed
+line, so the other triples of such an output are still scored. Zero-shot Qwen has
+the highest rate (2.0\%), and three examples reduce it to 0.8\%. Its main problem,
+however, is not the syntax but the schema: it uses free-form relation names and plain
+entity names, which are syntactically valid but rarely match the references (strict
+F1 2.5\%). The output format is therefore learnt from a handful of examples; the
+DBpedia schema requires fine-tuning.
+
+\textbf{From scratch vs.\ pre-trained.} In distribution the two approaches are
+equivalent: 93.4\% (improved Transformer) vs.\ 92.6--93.3\% (Qwen) validation
+micro-F1, 88.5\% vs.\ 87.5\% F1 on test texts whose entities are all known, and 86.6\%
+vs.\ 88.5\% recall of test triples seen in training. Out of distribution they differ
+completely: 0.06\% vs.\ 25.8\% recall of novel triples, and 0.6\% vs.\ 24.5\% F1 on
+texts with a new entity (Table~\ref{tab:generalization}). The from-scratch model sees
+only 35k short texts: it must learn English syntax, the
+entity inventory and the relation inventory at once, which it can do for the 16 seen
+domains but not for unseen ones (unseen relations are impossible to generate; unseen
+entities must be copied through sub-words it rarely saw). The LLM brings (i)
+robust language understanding, (ii) world knowledge about entity types and names,
+and (iii) strong copying behaviour, so SFT mostly teaches the output schema and the
+DBpedia relation vocabulary. The price is $\sim$30$\times$ more parameters, slower
+decoding (Table~\ref{tab:cost}) and the risk of knowledge-based hallucinations.
+Neither system can produce the 16.7\% of test triples whose relation never occurs in
+training, which bounds recall unless relation names are generalised from text
+(e.g.\ constrained decoding over an ontology \cite{josifoski2022genie}).
+
+\textbf{Limitations.} Every configuration was trained once (seed 42) because of the
+free Kaggle GPU budget. We therefore interpret only differences of more than about one
+F1 point; the ablations that differ by 0.1--0.2 points (surface targets, copy
+without substitution) are treated as ``no effect''. The validation split is drawn from
+the training distribution (99\% of its triples occur in train), so selecting
+checkpoints on validation does not reward generalisation to new entities, and no
+unbiased held-out split with unseen entities is available. Full-triple exact match
+underestimates semantically correct outputs. Validation and test use only the first
+reference text. GRPO was run for a limited number of steps.
+
+% =====================================================================
+\section{Conclusion}
+We built two Text-to-Triples systems for KG construction on WebNLG+ 2020 under the
+same linearised format and a strict full-triple evaluation. A Transformer
+encoder--decoder implemented from scratch reaches 23.2\% test micro-F1 (77.0\% on
+validation), improved to 32.6\% (93.4\%) by Pre-LN/RMSNorm, RoPE, SwiGLU and
+order-permutation augmentation. The large gap between validation and test comes from
+entities and facts that are absent from training: the from-scratch models recall
+87\% of seen test triples but almost none of the novel ones. A pointer-generator
+alone does not change this; combined with entity-substitution augmentation it raises
+test F1 to 34.5\% and novel-triple recall from 0.06\% to 4.7\%. A
+LoRA-fine-tuned Qwen2.5-1.5B-Instruct reaches 43.7\% (12.9\% zero-shot, 22.2\%
+three-shot), and GRPO with a triple-F1 reward brings it to 46.6\% at a cost of only
+1.1 GPU-hours. In distribution the two approaches perform alike. Pre-training matters
+on unseen domains (22.9\% vs.\ 0.8\% F1), where the LLM recovers a quarter of the
+novel facts and the from-scratch model almost none. Merging the predictions into a
+KG removes about 60\% duplicates and raises recall to 65\%, but name variants
+fragment the graph. Future work: span-level copying for complete
+entity names, ontology-constrained decoding to rule out invalid relations, a
+pointer-style or constrained decoding for the LLM to prevent near-copy corruptions, entity linking to canonical identifiers before merging, and
+longer RL training with partial-match rewards.
+
+\section*{Code Availability}
+Code, configurations, Kaggle notebooks, training logs and predictions:
+\url{https://github.com/nguyenbien8/webnlg-text2triples}.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

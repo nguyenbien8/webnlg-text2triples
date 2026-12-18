@@ -1,0 +1,39 @@
+\begin{table}[t]
+\centering
+\caption{Test micro-F1 (\%) by number of gold triples per text, by seen/unseen category and by DBpedia category (domain); $^\dagger$ = category unseen in training. Number of texts in parentheses.}
+\label{tab:breakdown}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccc}
+\toprule
+Subset & TF-base & TF-impr. & TF-copy+sub. & Qwen-SFT & Qwen-GRPO \\
+\midrule
+1 triple (369) & 2.05 & 3.75 & 9.09 & 35.40 & \textbf{38.85} \\
+2 triples (349) & 19.19 & 26.58 & 29.84 & 44.56 & \textbf{48.44} \\
+$\geq$3 triples (1061) & 26.04 & 36.29 & 37.58 & 44.22 & \textbf{46.92} \\
+\midrule
+seen categories (966) & 40.23 & 55.23 & 55.68 & 62.63 & \textbf{64.47} \\
+unseen categories (813) & 0.43 & 0.75 & 5.35 & 19.11 & \textbf{22.87} \\
+\midrule
+Airport (95) & 23.68 & 38.49 & 45.28 & 60.16 & \textbf{61.90} \\
+Artist (109) & 14.44 & 24.56 & 23.77 & \textbf{32.10} & 31.94 \\
+Astronaut (82) & 50.26 & 60.97 & 60.71 & 77.17 & \textbf{79.94} \\
+Athlete (50) & 33.33 & 50.34 & 47.72 & \textbf{60.98} & 59.48 \\
+Building (46) & 66.67 & \textbf{93.20} & 86.08 & 77.00 & 79.24 \\
+CelestialBody (49) & 0.00 & 0.00 & 0.00 & \textbf{3.51} & 3.50 \\
+City (83) & 0.00 & 0.00 & 13.81 & 34.51 & \textbf{40.32} \\
+ComicsCharacter (30) & 71.72 & 91.43 & \textbf{93.78} & 88.04 & 89.42 \\
+Company (66) & 73.28 & \textbf{93.78} & 91.71 & 90.05 & 93.13 \\
+Film$^\dagger$ (264) & 0.00 & 0.13 & 0.26 & 22.18 & \textbf{25.57} \\
+Food (46) & 61.66 & \textbf{90.73} & 90.69 & 89.40 & 88.99 \\
+MeanOfTransportation (58) & 35.09 & 47.95 & 48.65 & \textbf{60.13} & 59.67 \\
+Monument (46) & 82.26 & \textbf{95.01} & 94.06 & 91.26 & 93.72 \\
+MusicalWork$^\dagger$ (290) & 0.23 & 0.38 & 0.11 & 3.31 & \textbf{4.12} \\
+Politician (29) & 53.81 & 85.85 & 81.73 & 81.90 & \textbf{87.08} \\
+Scientist$^\dagger$ (259) & 1.14 & 1.82 & 17.39 & 37.59 & \textbf{45.50} \\
+SportsTeam (44) & 67.07 & 80.65 & 83.11 & \textbf{86.87} & 85.50 \\
+University (90) & 38.34 & 49.84 & 47.90 & 54.71 & \textbf{58.86} \\
+WrittenWork (43) & 8.74 & 9.76 & 9.80 & 35.19 & \textbf{37.86} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,62 @@
+{
+  "train": {
+    "n_texts": 35426,
+    "n_triples": 104799,
+    "avg_triples": 2.9582510020888613,
+    "avg_words": 19.82956021001524,
+    "n_predicates": 372,
+    "n_entities": 3210,
+    "n_categories": 16,
+    "unseen_category_texts": 0,
+    "triples_with_unseen_predicate": 0,
+    "dist_n_triples": {
+      "1": 7686,
+      "2": 6948,
+      "3": 7610,
+      "4": 7061,
+      "5": 5084,
+      "6": 536,
+      "7": 501
+    }
+  },
+  "validation": {
+    "n_texts": 1667,
+    "n_triples": 4841,
+    "avg_triples": 2.904019196160768,
+    "avg_words": 19.69226154769046,
+    "n_predicates": 290,
+    "n_entities": 2063,
+    "n_categories": 16,
+    "unseen_category_texts": 0,
+    "triples_with_unseen_predicate": 0,
+    "dist_n_triples": {
+      "1": 403,
+      "2": 313,
+      "3": 346,
+      "4": 320,
+      "5": 238,
+      "6": 25,
+      "7": 22
+    }
+  },
+  "test": {
+    "n_texts": 1779,
+    "n_triples": 5639,
+    "avg_triples": 3.1697582911748174,
+    "avg_words": 22.010118043844855,
+    "n_predicates": 220,
+    "n_entities": 722,
+    "n_categories": 19,
+    "unseen_category_texts": 813,
+    "triples_with_unseen_predicate": 942,
+    "dist_n_triples": {
+      "1": 369,
+      "2": 349,
+      "3": 350,
+      "4": 305,
+      "5": 213,
+      "6": 114,
+      "7": 79
+    }
+  }
+}

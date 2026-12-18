@@ -1,0 +1,2404 @@
+{
+  "overall": {
+    "n": 1779,
+    "micro_precision": 0.3363896848137536,
+    "micro_recall": 0.31228941301649227,
+    "micro_f1": 0.32389185212433325,
+    "macro_precision": 0.2688482025750154,
+    "macro_recall": 0.2581573382585187,
+    "macro_f1": 0.26169972679247555,
+    "exact_set_acc": 0.14558740865654862,
+    "unparsable_rate": 0.00955593029792018,
+    "n_pred": 5235,
+    "n_gold": 5639,
+    "tp": 1761,
+    "strict_micro_f1": 0.3222365274967813,
+    "duplicate_rate": 0.010396975425330813
+  },
+  "by_n_triples": {
+    "1": {
+      "n": 369,
+      "micro_precision": 0.03588516746411483,
+      "micro_recall": 0.04065040650406504,
+      "micro_f1": 0.03811944091486659,
+      "macro_precision": 0.037940379403794036,
+      "macro_recall": 0.04065040650406504,
+      "macro_f1": 0.03884372177055104,
+      "exact_set_acc": 0.03523035230352303,
+      "unparsable_rate": 0.02168021680216802,
+      "n_pred": 418,
+      "n_gold": 369,
+      "tp": 15,
+      "strict_micro_f1": 0.03811944091486659,
+      "duplicate_rate": 0.0
+    },
+    "2": {
+      "n": 349,
+      "micro_precision": 0.26720647773279355,
+      "micro_recall": 0.2836676217765043,
+      "micro_f1": 0.27519110493398197,
+      "macro_precision": 0.28653295128939826,
+      "macro_recall": 0.2836676217765043,
+      "macro_f1": 0.2830945558739255,
+      "exact_set_acc": 0.23782234957020057,
+      "unparsable_rate": 0.014326647564469915,
+      "n_pred": 741,
+      "n_gold": 698,
+      "tp": 198,
+      "strict_micro_f1": 0.2738012508686588,
+      "duplicate_rate": 0.004032258064516129
+    },
+    ">=3": {
+      "n": 1061,
+      "micro_precision": 0.37978410206084395,
+      "micro_recall": 0.33858267716535434,
+      "micro_f1": 0.35800185013876046,
+      "macro_precision": 0.3433373726493425,
+      "macro_recall": 0.32541178582648894,
+      "macro_f1": 0.3321682192558724,
+      "exact_set_acc": 0.1536286522148916,
+      "unparsable_rate": 0.003770028275212064,
+      "n_pred": 4076,
+      "n_gold": 4572,
+      "tp": 1548,
+      "strict_micro_f1": 0.3561517113783534,
+      "duplicate_rate": 0.012596899224806201
+    }
+  },
+  "by_category": {
+    "Airport": {
+      "n": 95,
+      "micro_precision": 0.4125874125874126,
+      "micro_recall": 0.3710691823899371,
+      "micro_f1": 0.39072847682119205,
+      "macro_precision": 0.32666666666666666,
+      "macro_recall": 0.3280701754385965,
+      "macro_f1": 0.3253937874990507,
+      "exact_set_acc": 0.15789473684210525,
+      "unparsable_rate": 0.0,
+      "n_pred": 286,
+      "n_gold": 318,
+      "tp": 118,
+      "strict_micro_f1": 0.39072847682119205,
+      "duplicate_rate": 0.006944444444444444
+    },
+    "Artist": {
+      "n": 109,
+      "micro_precision": 0.25597269624573377,
+      "micro_recall": 0.23659305993690852,
+      "micro_f1": 0.2459016393442623,
+      "macro_precision": 0.2408256880733945,
+      "macro_recall": 0.21926605504587154,
+      "macro_f1": 0.2281564001747488,
+      "exact_set_acc": 0.13761467889908258,
+      "unparsable_rate": 0.0,
+      "n_pred": 293,
+      "n_gold": 317,
+      "tp": 75,
+      "strict_micro_f1": 0.2459016393442623,
+      "duplicate_rate": 0.029801324503311258
+    },
+    "Astronaut": {
+      "n": 82,
+      "micro_precision": 0.6153846153846154,
+      "micro_recall": 0.6052631578947368,
+      "micro_f1": 0.6102819237147596,
+      "macro_precision": 0.5126887340301974,
+      "macro_recall": 0.5159698025551684,
+      "macro_f1": 0.5129966239722337,
+      "exact_set_acc": 0.2804878048780488,
+      "unparsable_rate": 0.0,
+      "n_pred": 299,
+      "n_gold": 304,
+      "tp": 184,
+      "strict_micro_f1": 0.6102819237147596,
+      "duplicate_rate": 0.009933774834437087
+    },
+    "Athlete": {
+      "n": 50,
+      "micro_precision": 0.4935064935064935,
+      "micro_recall": 0.5241379310344828,
+      "micro_f1": 0.5083612040133779,
+      "macro_precision": 0.4656666666666667,
+      "macro_recall": 0.4396666666666667,
+      "macro_f1": 0.4486190476190476,
+      "exact_set_acc": 0.2,
+      "unparsable_rate": 0.0,
+      "n_pred": 154,
+      "n_gold": 145,
+      "tp": 76,
+      "strict_micro_f1": 0.5083612040133779,
+      "duplicate_rate": 0.02531645569620253
+    },
+    "Building": {
+      "n": 46,
+      "micro_precision": 0.956989247311828,
+      "micro_recall": 0.8476190476190476,
+      "micro_f1": 0.8989898989898989,
+      "macro_precision": 0.9644927536231884,
+      "macro_recall": 0.8813146997929607,
+      "macro_f1": 0.9157949538384321,
+      "exact_set_acc": 0.5217391304347826,
+      "unparsable_rate": 0.0,
+      "n_pred": 186,
+      "n_gold": 210,
+      "tp": 178,
+      "strict_micro_f1": 0.8989898989898989,
+      "duplicate_rate": 0.03125
+    },
+    "CelestialBody": {
+      "n": 49,
+      "micro_precision": 0.0,
+      "micro_recall": 0.0,
+      "micro_f1": 0.0,
+      "macro_precision": 0.0,
+      "macro_recall": 0.0,
+      "macro_f1": 0.0,
+      "exact_set_acc": 0.0,
+      "unparsable_rate": 0.0,
+      "n_pred": 160,
+      "n_gold": 161,
+      "tp": 0,
+      "strict_micro_f1": 0.0,
+      "duplicate_rate": 0.006211180124223602
+    },
+    "City": {
+      "n": 83,
+      "micro_precision": 0.0,
+      "micro_recall": 0.0,
+      "micro_f1": 0.0,
+      "macro_precision": 0.0,
+      "macro_recall": 0.0,
+      "macro_f1": 0.0,
+      "exact_set_acc": 0.0,
+      "unparsable_rate": 0.060240963855421686,
+      "n_pred": 186,
+      "n_gold": 254,
+      "tp": 0,
+      "strict_micro_f1": 0.0,
+      "duplicate_rate": 0.0
+    },
+    "ComicsCharacter": {
+      "n": 30,
+      "micro_precision": 0.8962264150943396,
+      "micro_recall": 0.8962264150943396,
+      "micro_f1": 0.8962264150943396,
+      "macro_precision": 0.913888888888889,
+      "macro_recall": 0.92,
+      "macro_f1": 0.9139417989417989,
+      "exact_set_acc": 0.6,
+      "unparsable_rate": 0.0,
+      "n_pred": 106,
+      "n_gold": 106,
+      "tp": 95,
+      "strict_micro_f1": 0.8962264150943396,
+      "duplicate_rate": 0.009345794392523364
+    },
+    "Company": {
+      "n": 66,
+      "micro_precision": 0.9361702127659575,
+      "micro_recall": 0.8979591836734694,
+      "micro_f1": 0.9166666666666666,
+      "macro_precision": 0.9237373737373737,
+      "macro_recall": 0.9069264069264069,
+      "macro_f1": 0.9100647668829487,
+      "exact_set_acc": 0.6666666666666666,
+      "unparsable_rate": 0.0,
+      "n_pred": 188,
+      "n_gold": 196,
+      "tp": 176,
+      "strict_micro_f1": 0.9166666666666666,
+      "duplicate_rate": 0.035897435897435895
+    },
+    "Film": {
+      "n": 264,
+      "micro_precision": 0.0013966480446927375,
+      "micro_recall": 0.001288659793814433,
+      "micro_f1": 0.0013404825737265416,
+      "macro_precision": 0.0007575757575757576,
+      "macro_recall": 0.0007575757575757576,
+      "macro_f1": 0.0007575757575757577,
+      "exact_set_acc": 0.0,
+      "unparsable_rate": 0.022727272727272728,
+      "n_pred": 716,
+      "n_gold": 776,
+      "tp": 1,
+      "strict_micro_f1": 0.0013404825737265416,
+      "duplicate_rate": 0.002785515320334262
+    },
+    "Food": {
+      "n": 46,
+      "micro_precision": 0.9282051282051282,
+      "micro_recall": 0.861904761904762,
+      "micro_f1": 0.8938271604938272,
+      "macro_precision": 0.9307971014492754,
+      "macro_recall": 0.894047619047619,
+      "macro_f1": 0.9068365209669558,
+      "exact_set_acc": 0.43478260869565216,
+      "unparsable_rate": 0.0,
+      "n_pred": 195,
+      "n_gold": 210,
+      "tp": 181,
+      "strict_micro_f1": 0.8938271604938272,
+      "duplicate_rate": 0.0
+    },
+    "MeanOfTransportation": {
+      "n": 58,
+      "micro_precision": 0.5035971223021583,
+      "micro_recall": 0.45161290322580644,
+      "micro_f1": 0.47619047619047616,
+      "macro_precision": 0.4060344827586207,
+      "macro_recall": 0.39655172413793105,
+      "macro_f1": 0.39792008757526,
+      "exact_set_acc": 0.3275862068965517,
+      "unparsable_rate": 0.017241379310344827,
+      "n_pred": 139,
+      "n_gold": 155,
+      "tp": 70,
+      "strict_micro_f1": 0.47619047619047616,
+      "duplicate_rate": 0.034722222222222224
+    },
+    "Monument": {
+      "n": 46,
+      "micro_precision": 0.9617224880382775,
+      "micro_recall": 0.9571428571428572,
+      "micro_f1": 0.9594272076372317,
+      "macro_precision": 0.9693581780538302,
+      "macro_recall": 0.9508281573498966,
+      "macro_f1": 0.9539170973953582,
+      "exact_set_acc": 0.6304347826086957,
+      "unparsable_rate": 0.0,
+      "n_pred": 209,
+      "n_gold": 210,
+      "tp": 201,
+      "strict_micro_f1": 0.9594272076372317,
+      "duplicate_rate": 0.0
+    },
+    "MusicalWork": {
+      "n": 290,
+      "micro_precision": 0.0037593984962406013,
+      "micro_recall": 0.0036363636363636364,
+      "micro_f1": 0.0036968576709796672,
+      "macro_precision": 0.002586206896551724,
+      "macro_recall": 0.0028735632183908046,
+      "macro_f1": 0.0027093596059113304,
+      "exact_set_acc": 0.0,
+      "unparsable_rate": 0.006896551724137931,
+      "n_pred": 798,
+      "n_gold": 825,
+      "tp": 3,
+      "strict_micro_f1": 0.0036968576709796672,
+      "duplicate_rate": 0.008695652173913044
+    },
+    "Politician": {
+      "n": 29,
+      "micro_precision": 0.8383838383838383,
+      "micro_recall": 0.7980769230769231,
+      "micro_f1": 0.8177339901477833,
+      "macro_precision": 0.8402298850574713,
+      "macro_recall": 0.8051724137931034,
+      "macro_f1": 0.8178708264915161,
+      "exact_set_acc": 0.3793103448275862,
+      "unparsable_rate": 0.0,
+      "n_pred": 99,
+      "n_gold": 104,
+      "tp": 83,
+      "strict_micro_f1": 0.8177339901477833,
+      "duplicate_rate": 0.01
+    },
+    "Scientist": {
+      "n": 259,
+      "micro_precision": 0.022156573116691284,
+      "micro_recall": 0.02109704641350211,
+      "micro_f1": 0.021613832853025934,
+      "macro_precision": 0.024903474903474904,
+      "macro_recall": 0.025675675675675677,
+      "macro_f1": 0.024888153459582032,
+      "exact_set_acc": 0.003861003861003861,
+      "unparsable_rate": 0.003861003861003861,
+      "n_pred": 677,
+      "n_gold": 711,
+      "tp": 15,
+      "strict_micro_f1": 0.021613832853025934,
+      "duplicate_rate": 0.007331378299120235
+    },
+    "SportsTeam": {
+      "n": 44,
+      "micro_precision": 0.8674698795180723,
+      "micro_recall": 0.7093596059113301,
+      "micro_f1": 0.7804878048780487,
+      "macro_precision": 0.8734848484848485,
+      "macro_recall": 0.7529761904761905,
+      "macro_f1": 0.8043076872622327,
+      "exact_set_acc": 0.3181818181818182,
+      "unparsable_rate": 0.0,
+      "n_pred": 166,
+      "n_gold": 203,
+      "tp": 144,
+      "strict_micro_f1": 0.7317073170731707,
+      "duplicate_rate": 0.0
+    },
+    "University": {
+      "n": 90,
+      "micro_precision": 0.5373665480427047,
+      "micro_recall": 0.45345345345345345,
+      "micro_f1": 0.49185667752443,
+      "macro_precision": 0.4122222222222222,
+      "macro_recall": 0.3875132275132275,
+      "macro_f1": 0.3962557195890529,
+      "exact_set_acc": 0.13333333333333333,
+      "unparsable_rate": 0.011111111111111112,
+      "n_pred": 281,
+      "n_gold": 333,
+      "tp": 151,
+      "strict_micro_f1": 0.49185667752443,
+      "duplicate_rate": 0.0035460992907801418
+    },
+    "WrittenWork": {
+      "n": 43,
+      "micro_precision": 0.10309278350515463,
+      "micro_recall": 0.09900990099009901,
+      "micro_f1": 0.10101010101010102,
+      "macro_precision": 0.10852713178294575,
+      "macro_recall": 0.11627906976744186,
+      "macro_f1": 0.11162790697674418,
+      "exact_set_acc": 0.09302325581395349,
+      "unparsable_rate": 0.023255813953488372,
+      "n_pred": 97,
+      "n_gold": 101,
+      "tp": 10,
+      "strict_micro_f1": 0.10101010101010102,
+      "duplicate_rate": 0.01020408163265306
+    }
+  },
+  "by_seen": {
+    "seen": {
+      "n": 966,
+      "micro_precision": 0.5722733245729303,
+      "micro_recall": 0.523594830177337,
+      "micro_f1": 0.5468529273269502,
+      "macro_precision": 0.48745440205067536,
+      "macro_recall": 0.4674726412304052,
+      "macro_f1": 0.4742567991015196,
+      "exact_set_acc": 0.2670807453416149,
+      "unparsable_rate": 0.008281573498964804,
+      "n_pred": 3044,
+      "n_gold": 3327,
+      "tp": 1742,
+      "strict_micro_f1": 0.5440276251765814,
+      "duplicate_rate": 0.013290113452188007
+    },
+    "unseen": {
+      "n": 813,
+      "micro_precision": 0.00867183934276586,
+      "micro_recall": 0.008217993079584774,
+      "micro_f1": 0.008438818565400843,
+      "macro_precision": 0.009102091020910209,
+      "macro_recall": 0.00945059450594506,
+      "macro_f1": 0.009141139030437924,
+      "exact_set_acc": 0.0012300123001230013,
+      "unparsable_rate": 0.01107011070110701,
+      "n_pred": 2191,
+      "n_gold": 2312,
+      "tp": 19,
+      "strict_micro_f1": 0.008438818565400843,
+      "duplicate_rate": 0.006349206349206349
+    }
+  },
+  "by_predicate": {
+    "birthplace": {
+      "precision": 0.29107981220657275,
+      "recall": 0.23938223938223938,
+      "f1": 0.2627118644067797,
+      "support": 259,
+      "tp": 62,
+      "fp": 151,
+      "fn": 197
+    },
+    "location": {
+      "precision": 0.4664310954063604,
+      "recall": 0.6502463054187192,
+      "f1": 0.54320987654321,
+      "support": 203,
+      "tp": 132,
+      "fp": 151,
+      "fn": 71
+    },
+    "birthdate": {
+      "precision": 0.24456521739130435,
+      "recall": 0.24064171122994651,
+      "f1": 0.2425876010781671,
+      "support": 187,
+      "tp": 45,
+      "fp": 139,
+      "fn": 142
+    },
+    "genre": {
+      "precision": 0.1702127659574468,
+      "recall": 0.13953488372093023,
+      "f1": 0.15335463258785942,
+      "support": 172,
+      "tp": 24,
+      "fp": 117,
+      "fn": 148
+    },
+    "country": {
+      "precision": 0.41841004184100417,
+      "recall": 0.6134969325153374,
+      "f1": 0.4975124378109453,
+      "support": 163,
+      "tp": 100,
+      "fp": 139,
+      "fn": 63
+    },
+    "runtime": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 154,
+      "tp": 0,
+      "fp": 0,
+      "fn": 154
+    },
+    "producer": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 151,
+      "tp": 0,
+      "fp": 0,
+      "fn": 151
+    },
+    "starring": {
+      "precision": 0.53125,
+      "recall": 0.12781954887218044,
+      "f1": 0.20606060606060603,
+      "support": 133,
+      "tp": 17,
+      "fp": 15,
+      "fn": 116
+    },
+    "director": {
+      "precision": 0.8571428571428571,
+      "recall": 0.140625,
+      "f1": 0.24161073825503354,
+      "support": 128,
+      "tp": 18,
+      "fp": 3,
+      "fn": 110
+    },
+    "nationality": {
+      "precision": 0.23255813953488372,
+      "recall": 0.18018018018018017,
+      "f1": 0.20304568527918782,
+      "support": 111,
+      "tp": 20,
+      "fp": 66,
+      "fn": 91
+    },
+    "deathplace": {
+      "precision": 0.4017857142857143,
+      "recall": 0.4326923076923077,
+      "f1": 0.4166666666666667,
+      "support": 104,
+      "tp": 45,
+      "fp": 67,
+      "fn": 59
+    },
+    "followedby": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 94,
+      "tp": 0,
+      "fp": 1,
+      "fn": 94
+    },
+    "writer": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 91,
+      "tp": 0,
+      "fp": 0,
+      "fn": 91
+    },
+    "precededby": {
+      "precision": 0.4,
+      "recall": 0.022727272727272728,
+      "f1": 0.043010752688172046,
+      "support": 88,
+      "tp": 2,
+      "fp": 3,
+      "fn": 86
+    },
+    "city": {
+      "precision": 0.5526315789473685,
+      "recall": 0.5121951219512195,
+      "f1": 0.5316455696202531,
+      "support": 82,
+      "tp": 42,
+      "fp": 34,
+      "fn": 40
+    },
+    "recordlabel": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 80,
+      "tp": 0,
+      "fp": 45,
+      "fn": 80
+    },
+    "residence": {
+      "precision": 0.18181818181818182,
+      "recall": 0.02564102564102564,
+      "f1": 0.0449438202247191,
+      "support": 78,
+      "tp": 2,
+      "fp": 9,
+      "fn": 76
+    },
+    "releasedate": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 67,
+      "tp": 0,
+      "fp": 0,
+      "fn": 67
+    },
+    "professionalfield": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 66,
+      "tp": 0,
+      "fp": 0,
+      "fn": 66
+    },
+    "leadertitle": {
+      "precision": 0.19444444444444445,
+      "recall": 0.1111111111111111,
+      "f1": 0.14141414141414138,
+      "support": 63,
+      "tp": 7,
+      "fp": 29,
+      "fn": 56
+    },
+    "deathdate": {
+      "precision": 0.022222222222222223,
+      "recall": 0.01639344262295082,
+      "f1": 0.01886792452830189,
+      "support": 61,
+      "tp": 1,
+      "fp": 44,
+      "fn": 60
+    },
+    "knownfor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 60,
+      "tp": 0,
+      "fp": 0,
+      "fn": 60
+    },
+    "operatingorganisation": {
+      "precision": 0.6,
+      "recall": 0.5689655172413793,
+      "f1": 0.584070796460177,
+      "support": 58,
+      "tp": 33,
+      "fp": 22,
+      "fn": 25
+    },
+    "elevationabovethesealevel": {
+      "precision": 0.4418604651162791,
+      "recall": 0.3392857142857143,
+      "f1": 0.3838383838383838,
+      "support": 56,
+      "tp": 19,
+      "fp": 24,
+      "fn": 37
+    },
+    "musiccomposer": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 56,
+      "tp": 0,
+      "fp": 0,
+      "fn": 56
+    },
+    "almamater": {
+      "precision": 0.1346153846153846,
+      "recall": 0.25,
+      "f1": 0.17500000000000002,
+      "support": 56,
+      "tp": 14,
+      "fp": 90,
+      "fn": 42
+    },
+    "artist": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 55,
+      "tp": 0,
+      "fp": 0,
+      "fn": 55
+    },
+    "campus": {
+      "precision": 0.967741935483871,
+      "recall": 0.5882352941176471,
+      "f1": 0.7317073170731707,
+      "support": 51,
+      "tp": 30,
+      "fp": 1,
+      "fn": 21
+    },
+    "type": {
+      "precision": 0.6842105263157895,
+      "recall": 0.2765957446808511,
+      "f1": 0.393939393939394,
+      "support": 47,
+      "tp": 13,
+      "fp": 6,
+      "fn": 34
+    },
+    "runwaylength": {
+      "precision": 0.44,
+      "recall": 0.4888888888888889,
+      "f1": 0.4631578947368421,
+      "support": 45,
+      "tp": 22,
+      "fp": 28,
+      "fn": 23
+    },
+    "league": {
+      "precision": 0.5714285714285714,
+      "recall": 0.8181818181818182,
+      "f1": 0.6728971962616823,
+      "support": 44,
+      "tp": 36,
+      "fp": 27,
+      "fn": 8
+    },
+    "broadcastedby": {
+      "precision": 0.9310344827586207,
+      "recall": 0.6136363636363636,
+      "f1": 0.7397260273972602,
+      "support": 44,
+      "tp": 27,
+      "fp": 2,
+      "fn": 17
+    },
+    "leader": {
+      "precision": 0.1292517006802721,
+      "recall": 0.4318181818181818,
+      "f1": 0.19895287958115185,
+      "support": 44,
+      "tp": 19,
+      "fp": 128,
+      "fn": 25
+    },
+    "populationdensity": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 43,
+      "tp": 0,
+      "fp": 12,
+      "fn": 43
+    },
+    "currenttenants": {
+      "precision": 0.975609756097561,
+      "recall": 0.9523809523809523,
+      "f1": 0.963855421686747,
+      "support": 42,
+      "tp": 40,
+      "fp": 1,
+      "fn": 2
+    },
+    "timezone": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 42,
+      "tp": 0,
+      "fp": 3,
+      "fn": 42
+    },
+    "spouse": {
+      "precision": 0.7741935483870968,
+      "recall": 0.5853658536585366,
+      "f1": 0.6666666666666666,
+      "support": 41,
+      "tp": 24,
+      "fp": 7,
+      "fn": 17
+    },
+    "distributor": {
+      "precision": 1.0,
+      "recall": 0.024390243902439025,
+      "f1": 0.047619047619047616,
+      "support": 41,
+      "tp": 1,
+      "fp": 0,
+      "fn": 40
+    },
+    "course": {
+      "precision": 0.95,
+      "recall": 0.95,
+      "f1": 0.9500000000000001,
+      "support": 40,
+      "tp": 38,
+      "fp": 2,
+      "fn": 2
+    },
+    "recordedin": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 39,
+      "tp": 0,
+      "fp": 0,
+      "fn": 39
+    },
+    "ground": {
+      "precision": 0.4657534246575342,
+      "recall": 0.8717948717948718,
+      "f1": 0.6071428571428571,
+      "support": 39,
+      "tp": 34,
+      "fp": 39,
+      "fn": 5
+    },
+    "ispartof": {
+      "precision": 0.03333333333333333,
+      "recall": 0.07692307692307693,
+      "f1": 0.046511627906976744,
+      "support": 39,
+      "tp": 3,
+      "fp": 87,
+      "fn": 36
+    },
+    "currency": {
+      "precision": 0.7714285714285715,
+      "recall": 0.75,
+      "f1": 0.7605633802816902,
+      "support": 36,
+      "tp": 27,
+      "fp": 8,
+      "fn": 9
+    },
+    "editing": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 36,
+      "tp": 0,
+      "fp": 0,
+      "fn": 36
+    },
+    "established": {
+      "precision": 0.9473684210526315,
+      "recall": 1.0,
+      "f1": 0.972972972972973,
+      "support": 36,
+      "tp": 36,
+      "fp": 2,
+      "fn": 0
+    },
+    "mission": {
+      "precision": 0.9166666666666666,
+      "recall": 0.3055555555555556,
+      "f1": 0.4583333333333333,
+      "support": 36,
+      "tp": 11,
+      "fp": 1,
+      "fn": 25
+    },
+    "owner": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8571428571428571,
+      "f1": 0.8450704225352113,
+      "support": 35,
+      "tp": 30,
+      "fp": 6,
+      "fn": 5
+    },
+    "associatedband/associatedmusicalartist": {
+      "precision": 0.2631578947368421,
+      "recall": 0.7352941176470589,
+      "f1": 0.3875968992248062,
+      "support": 34,
+      "tp": 25,
+      "fp": 70,
+      "fn": 9
+    },
+    "citizenship": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 33,
+      "tp": 0,
+      "fp": 0,
+      "fn": 33
+    },
+    "category": {
+      "precision": 0.9393939393939394,
+      "recall": 0.96875,
+      "f1": 0.9538461538461539,
+      "support": 32,
+      "tp": 31,
+      "fp": 2,
+      "fn": 1
+    },
+    "foundingdate": {
+      "precision": 0.3469387755102041,
+      "recall": 0.5483870967741935,
+      "f1": 0.425,
+      "support": 31,
+      "tp": 17,
+      "fp": 32,
+      "fn": 14
+    },
+    "architect": {
+      "precision": 0.7948717948717948,
+      "recall": 1.0,
+      "f1": 0.8857142857142858,
+      "support": 31,
+      "tp": 31,
+      "fp": 8,
+      "fn": 0
+    },
+    "address": {
+      "precision": 0.8108108108108109,
+      "recall": 1.0,
+      "f1": 0.8955223880597014,
+      "support": 30,
+      "tp": 30,
+      "fp": 7,
+      "fn": 0
+    },
+    "affiliation": {
+      "precision": 0.6744186046511628,
+      "recall": 0.9666666666666667,
+      "f1": 0.7945205479452055,
+      "support": 30,
+      "tp": 29,
+      "fp": 14,
+      "fn": 1
+    },
+    "apoapsis": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 29,
+      "tp": 0,
+      "fp": 40,
+      "fn": 29
+    },
+    "demonym": {
+      "precision": 0.19047619047619047,
+      "recall": 0.27586206896551724,
+      "f1": 0.22535211267605634,
+      "support": 29,
+      "tp": 8,
+      "fp": 34,
+      "fn": 21
+    },
+    "numberofmembers": {
+      "precision": 0.5192307692307693,
+      "recall": 0.9642857142857143,
+      "f1": 0.6749999999999999,
+      "support": 28,
+      "tp": 27,
+      "fp": 25,
+      "fn": 1
+    },
+    "utcoffset": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 28,
+      "tp": 0,
+      "fp": 2,
+      "fn": 28
+    },
+    "governmenttype": {
+      "precision": 0.09090909090909091,
+      "recall": 0.037037037037037035,
+      "f1": 0.05263157894736842,
+      "support": 27,
+      "tp": 1,
+      "fp": 10,
+      "fn": 26
+    },
+    "product": {
+      "precision": 0.8125,
+      "recall": 0.9629629629629629,
+      "f1": 0.8813559322033898,
+      "support": 27,
+      "tp": 26,
+      "fp": 6,
+      "fn": 1
+    },
+    "areatotal": {
+      "precision": 0.029411764705882353,
+      "recall": 0.037037037037037035,
+      "f1": 0.032786885245901634,
+      "support": 27,
+      "tp": 1,
+      "fp": 33,
+      "fn": 26
+    },
+    "icaolocationidentifier": {
+      "precision": 0.047619047619047616,
+      "recall": 0.038461538461538464,
+      "f1": 0.0425531914893617,
+      "support": 26,
+      "tp": 1,
+      "fp": 20,
+      "fn": 25
+    },
+    "language": {
+      "precision": 0.057692307692307696,
+      "recall": 0.24,
+      "f1": 0.09302325581395349,
+      "support": 25,
+      "tp": 6,
+      "fp": 98,
+      "fn": 19
+    },
+    "industry": {
+      "precision": 0.8333333333333334,
+      "recall": 0.6,
+      "f1": 0.6976744186046512,
+      "support": 25,
+      "tp": 15,
+      "fp": 3,
+      "fn": 10
+    },
+    "region": {
+      "precision": 0.7931034482758621,
+      "recall": 0.92,
+      "f1": 0.851851851851852,
+      "support": 25,
+      "tp": 23,
+      "fp": 6,
+      "fn": 2
+    },
+    "cinematography": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 25,
+      "tp": 0,
+      "fp": 0,
+      "fn": 25
+    },
+    "assembly": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 24,
+      "tp": 0,
+      "fp": 0,
+      "fn": 24
+    },
+    "runwayname": {
+      "precision": 0.3548387096774194,
+      "recall": 0.4583333333333333,
+      "f1": 0.39999999999999997,
+      "support": 24,
+      "tp": 11,
+      "fp": 20,
+      "fn": 13
+    },
+    "wasgiventhetechnicalcampusstatusby": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "support": 24,
+      "tp": 6,
+      "fp": 0,
+      "fn": 18
+    },
+    "discovered": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 23,
+      "tp": 0,
+      "fp": 4,
+      "fn": 23
+    },
+    "club": {
+      "precision": 0.17543859649122806,
+      "recall": 0.8695652173913043,
+      "f1": 0.291970802919708,
+      "support": 23,
+      "tp": 20,
+      "fp": 94,
+      "fn": 3
+    },
+    "activeyearsstartyear": {
+      "precision": 0.5652173913043478,
+      "recall": 0.5909090909090909,
+      "f1": 0.5777777777777778,
+      "support": 22,
+      "tp": 13,
+      "fp": 10,
+      "fn": 9
+    },
+    "orbitalperiod": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 22,
+      "tp": 0,
+      "fp": 23,
+      "fn": 22
+    },
+    "author": {
+      "precision": 0.625,
+      "recall": 0.22727272727272727,
+      "f1": 0.3333333333333333,
+      "support": 22,
+      "tp": 5,
+      "fp": 3,
+      "fn": 17
+    },
+    "hastoitssoutheast": {
+      "precision": 0.9130434782608695,
+      "recall": 1.0,
+      "f1": 0.9545454545454545,
+      "support": 21,
+      "tp": 21,
+      "fp": 2,
+      "fn": 0
+    },
+    "discoverer": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 21,
+      "tp": 0,
+      "fp": 22,
+      "fn": 21
+    },
+    "gross": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 21,
+      "tp": 0,
+      "fp": 0,
+      "fn": 21
+    },
+    "award": {
+      "precision": 0.7368421052631579,
+      "recall": 0.6666666666666666,
+      "f1": 0.7,
+      "support": 21,
+      "tp": 14,
+      "fp": 5,
+      "fn": 7
+    },
+    "municipality": {
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561,
+      "support": 20,
+      "tp": 20,
+      "fp": 1,
+      "fn": 0
+    },
+    "absolutemagnitude": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 20,
+      "tp": 0,
+      "fp": 9,
+      "fn": 20
+    },
+    "instrument": {
+      "precision": 0.16666666666666666,
+      "recall": 0.4,
+      "f1": 0.23529411764705882,
+      "support": 20,
+      "tp": 8,
+      "fp": 40,
+      "fn": 12
+    },
+    "season": {
+      "precision": 0.3,
+      "recall": 0.45,
+      "f1": 0.36000000000000004,
+      "support": 20,
+      "tp": 9,
+      "fp": 21,
+      "fn": 11
+    },
+    "length": {
+      "precision": 0.5263157894736842,
+      "recall": 1.0,
+      "f1": 0.6896551724137931,
+      "support": 20,
+      "tp": 20,
+      "fp": 18,
+      "fn": 0
+    },
+    "cityserved": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 20,
+      "tp": 0,
+      "fp": 3,
+      "fn": 20
+    },
+    "periapsis": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 19,
+      "tp": 0,
+      "fp": 21,
+      "fn": 19
+    },
+    "state": {
+      "precision": 0.6111111111111112,
+      "recall": 0.5789473684210527,
+      "f1": 0.5945945945945946,
+      "support": 19,
+      "tp": 11,
+      "fp": 7,
+      "fn": 8
+    },
+    "staff": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 18,
+      "tp": 0,
+      "fp": 0,
+      "fn": 18
+    },
+    "numberofdoctoralstudents": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 18,
+      "tp": 0,
+      "fp": 0,
+      "fn": 18
+    },
+    "height": {
+      "precision": 0.25,
+      "recall": 0.2222222222222222,
+      "f1": 0.23529411764705882,
+      "support": 18,
+      "tp": 4,
+      "fp": 12,
+      "fn": 14
+    },
+    "dishvariation": {
+      "precision": 0.36,
+      "recall": 1.0,
+      "f1": 0.5294117647058824,
+      "support": 18,
+      "tp": 18,
+      "fp": 32,
+      "fn": 0
+    },
+    "numberofstudents": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 18,
+      "tp": 0,
+      "fp": 6,
+      "fn": 18
+    },
+    "hastoitsnorth": {
+      "precision": 0.9473684210526315,
+      "recall": 1.0,
+      "f1": 0.972972972972973,
+      "support": 18,
+      "tp": 18,
+      "fp": 1,
+      "fn": 0
+    },
+    "creator": {
+      "precision": 0.23880597014925373,
+      "recall": 0.9411764705882353,
+      "f1": 0.38095238095238093,
+      "support": 17,
+      "tp": 16,
+      "fp": 51,
+      "fn": 1
+    },
+    "builddate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 17,
+      "tp": 17,
+      "fp": 0,
+      "fn": 0
+    },
+    "influencedby": {
+      "precision": 0.14285714285714285,
+      "recall": 0.058823529411764705,
+      "f1": 0.08333333333333333,
+      "support": 17,
+      "tp": 1,
+      "fp": 6,
+      "fn": 16
+    },
+    "populationmetro": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 17,
+      "tp": 0,
+      "fp": 0,
+      "fn": 17
+    },
+    "champions": {
+      "precision": 0.32075471698113206,
+      "recall": 1.0,
+      "f1": 0.4857142857142857,
+      "support": 17,
+      "tp": 17,
+      "fp": 36,
+      "fn": 0
+    },
+    "doctoraladvisor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 17,
+      "tp": 0,
+      "fp": 10,
+      "fn": 17
+    },
+    "literarygenre": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 16,
+      "tp": 0,
+      "fp": 0,
+      "fn": 16
+    },
+    "publisher": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 16,
+      "tp": 0,
+      "fp": 11,
+      "fn": 16
+    },
+    "occupation": {
+      "precision": 0.21052631578947367,
+      "recall": 0.25,
+      "f1": 0.22857142857142856,
+      "support": 16,
+      "tp": 4,
+      "fp": 15,
+      "fn": 12
+    },
+    "keyperson": {
+      "precision": 0.6923076923076923,
+      "recall": 0.5625,
+      "f1": 0.6206896551724138,
+      "support": 16,
+      "tp": 9,
+      "fp": 4,
+      "fn": 7
+    },
+    "buildingstartdate": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 16,
+      "tp": 0,
+      "fp": 11,
+      "fn": 16
+    },
+    "youthclub": {
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.967741935483871,
+      "support": 16,
+      "tp": 15,
+      "fp": 0,
+      "fn": 1
+    },
+    "imdbid": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 15,
+      "tp": 0,
+      "fp": 0,
+      "fn": 15
+    },
+    "completiondate": {
+      "precision": 0.39285714285714285,
+      "recall": 0.7333333333333333,
+      "f1": 0.5116279069767441,
+      "support": 15,
+      "tp": 11,
+      "fp": 17,
+      "fn": 4
+    },
+    "editor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 15,
+      "tp": 0,
+      "fp": 0,
+      "fn": 15
+    },
+    "ingredient": {
+      "precision": 0.34615384615384615,
+      "recall": 0.6428571428571429,
+      "f1": 0.45,
+      "support": 14,
+      "tp": 9,
+      "fp": 17,
+      "fn": 5
+    },
+    "numberofundergraduatestudents": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 14,
+      "tp": 0,
+      "fp": 0,
+      "fn": 14
+    },
+    "musicalband": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 14,
+      "tp": 0,
+      "fp": 0,
+      "fn": 14
+    },
+    "birthname": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 14,
+      "tp": 0,
+      "fp": 0,
+      "fn": 14
+    },
+    "numberofpostgraduatestudents": {
+      "precision": 0.42857142857142855,
+      "recall": 0.21428571428571427,
+      "f1": 0.2857142857142857,
+      "support": 14,
+      "tp": 3,
+      "fp": 4,
+      "fn": 11
+    },
+    "rotationperiod": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 13,
+      "tp": 0,
+      "fp": 1,
+      "fn": 13
+    },
+    "training": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 12,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12
+    },
+    "productionstartyear": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 12,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12
+    },
+    "servedaschiefoftheastronautofficein": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "support": 12,
+      "tp": 3,
+      "fp": 0,
+      "fn": 9
+    },
+    "fullname": {
+      "precision": 0.21875,
+      "recall": 0.5833333333333334,
+      "f1": 0.31818181818181823,
+      "support": 12,
+      "tp": 7,
+      "fp": 25,
+      "fn": 5
+    },
+    "manufacturer": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 11,
+      "tp": 0,
+      "fp": 16,
+      "fn": 11
+    },
+    "hastoitswest": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 11,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0
+    },
+    "runwaysurfacetype": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 11,
+      "tp": 0,
+      "fp": 0,
+      "fn": 11
+    },
+    "ethnicgroup": {
+      "precision": 0.16,
+      "recall": 0.7272727272727273,
+      "f1": 0.2622950819672131,
+      "support": 11,
+      "tp": 8,
+      "fp": 42,
+      "fn": 3
+    },
+    "stylisticorigin": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 11,
+      "tp": 0,
+      "fp": 55,
+      "fn": 11
+    },
+    "weight": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 10,
+      "tp": 0,
+      "fp": 4,
+      "fn": 10
+    },
+    "numberofemployees": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "support": 10,
+      "tp": 10,
+      "fp": 5,
+      "fn": 0
+    },
+    "manager": {
+      "precision": 0.18,
+      "recall": 0.9,
+      "f1": 0.3,
+      "support": 10,
+      "tp": 9,
+      "fp": 41,
+      "fn": 1
+    },
+    "productionendyear": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 10,
+      "tp": 0,
+      "fp": 0,
+      "fn": 10
+    },
+    "builder": {
+      "precision": 0.5625,
+      "recall": 0.9,
+      "f1": 0.6923076923076923,
+      "support": 10,
+      "tp": 9,
+      "fp": 7,
+      "fn": 1
+    },
+    "engine": {
+      "precision": 0.7272727272727273,
+      "recall": 0.8888888888888888,
+      "f1": 0.7999999999999999,
+      "support": 9,
+      "tp": 8,
+      "fp": 3,
+      "fn": 1
+    },
+    "origin": {
+      "precision": 0.2222222222222222,
+      "recall": 0.4444444444444444,
+      "f1": 0.2962962962962963,
+      "support": 9,
+      "tp": 4,
+      "fp": 14,
+      "fn": 5
+    },
+    "epoch": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 9,
+      "tp": 0,
+      "fp": 44,
+      "fn": 9
+    },
+    "cylindercount": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1": 0.8888888888888888,
+      "support": 9,
+      "tp": 8,
+      "fp": 1,
+      "fn": 1
+    },
+    "netincome": {
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1": 0.9411764705882353,
+      "support": 9,
+      "tp": 8,
+      "fp": 0,
+      "fn": 1
+    },
+    "album": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 9,
+      "tp": 0,
+      "fp": 0,
+      "fn": 9
+    },
+    "longname": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 9,
+      "tp": 0,
+      "fp": 0,
+      "fn": 9
+    },
+    "firstaired": {
+      "precision": 0.6153846153846154,
+      "recall": 0.8888888888888888,
+      "f1": 0.7272727272727274,
+      "support": 9,
+      "tp": 8,
+      "fp": 5,
+      "fn": 1
+    },
+    "bodystyle": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 9,
+      "tp": 0,
+      "fp": 5,
+      "fn": 9
+    },
+    "birthyear": {
+      "precision": 0.037037037037037035,
+      "recall": 0.125,
+      "f1": 0.05714285714285714,
+      "support": 8,
+      "tp": 1,
+      "fp": 26,
+      "fn": 7
+    },
+    "inofficewhilepresident": {
+      "precision": 0.3333333333333333,
+      "recall": 0.125,
+      "f1": 0.18181818181818182,
+      "support": 8,
+      "tp": 1,
+      "fp": 2,
+      "fn": 7
+    },
+    "successor": {
+      "precision": 0.29411764705882354,
+      "recall": 0.625,
+      "f1": 0.4,
+      "support": 8,
+      "tp": 5,
+      "fp": 12,
+      "fn": 3
+    },
+    "nickname": {
+      "precision": 0.625,
+      "recall": 0.625,
+      "f1": 0.625,
+      "support": 8,
+      "tp": 5,
+      "fp": 3,
+      "fn": 3
+    },
+    "hastoitssouthwest": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    "musicsubgenre": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 8,
+      "tp": 0,
+      "fp": 4,
+      "fn": 8
+    },
+    "postalcode": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 8,
+      "tp": 0,
+      "fp": 2,
+      "fn": 8
+    },
+    "musicfusiongenre": {
+      "precision": 0.025974025974025976,
+      "recall": 0.25,
+      "f1": 0.047058823529411764,
+      "support": 8,
+      "tp": 2,
+      "fp": 75,
+      "fn": 6
+    },
+    "lastaired": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "support": 8,
+      "tp": 8,
+      "fp": 4,
+      "fn": 0
+    },
+    "subsidiary": {
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1": 0.9333333333333333,
+      "support": 7,
+      "tp": 7,
+      "fp": 1,
+      "fn": 0
+    },
+    "currentclub": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 7,
+      "tp": 0,
+      "fp": 3,
+      "fn": 7
+    },
+    "officiallanguage": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 7,
+      "tp": 0,
+      "fp": 5,
+      "fn": 7
+    },
+    "foundationplace": {
+      "precision": 0.75,
+      "recall": 0.8571428571428571,
+      "f1": 0.7999999999999999,
+      "support": 7,
+      "tp": 6,
+      "fp": 2,
+      "fn": 1
+    },
+    "foundedby": {
+      "precision": 1.0,
+      "recall": 0.2857142857142857,
+      "f1": 0.4444444444444445,
+      "support": 7,
+      "tp": 2,
+      "fp": 0,
+      "fn": 5
+    },
+    "budget": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7
+    },
+    "office": {
+      "precision": 0.5,
+      "recall": 0.8333333333333334,
+      "f1": 0.625,
+      "support": 6,
+      "tp": 5,
+      "fp": 5,
+      "fn": 1
+    },
+    "mainingredient": {
+      "precision": 0.625,
+      "recall": 0.8333333333333334,
+      "f1": 0.7142857142857143,
+      "support": 6,
+      "tp": 5,
+      "fp": 3,
+      "fn": 1
+    },
+    "founder": {
+      "precision": 0.35714285714285715,
+      "recall": 0.8333333333333334,
+      "f1": 0.5,
+      "support": 6,
+      "tp": 5,
+      "fp": 9,
+      "fn": 1
+    },
+    "parentcompany": {
+      "precision": 0.08695652173913043,
+      "recall": 0.3333333333333333,
+      "f1": 0.13793103448275862,
+      "support": 6,
+      "tp": 2,
+      "fp": 21,
+      "fn": 4
+    },
+    "format": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 6,
+      "tp": 0,
+      "fp": 0,
+      "fn": 6
+    },
+    "deathyear": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5,
+      "tp": 0,
+      "fp": 6,
+      "fn": 5
+    },
+    "party": {
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1": 0.7692307692307693,
+      "support": 5,
+      "tp": 5,
+      "fp": 3,
+      "fn": 0
+    },
+    "areacode": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5,
+      "tp": 0,
+      "fp": 8,
+      "fn": 5
+    },
+    "capital": {
+      "precision": 0.11538461538461539,
+      "recall": 0.6,
+      "f1": 0.1935483870967742,
+      "support": 5,
+      "tp": 3,
+      "fp": 23,
+      "fn": 2
+    },
+    "selectedbynasa": {
+      "precision": 0.26666666666666666,
+      "recall": 0.8,
+      "f1": 0.4,
+      "support": 5,
+      "tp": 4,
+      "fp": 11,
+      "fn": 1
+    },
+    "chancellor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 5
+    },
+    "foundingyear": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 5
+    },
+    "powertype": {
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1": 0.7692307692307693,
+      "support": 5,
+      "tp": 5,
+      "fp": 3,
+      "fn": 0
+    },
+    "formerbandmember": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 5
+    },
+    "populationtotal": {
+      "precision": 0.3333333333333333,
+      "recall": 0.2,
+      "f1": 0.25,
+      "support": 5,
+      "tp": 1,
+      "fp": 2,
+      "fn": 4
+    },
+    "service": {
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.33333333333333337,
+      "support": 5,
+      "tp": 1,
+      "fp": 0,
+      "fn": 4
+    },
+    "operatingincome": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "support": 4,
+      "tp": 4,
+      "fp": 2,
+      "fn": 0
+    },
+    "status": {
+      "precision": 0.10714285714285714,
+      "recall": 0.75,
+      "f1": 0.1875,
+      "support": 4,
+      "tp": 3,
+      "fp": 25,
+      "fn": 1
+    },
+    "architecturalstyle": {
+      "precision": 0.4,
+      "recall": 0.5,
+      "f1": 0.4444444444444445,
+      "support": 4,
+      "tp": 2,
+      "fp": 3,
+      "fn": 2
+    },
+    "motto": {
+      "precision": 0.3333333333333333,
+      "recall": 0.25,
+      "f1": 0.28571428571428575,
+      "support": 4,
+      "tp": 1,
+      "fp": 2,
+      "fn": 3
+    },
+    "debutteam": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "support": 4,
+      "tp": 3,
+      "fp": 1,
+      "fn": 1
+    },
+    "revenue": {
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1": 0.7272727272727273,
+      "support": 4,
+      "tp": 4,
+      "fp": 3,
+      "fn": 0
+    },
+    "president": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "support": 4,
+      "tp": 4,
+      "fp": 2,
+      "fn": 0
+    },
+    "tenant": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3,
+      "tp": 0,
+      "fp": 2,
+      "fn": 3
+    },
+    "musicalartist": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "gridreference": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "numberoflocations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0
+    },
+    "certification": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "dateofretirement": {
+      "precision": 0.2,
+      "recall": 0.6666666666666666,
+      "f1": 0.30769230769230765,
+      "support": 3,
+      "tp": 2,
+      "fp": 8,
+      "fn": 1
+    },
+    "regionserved": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571,
+      "support": 3,
+      "tp": 3,
+      "fp": 1,
+      "fn": 0
+    },
+    "sportsoffered": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "cosparid": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "academicstaffsize": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 3,
+      "fn": 2
+    },
+    "vicechancellor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "background": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 10,
+      "fn": 2
+    },
+    "formername": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 2,
+      "fn": 2
+    },
+    "timeshiftchannel": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "notablework": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 9,
+      "fn": 2
+    },
+    "derivative": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 5,
+      "fn": 2
+    },
+    "bird": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "support": 2,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "populationmetrodensity": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "anthem": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 1,
+      "fn": 2
+    },
+    "percentageofareawater": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "totalproduction": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "meaning": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "religion": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 3,
+      "fn": 2
+    },
+    "areaofwater": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 4,
+      "fn": 2
+    },
+    "child": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "series": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "distributinglabel": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "dedicatedto": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "support": 1,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0
+    },
+    "areametro": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "extinctiondate": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "designer": {
+      "precision": 0.06666666666666667,
+      "recall": 1.0,
+      "f1": 0.125,
+      "support": 1,
+      "tp": 1,
+      "fp": 14,
+      "fn": 0
+    },
+    "leaderparty": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "higher": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "support": 1,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0
+    },
+    "draftround": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "iso6392code": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "sisterstation": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "chairmantitle": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "iso6391code": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "nativename": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "spokenin": {
+      "precision": 0.024390243902439025,
+      "recall": 1.0,
+      "f1": 0.047619047619047616,
+      "support": 1,
+      "tp": 1,
+      "fp": 40,
+      "fn": 0
+    },
+    "dissolutionyear": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "transportaircraft": {
+      "precision": 0.25,
+      "recall": 1.0,
+      "f1": 0.4,
+      "support": 1,
+      "tp": 1,
+      "fp": 3,
+      "fn": 0
+    },
+    "headquarter": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1,
+      "tp": 0,
+      "fp": 4,
+      "fn": 1
+    },
+    "ceremonialcounty": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "senators": {
+      "precision": 0.25,
+      "recall": 1.0,
+      "f1": 0.4,
+      "support": 1,
+      "tp": 1,
+      "fp": 3,
+      "fn": 0
+    },
+    "numberofpages": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "errors": {
+    "near_miss": 191,
+    "missing": 3687,
+    "hallucination": 2978,
+    "wrong_subject": 114,
+    "spurious": 305,
+    "wrong_predicate": 16,
+    "wrong_object": 61,
+    "n_false_positive": 3474,
+    "n_false_negative": 3878,
+    "over_generation_rate": 0.14727374929735806,
+    "under_generation_rate": 0.28780213603147836
+  },
+  "decode_time_s": 44.68927359580994
+}

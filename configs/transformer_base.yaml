@@ -1,0 +1,37 @@
+# Baseline: original Transformer-base (Vaswani et al., 2017)
+seed: 42
+vocab_size: 16000          # shared byte-level BPE, trained on train split only
+max_src_len: 192           # tokens (covers 100% of train texts, see run_info.json)
+max_tgt_len: 256
+
+d_model: 512
+n_heads: 8
+n_encoder_layers: 6
+n_decoder_layers: 6
+d_ff: 2048
+dropout: 0.1
+attn_dropout: 0.1
+norm_position: post        # Post-LN as in the paper
+norm_type: layernorm
+pos_encoding: sinusoidal
+ffn_type: relu
+tie_embeddings: true       # shared src/tgt embedding + pre-softmax projection
+
+batch_size: 64
+epochs: 40
+lr_schedule: noam          # d^-0.5 * min(step^-0.5, step * warmup^-1.5)
+warmup_steps: 4000
+lr_factor: 1.0
+adam_betas: [0.9, 0.98]
+adam_eps: 1.0e-9
+label_smoothing: 0.1
+grad_clip: 1.0
+amp: true
+
+triple_shuffle: false
+eval_every: 2              # greedy-decode the validation set every 2 epochs
+patience: 5                # early stopping (in evaluations) on val micro-F1
+test_decodings: [greedy, beam]
+beam_size: 4
+length_penalty: 0.6
+eval_batch_size: 128

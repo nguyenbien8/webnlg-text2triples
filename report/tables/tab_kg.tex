@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Knowledge graph merged from all test texts: triples before/after de-duplication, entities, relations and KG-level P/R/F1 (\%) against the gold KG.}
+\label{tab:kg}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lccccccc}
+\toprule
+System & Triples & Unique & Ent. & Rel. & P & R & F1 \\
+\midrule
+TF-base & 5210 & 1677 & 1405 & 243 & 14.85 & 32.34 & 20.35 \\
+TF-impr. & 5341 & 1873 & 1347 & 260 & 14.90 & 36.23 & 21.11 \\
+TF-copy+sub. & 5534 & 2881 & 1790 & 246 & 10.69 & 40.00 & 16.87 \\
+Qwen-SFT & 6346 & 2548 & 1443 & 433 & 19.27 & 63.77 & 29.60 \\
+Qwen-GRPO & 6164 & 2328 & 1308 & 441 & 21.56 & 65.19 & 32.41 \\
+\midrule Gold & 5639 & 770 & 718 & 220 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

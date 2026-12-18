@@ -1,0 +1,15 @@
+torch>=2.1
+transformers>=4.45
+peft>=0.12
+datasets>=2.19
+tokenizers>=0.19
+huggingface_hub>=0.23
+accelerate>=0.30
+numpy
+pandas
+pyyaml
+matplotlib
+networkx
+pytest
+# optional, only for finetune: qlora
+# bitsandbytes>=0.43

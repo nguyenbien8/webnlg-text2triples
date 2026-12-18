@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{Error analysis on the test set: false positives (FP) and false negatives (FN) by type (counts), over/under-generation (share of texts with more/fewer predicted than gold triples).}
+\label{tab:errors}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccc}
+\toprule
+Error type & TF-base & TF-impr. & TF-copy+sub. & Qwen-SFT & Qwen-GRPO \\
+\midrule
+FP: wrong relation & 14 & 10 & 100 & 371 & 423 \\
+FP: wrong subject & 67 & 157 & 292 & 700 & 673 \\
+FP: wrong object & 75 & 53 & 407 & 433 & 426 \\
+FP: inverted direction & 0 & 0 & 5 & 9 & 6 \\
+FP: hallucinated entity & 3688 & 3049 & 1618 & 831 & 586 \\
+FP: spurious (grounded) & 109 & 281 & 1186 & 1385 & 1302 \\
+\textit{FP total} & 3953 & 3550 & 3608 & 3729 & 3416 \\ \midrule
+FN: near miss & 150 & 218 & 781 & 1476 & 1491 \\
+FN: missing triple & 4233 & 3630 & 2932 & 1546 & 1400 \\
+\textit{FN total} & 4383 & 3848 & 3713 & 3022 & 2891 \\
+\midrule
+over-generation (\%) & 22.32 & 16.75 & 19.22 & 29.17 & 24.62 \\
+under-generation (\%) & 34.68 & 26.98 & 21.70 & 7.70 & 7.93 \\
+unparsable (\%) & 0.34 & 0.22 & 0.28 & 0.56 & 0.51 \\
+\bottomrule
+\end{tabular}
+\end{table}

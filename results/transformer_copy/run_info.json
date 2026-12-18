@@ -1,0 +1,100 @@
+{
+  "model": "transformer_from_scratch",
+  "seed": 42,
+  "parameters": {
+    "total": 52167681,
+    "trainable": 52167681
+  },
+  "best_epoch": 34,
+  "best_val_micro_f1": 0.9320327902874338,
+  "epochs_run": 40,
+  "train_time_s": 4094.7304875850677,
+  "total_wall_time_s": 4580.48370552063,
+  "peak_gpu_mem_gb": 7.12,
+  "max_src_len": 192,
+  "max_tgt_len": 256,
+  "length_stats": {
+    "vocab_size": 14233,
+    "src_len_p50_p95_p99_max": [
+      22.0,
+      45.0,
+      56.0,
+      84
+    ],
+    "tgt_len_p50_p95_p99_max": [
+      27.0,
+      57.0,
+      73.0,
+      112
+    ],
+    "src_truncated_frac": 0.0,
+    "tgt_truncated_frac": 0.0
+  },
+  "hardware": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "cpu_count": 4,
+    "cuda_available": true,
+    "cuda": "13.0",
+    "gpus": [
+      {
+        "name": "Tesla T4",
+        "memory_gb": 14.6
+      }
+    ],
+    "transformers": "5.20.2",
+    "peft": "0.21.2"
+  },
+  "results": {
+    "validation_greedy": {
+      "n": 1667,
+      "micro_precision": 0.9364053377814846,
+      "micro_recall": 0.9277008882462301,
+      "micro_f1": 0.9320327902874338,
+      "macro_precision": 0.9318836232753449,
+      "macro_recall": 0.9261804781900762,
+      "macro_f1": 0.9269198308190509,
+      "exact_set_acc": 0.7858428314337133,
+      "unparsable_rate": 0.0005998800239952009,
+      "n_pred": 4796,
+      "n_gold": 4841,
+      "tp": 4491,
+      "strict_micro_f1": 0.9127321780637129,
+      "duplicate_rate": 0.011337868480725623
+    },
+    "test_greedy": {
+      "n": 1779,
+      "micro_precision": 0.31919970631424377,
+      "micro_recall": 0.30838801205887567,
+      "micro_f1": 0.31370073058537024,
+      "macro_precision": 0.2636259000508579,
+      "macro_recall": 0.2552289943520972,
+      "macro_f1": 0.25764837872763674,
+      "exact_set_acc": 0.14165261382799327,
+      "unparsable_rate": 0.016301292861157952,
+      "n_pred": 5448,
+      "n_gold": 5639,
+      "tp": 1739,
+      "strict_micro_f1": 0.31225759898980787,
+      "duplicate_rate": 0.012506797172376292
+    },
+    "test_beam": {
+      "n": 1779,
+      "micro_precision": 0.33824655436447165,
+      "micro_recall": 0.31335343145947864,
+      "micro_f1": 0.32532449599558133,
+      "macro_precision": 0.26836906769453145,
+      "macro_recall": 0.25885864182660134,
+      "macro_f1": 0.26200663991557754,
+      "exact_set_acc": 0.15458122540753233,
+      "unparsable_rate": 0.01011804384485666,
+      "n_pred": 5224,
+      "n_gold": 5639,
+      "tp": 1767,
+      "strict_micro_f1": 0.3240357175734144,
+      "duplicate_rate": 0.012849584278155708
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "finetune": "lora",
+  "config": {
+    "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "seed": 42,
+    "dtype": "auto",
+    "finetune": "lora",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "lora_target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "max_seq_len": 512,
+    "epochs": 2,
+    "lr": 0.0002,
+    "per_device_batch_size": 8,
+    "grad_accum": 2,
+    "warmup_ratio": 0.03,
+    "scheduler": "cosine",
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "gradient_checkpointing": true,
+    "logging_steps": 20,
+    "eval_steps": 400,
+    "val_subset": 500,
+    "triple_shuffle": false,
+    "train_limit": null,
+    "predict_after": true,
+    "predict_splits": [
+      "validation",
+      "test"
+    ],
+    "predict_batch_size": 32,
+    "max_new_tokens": 320
+  },
+  "parameters": {
+    "total": 1562179072,
+    "trainable": 18464768
+  },
+  "best_checkpoint": "outputs/qwen_sft/checkpoints/checkpoint-2216",
+  "best_eval_loss": 0.03685047850012779,
+  "train_time_s": 8244.7117,
+  "gpu_hours": 4.580395388888888,
+  "n_gpu": 2,
+  "peak_gpu_mem_gb": 8.84,
+  "seq_len_stats": {
+    "p50": 181,
+    "p99": 319,
+    "max_sampled": 372
+  },
+  "effective_batch_size": 32,
+  "train_metrics": {
+    "train_runtime": 8244.7117,
+    "train_samples_per_second": 8.594,
+    "train_steps_per_second": 0.269,
+    "total_flos": 1.4279336008246886e+17,
+    "train_loss": 0.054338575081919936,
+    "epoch": 2.0
+  },
+  "hardware": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "cpu_count": 4,
+    "cuda_available": true,
+    "cuda": "13.0",
+    "gpus": [
+      {
+        "name": "Tesla T4",
+        "memory_gb": 14.6
+      },
+      {
+        "name": "Tesla T4",
+        "memory_gb": 14.6
+      }
+    ],
+    "transformers": "5.20.2",
+    "peft": "0.21.2"
+  }
+}

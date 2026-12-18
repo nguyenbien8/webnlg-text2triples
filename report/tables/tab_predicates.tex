@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\caption{Test F1 (\%) for the 15 most frequent relations (gold support in parentheses).}
+\label{tab:predicates}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccc}
+\toprule
+Relation & TF-base & TF-impr. & TF-copy+sub. & Qwen-SFT & Qwen-GRPO \\
+\midrule
+birthplace (259) & 19.55 & 26.25 & 33.62 & 43.44 & \textbf{49.71} \\
+location (203) & 48.29 & 57.81 & 57.77 & 75.97 & \textbf{78.57} \\
+birthdate (187) & 20.07 & 25.21 & 35.77 & 69.21 & \textbf{74.39} \\
+genre (172) & 10.00 & 17.12 & 14.08 & 16.88 & \textbf{18.99} \\
+country (163) & 44.76 & 51.65 & 63.36 & 55.56 & \textbf{66.13} \\
+runtime (154) & \textbf{0.00} & \textbf{0.00} & \textbf{0.00} & \textbf{0.00} & \textbf{0.00} \\
+producer (151) & 0.00 & 0.00 & 0.00 & 18.92 & \textbf{22.52} \\
+starring (133) & 17.18 & 18.28 & 15.23 & 33.73 & \textbf{41.73} \\
+director (128) & 13.14 & 23.13 & 19.16 & 40.94 & \textbf{41.86} \\
+nationality (111) & 17.39 & 21.05 & 22.40 & 27.67 & \textbf{29.75} \\
+deathplace (104) & 36.61 & 40.54 & 39.33 & 60.44 & \textbf{61.26} \\
+followedby (94) & 0.00 & 0.00 & 0.00 & 14.40 & \textbf{15.75} \\
+writer (91) & 0.00 & 0.00 & 0.00 & 5.83 & \textbf{7.62} \\
+precededby (88) & 2.04 & 4.44 & 3.36 & \textbf{13.21} & \textbf{13.21} \\
+city (82) & 47.41 & 53.09 & 53.85 & 61.70 & \textbf{66.67} \\
+\bottomrule
+\end{tabular}
+\end{table}

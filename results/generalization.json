@@ -1,0 +1,115 @@
+{
+  "overlap": {
+    "validation": {
+      "triples_seen_in_train": 0.9919438132617228,
+      "entity_mentions_seen": 0.9977277422020244,
+      "texts_all_entities_seen": 0.9874025194961008
+    },
+    "test": {
+      "triples_seen_in_train": 0.36619968079446713,
+      "entity_mentions_seen": 0.4186912573151268,
+      "texts_all_entities_seen": 0.2922990444069702
+    }
+  },
+  "systems": {
+    "transformer_base": {
+      "label": "Transformer-base (beam)",
+      "recall_seen_triples": 0.6082324455205811,
+      "n_gold_seen": 2065,
+      "recall_novel_triples": 0.0,
+      "n_gold_novel": 3574,
+      "f1_texts_known_entities": 0.6711736073553273,
+      "f1_texts_new_entities": 0.004195804195804196,
+      "pred_copied_from_train": 0.8585141101938952,
+      "fp_copied_from_train": 0.8135593220338984
+    },
+    "transformer_improved": {
+      "label": "Improved Transformer (beam)",
+      "recall_seen_triples": 0.8663438256658595,
+      "n_gold_seen": 2065,
+      "recall_novel_triples": 0.0005595970900951316,
+      "n_gold_novel": 3574,
+      "f1_texts_known_entities": 0.8847788052986755,
+      "f1_texts_new_entities": 0.006018054162487463,
+      "pred_copied_from_train": 0.6848904699494477,
+      "fp_copied_from_train": 0.5264788732394367
+    },
+    "transformer_surface": {
+      "label": "\\quad + surface targets",
+      "recall_seen_triples": 0.8523002421307506,
+      "n_gold_seen": 2065,
+      "recall_novel_triples": 0.0002797985450475658,
+      "n_gold_novel": 3574,
+      "f1_texts_known_entities": 0.8735863282231716,
+      "f1_texts_new_entities": 0.006671501087744742,
+      "pred_copied_from_train": 0.6964660936007641,
+      "fp_copied_from_train": 0.5428900402993667
+    },
+    "transformer_copy": {
+      "label": "\\quad + surface + copy",
+      "recall_seen_triples": 0.8547215496368039,
+      "n_gold_seen": 2065,
+      "recall_novel_triples": 0.0005595970900951316,
+      "n_gold_novel": 3574,
+      "f1_texts_known_entities": 0.8763481314271384,
+      "f1_texts_new_entities": 0.005817335660267597,
+      "pred_copied_from_train": 0.48794027565084225,
+      "fp_copied_from_train": 0.22678623083598495
+    },
+    "transformer_surface_sub": {
+      "label": "\\quad + surface + ent.\\ subst.",
+      "recall_seen_triples": 0.864406779661017,
+      "n_gold_seen": 2065,
+      "recall_novel_triples": 0.0013989927252378287,
+      "n_gold_novel": 3574,
+      "f1_texts_known_entities": 0.8846153846153846,
+      "f1_texts_new_entities": 0.005177817141299904,
+      "pred_copied_from_train": 0.35518934081346426,
+      "fp_copied_from_train": 0.06157383750638733
+    },
+    "transformer_copy_sub": {
+      "label": "\\quad + surface + copy + ent.\\ subst.",
+      "recall_seen_triples": 0.85181598062954,
+      "n_gold_seen": 2065,
+      "recall_novel_triples": 0.046726357022943484,
+      "n_gold_novel": 3574,
+      "f1_texts_known_entities": 0.8774842767295598,
+      "f1_texts_new_entities": 0.050569602667407614,
+      "pred_copied_from_train": 0.34007950849295265,
+      "fp_copied_from_train": 0.03409090909090909
+    },
+    "qwen_zeroshot": {
+      "label": "Qwen zero-shot",
+      "recall_seen_triples": 0.12203389830508475,
+      "n_gold_seen": 2065,
+      "recall_novel_triples": 0.13514269725797426,
+      "n_gold_novel": 3574,
+      "f1_texts_known_entities": 0.1227471992206527,
+      "f1_texts_new_entities": 0.13271053716169803,
+      "pred_copied_from_train": 0.04768534632788026,
+      "fp_copied_from_train": 0.004390341249251646
+    },
+    "qwen_sft": {
+      "label": "Qwen LoRA-SFT",
+      "recall_seen_triples": 0.876997578692494,
+      "n_gold_seen": 2065,
+      "recall_novel_triples": 0.225517627308338,
+      "n_gold_novel": 3574,
+      "f1_texts_known_entities": 0.8633301251203079,
+      "f1_texts_new_entities": 0.21024396474645551,
+      "pred_copied_from_train": 0.3080680743775607,
+      "fp_copied_from_train": 0.038616251005631534
+    },
+    "qwen_grpo": {
+      "label": "Qwen SFT+GRPO",
+      "recall_seen_triples": 0.8847457627118644,
+      "n_gold_seen": 2065,
+      "recall_novel_triples": 0.2576944599888081,
+      "n_gold_novel": 3574,
+      "f1_texts_known_entities": 0.8752417794970986,
+      "f1_texts_new_entities": 0.2446850136950567,
+      "pred_copied_from_train": 0.313919532770928,
+      "fp_copied_from_train": 0.03161592505854801
+    }
+  }
+}

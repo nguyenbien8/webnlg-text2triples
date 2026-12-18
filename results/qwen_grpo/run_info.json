@@ -1,0 +1,92 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "method": "SFT+GRPO",
+  "config": {
+    "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "sft_adapter": "outputs/qwen_sft/adapter",
+    "seed": 42,
+    "dtype": "auto",
+    "steps": 300,
+    "prompts_per_step": 8,
+    "num_generations": 4,
+    "temperature": 0.9,
+    "top_p": 0.95,
+    "max_new_tokens": 256,
+    "lr": 2e-05,
+    "beta": 0.04,
+    "micro_batch": 4,
+    "grad_clip": 1.0,
+    "format_penalty": 0.5,
+    "min_triples": 2,
+    "eval_every": 50,
+    "val_subset": 300,
+    "eval_batch_size": 32,
+    "gradient_checkpointing": true,
+    "predict_after": true,
+    "predict_splits": [
+      "validation",
+      "test"
+    ],
+    "predict_batch_size": 32,
+    "predict_max_new_tokens": 320
+  },
+  "best_step": 50,
+  "best_val_micro_f1_subset": 0.9336410848240047,
+  "train_time_s": 3878.462017774582,
+  "gpu_hours": 1.0773505604929394,
+  "peak_gpu_mem_gb": 4.48,
+  "hardware": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "cpu_count": 4,
+    "cuda_available": true,
+    "cuda": "13.0",
+    "gpus": [
+      {
+        "name": "Tesla T4",
+        "memory_gb": 14.6
+      }
+    ],
+    "transformers": "5.20.2",
+    "peft": "0.21.2"
+  },
+  "results": {
+    "validation_greedy": {
+      "n": 1667,
+      "micro_precision": 0.9348547717842324,
+      "micro_recall": 0.9307994216071059,
+      "micro_f1": 0.9328226891626126,
+      "macro_precision": 0.9334118890507613,
+      "macro_recall": 0.9304481960750708,
+      "macro_f1": 0.9307807635942009,
+      "exact_set_acc": 0.8116376724655069,
+      "unparsable_rate": 0.0005998800239952009,
+      "n_pred": 4820,
+      "n_gold": 4841,
+      "tp": 4506,
+      "strict_micro_f1": 0.9313735638132699,
+      "duplicate_rate": 0.0006220194899440182,
+      "decode_time_s": 219.25504684448242
+    },
+    "test_greedy": {
+      "n": 1779,
+      "micro_precision": 0.44581440622972096,
+      "micro_recall": 0.48732044688774606,
+      "micro_f1": 0.4656443277132932,
+      "macro_precision": 0.47020348023720704,
+      "macro_recall": 0.4742551995503092,
+      "macro_f1": 0.47032680485462947,
+      "exact_set_acc": 0.28161888701517707,
+      "unparsable_rate": 0.00505902192242833,
+      "n_pred": 6164,
+      "n_gold": 5639,
+      "tp": 2748,
+      "strict_micro_f1": 0.44903838007286284,
+      "duplicate_rate": 0.0077269800386349004,
+      "decode_time_s": 341.2572238445282
+    }
+  },
+  "total_wall_time_s": 4439.386365890503
+}

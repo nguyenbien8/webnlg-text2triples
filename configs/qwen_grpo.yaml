@@ -1,0 +1,28 @@
+# Improvement for the LLM: GRPO reinforcement learning initialised from the SFT adapter
+model_name: Qwen/Qwen2.5-1.5B-Instruct
+sft_adapter: outputs/qwen_sft/adapter
+seed: 42
+dtype: auto
+
+steps: 300
+prompts_per_step: 8
+num_generations: 4          # group size G
+temperature: 0.9
+top_p: 0.95
+max_new_tokens: 256
+lr: 2.0e-5
+beta: 0.04                  # KL weight to the frozen SFT policy
+micro_batch: 4
+grad_clip: 1.0
+format_penalty: 0.5         # reward = F1 - 0.5 * [unparsable]
+min_triples: 2              # sample RL prompts with >= 2 triples (where SFT still errs)
+gradient_checkpointing: true
+
+eval_every: 50
+val_subset: 300
+eval_batch_size: 32
+
+predict_after: true
+predict_splits: [validation, test]
+predict_batch_size: 32
+predict_max_new_tokens: 320

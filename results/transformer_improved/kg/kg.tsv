@@ -1,0 +1,1874 @@
+subject	predicate	object	support
+(19255)_1994_VK8	almaMater	University_of_Comic_Book_Arts	4
+(19255)_1994_VK8	apoapsis	6603633000.0 (kilometres)	4
+(19255)_1994_VK8	background	"non_vocal_instrumentalist"	1
+(19255)_1994_VK8	birthDate	1921-04-14	1
+(19255)_1994_VK8	birthPlace	German_Empire	5
+(19255)_1994_VK8	birthPlace	Karl,_Maryland	1
+(19255)_1994_VK8	deathDate	"1966-02-28"	3
+(19255)_1994_VK8	deathDate	"1998-07-21"	1
+(19255)_1994_VK8	deathPlace	1994	1
+(19255)_1994_VK8	deathPlace	2	4
+(19255)_1994_VK8	deathPlace	Göttingen	1
+(19255)_1994_VK8	deathPlace	St._Louis	7
+(19255)_1994_VK8	deathPlace	West_Germany	2
+(19255)_1994_VK8	density	2.0 (gramPerCubicCentimetres)	4
+(19255)_1994_VK8	epoch	2006-12-31	24
+(19255)_1994_VK8	escapeVelocity	0.0925 (kilometrePerSeconds)	5
+(19255)_1994_VK8	height	2.0 (centimetres)	1
+(19255)_1994_VK8	launchSite	Mid-Atlantic_Regional_Spaceport	1
+(19255)_1994_VK8	militaryBranch	2.0 (gramPerCubicCentimetres)	1
+(19255)_1994_VK8	orbitalPeriod	8788850000.0	11
+(19255)_1994_VK8	periapsis	416136000000.0	1
+(19255)_1994_VK8	status	"Deceased"	14
+(19255)_1994_VK8	status	"Retired"	1
+(66063)_1998_RO1	density	3.9 (gramPerCubicCentimetres)	1
+(66063)_1998_RO1	discoverer	Lincoln_Near-Earth_Asteroid_Research	1
+(66063)_1998_RO1	epoch	2006-12-31	1
+(66063)_1998_RO1	epoch	2013-07-27	1
+(66063)_1998_RO1	orbitalPeriod	360.29 (days)	1
+(66063)_1998_RO1	periapsis	416136000000.0	1
+(66391)_1999_KW4	density	2.0 (gramPerCubicCentimetres)	2
+(66391)_1999_KW4	discovered	1868-08-11	1
+(66391)_1999_KW4	discoverer	T._S._Thakur	1
+(66391)_1999_KW4	epoch	2006-12-31	1
+(66391)_1999_KW4	epoch	2011-07-14	2
+(66391)_1999_KW4	formerName	"2 ×5"	1
+(66391)_1999_KW4	periapsis	29919600000.0	2
+(66391)_New_York_City	density	2.7 (gramPerCubicCentimetres)	1
+1_Decembrie_1918_University	numberOfStudents	16000	3
+1._FC_Köln	academicStaffSize	737	1
+1._FC_Köln	affiliation	Visvesvaraya_Technological_University	2
+1._FC_Köln	fullName	"Association Football Club Fylde"	1
+1._FC_Köln	fullName	"Associazione Sportiva Roma S.5"	1
+1._FC_Köln	manager	Peter_Stöger	1
+1._FC_Köln	numberOfMembers	69618	1
+1._FC_Magdeburg	academicStaffSize	737	8
+1._FC_Magdeburg	academicStaffSize	"~500"	1
+1._FC_Magdeburg	affiliation	Visvesvaraya_Technological_University	3
+1._FC_Magdeburg	dean	"Thomas Pallesen"	1
+1._FC_Magdeburg	elevationAboveTheSeaLevel	268.0	1
+1._FC_Magdeburg	established	2000	1
+1._FC_Magdeburg	fullName	"Universitas Apulensis"	1
+1._FC_Magdeburg	ground	AZAL_Arena	1
+1._FC_Magdeburg	ground	Olympic_Stadium_(state)	2
+1._FC_Magdeburg	location	France	1
+1._FC_Magdeburg	manager	Thomas_Doll	2
+1._FC_Magdeburg	numberOfMembers	2900	2
+1._FC_Magdeburg	numberOfMembers	69618	3
+1._FC_Magdeburg	numberOfPostgraduateStudents	700	1
+1._FC_Magdeburg	numberOfStudents	16000	6
+1000_Piazzia	almaMater	University_of_Santiago_de_Compostela	1
+1000_Piazzia	buildingStartDate	"1930"	1
+1000_Piazzia	epoch	2004-03-16	1
+1000_Piazzia	escapeVelocity	0.0252 (kilometrePerSeconds)	1
+1000_Piazzia	formerName	"1967 ED"	1
+103_Hera	apoapsis	437170000.0 (kilometres)	1
+103_Hera	discoverer	B._Zellner	1
+103_Hera	escapeVelocity	0.0482 (kilometrePerSeconds)	1
+103_Hera	periapsis	371240000.0 (kilometres)	1
+1036_Ganymed	discovered	2001-01-09	1
+1036_Ganymed	discoverer	Walter_Baade	1
+107_Camilla	periapsis	479343000.0 (kilometres)	1
+108_St_Georges_Terrace	absoluteMagnitude	1.7	1
+108_St_Georges_Terrace	absoluteMagnitude	11.5 (kilograms)	1
+108_St_Georges_Terrace	absoluteMagnitude	2.5 (kilograms)	1
+108_St_Georges_Terrace	absoluteMagnitude	22.7	1
+108_St_Georges_Terrace	absoluteMagnitude	4.5 (kilograms)	1
+108_St_Georges_Terrace	absoluteMagnitude	4.5 (metres)	1
+108_St_Georges_Terrace	absoluteMagnitude	4.7	2
+108_St_Georges_Terrace	address	"101 Ukrop Way"	1
+108_St_Georges_Terrace	almaMater	University_of_Comic_Book_Arts	1
+108_St_Georges_Terrace	apoapsis	437170000.0 (kilometres)	1
+108_St_Georges_Terrace	apoapsis	511592000.0 (kilometres)	14
+108_St_Georges_Terrace	apoapsis	560937000.0 (kilometres)	1
+108_St_Georges_Terrace	apoapsis	611961000.0 (kilometres)	2
+108_St_Georges_Terrace	architect	HOK_(firm)	1
+108_St_Georges_Terrace	buildingStartDate	1981	2
+108_St_Georges_Terrace	buildingStartDate	"January, 2014"	6
+108_St_Georges_Terrace	completionDate	1988	1
+108_St_Georges_Terrace	cost	"120 million (Australian dollars)"	5
+108_St_Georges_Terrace	discovered	1868-04-11	1
+108_St_Georges_Terrace	discovered	1868-08-11	5
+108_St_Georges_Terrace	discoverer	St._Louis	4
+108_St_Georges_Terrace	epoch	2004-03-11	2
+108_St_Georges_Terrace	epoch	2005-11-26	3
+108_St_Georges_Terrace	epoch	2006-12-31	6
+108_St_Georges_Terrace	floorArea	39500.0 (square metres)	4
+108_St_Georges_Terrace	floorArea	62145.7 (square metres)	1
+108_St_Georges_Terrace	floorCount	50	1
+108_St_Georges_Terrace	height	1.5 (metres)	2
+108_St_Georges_Terrace	height	1.7 (metres)	1
+108_St_Georges_Terrace	location	Germany	2
+108_St_Georges_Terrace	location	Perth	2
+108_St_Georges_Terrace	location	St._Louis	9
+108_St_Georges_Terrace	mass	1.7 (kilograms)	1
+108_St_Georges_Terrace	orbitalPeriod	135589000.0	4
+108_St_Georges_Terrace	orbitalPeriod	16244700.0	3
+108_St_Georges_Terrace	periapsis	296521000.0 (kilometres)	3
+108_St_Georges_Terrace	periapsis	29919600000.0	3
+108_St_Georges_Terrace	periapsis	371240000.0 (kilometres)	1
+108_St_Georges_Terrace	relatedMeanOfTransportation	K2	1
+108_St_Georges_Terrace	rotationPeriod	4.7	1
+108_St_Georges_Terrace	runwayName	"11/29"	1
+109_Felicitas	apoapsis	523329000.0 (kilometres)	1
+109_Felicitas	discoverer	Lincoln_Near-Earth_Asteroid_Research	1
+109_Felicitas	elevationAboveTheSeaLevel	973.0	1
+109_Felicitas	epoch	2006-12-31	1
+109_Felicitas	rotationPeriod	17.7	1
+11_Diagonal_Street	location	South_Africa	1
+11264_Claudiomaccone	epoch	2015-06-27	1
+11th_Mississippi_Infantry_Monument	category	Contributing_property	33
+11th_Mississippi_Infantry_Monument	country	French_people	1
+11th_Mississippi_Infantry_Monument	country	"United States"	15
+11th_Mississippi_Infantry_Monument	established	2000	28
+11th_Mississippi_Infantry_Monument	location	Adams_County,_Pennsylvania	42
+11th_Mississippi_Infantry_Monument	municipality	Gettysburg,_Pennsylvania	20
+11th_Mississippi_Infantry_Monument	state	"Pennsylvania"	10
+14,_New_York	isPartOf	New_Jersey	1
+14th_New_Jersey_Volunteer_Infantry_Monument	affiliation	Visvesvaraya_Technological_University	1
+14th_New_Jersey_Volunteer_Infantry_Monument	category	Historic_districts_in_the_United_States	1
+14th_New_Jersey_Volunteer_Infantry_Monument	country	China	1
+14th_New_Jersey_Volunteer_Infantry_Monument	country	"United States"	4
+14th_New_Jersey_Volunteer_Infantry_Monument	established	"1907-07-17"	1
+14th_New_Jersey_Volunteer_Infantry_Monument	foundingDate	1907-07-14	1
+14th_New_Jersey_Volunteer_Infantry_Monument	motto	"Nurturing Excellence"	1
+14th_New_Jersey_Volunteer_Infantry_Monument	municipality	Gettysburg,_Pennsylvania	1
+14th_New_Jersey_Volunteer_Infantry_Monument	state	New_Jersey	1
+1634:_The_Bavarian_Crisis	author	Eric_Flint	4
+1634:_The_Bavarian_Crisis	author	"Virginia DeMarce and Eric Flint"	1
+1634:_The_Bavarian_Crisis	language	English_language	1
+1634:_The_Bavarian_Crisis	numberOfPages	"448"	1
+1634:_The_Bavarian_Crisis	precededBy	"DeMarce short stories in the The Grantville Gazettes"	2
+1634:_The_Ram_Rebellion	leader	1634:_The_Galileo_Affair	1
+1955_Dodge	birthDate	1981-04-06	1
+1955_Dodge	birthPlace	Tampere	1
+200_Public_Square	architect	HOK_(firm)	2
+200_Public_Square	completionDate	1985	1
+200_Public_Square	floorArea	111484 (square metres)	1
+200_Public_Square	location	Cleveland	2
+300_North_LaSalle	buildingStartDate	"January, England"	1
+300_North_LaSalle	floorCount	60	1
+300_North_LaSalle	location	"East Link Bridge"	1
+320_South_Boston_Building	birthPlace	South_Africa	2
+320_South_Boston_Building	buildingStartDate	"1978"	1
+320_South_Boston_Building	floorCount	22	2
+320_South_Boston_Building	height	1.92 (metres)	2
+320_South_Boston_Building	height	121.92 (metres)	4
+320_South_Boston_Building	location	South_Africa	1
+320_South_Boston_Building	manufacturer	Honda	1
+4.3 (inhabitants per square kilometre)	birthPlace	"Istanbul, Turkey"	1
+A_Glastonbury_Romance	country	United_States	1
+A_Long_Long_Way	country	"Print  & Paperback"	1
+A_Long_Long_Way	followedBy	The_Secret_Scripture	1
+A_Long_Long_Way	publisher	Viking_Press	1
+A_Long_Long_Way	runwayLength	1411.0	1
+A-Rosa_Luna	builder	Neptun_Werft	1
+A-Rosa_Luna	christeningDate	2005-04-04	1
+A-Rosa_Luna	length	125800.0 (millimetres)	3
+A-Rosa_Luna	shipDisplacement	1850.0 (tonnes)	5
+A.C._Cesena	1stRunwaySurfaceType	Poaceae	1
+A.C._Cesena	almaMater	University_of_Texas_at_Austin	1
+A.C._Cesena	birthPlace	United_States	1
+A.C._Cesena	deathPlace	United_States	1
+A.C._Cesena	elevationAboveTheSeaLevel	167.94	1
+A.C._Cesena	elevationAboveTheSeaLevel	62.0	2
+A.C._Cesena	elevationAboveTheSeaLevel	973.0	2
+A.C._Cesena	followedBy	Weymouth_Sands	1
+A.C._Cesena	fullName	"Associazione Calcio ChievoVerona S.p.A."	2
+A.C._Cesena	ground	2004	1
+A.C._Cesena	ground	Estádio_Municipal_Coaracy_da_Mata_Fonseca	2
+A.C._Cesena	ground	Stadio_Dino_Manuzzi	6
+A.C._Cesena	ground	United_Kingdom	1
+A.C._Cesena	iataLocationIdentifier	"AGR"	1
+A.C._Cesena	icaoLocationIdentifier	"KABI"	1
+A.C._Cesena	icaoLocationIdentifier	"VIAG"	5
+A.C._Cesena	league	Serie_B	2
+A.C._Cesena	length	125800.0 (millimetres)	1
+A.C._Cesena	length	253260.0 (millimetres)	1
+A.C._Cesena	location	United_Kingdom	1
+A.C._Cesena	manager	Massimo_Drago	4
+A.C._Cesena	numberOfMembers	23900	1
+A.C._Cesena	operatingOrganisation	Airports_Authority_of_India	1
+A.C._Cesena	operatingOrganisation	Civil_Aviation_Authority_of_India	1
+A.C._Cesena	runwayLength	1411.0	1
+A.C._Cesena	runwayLength	2003.5 (square kilometres)	1
+A.C._Cesena	runwayLength	23900.0	1
+A.C._Cesena	runwayLength	3048.0	1
+A.C._Cesena	runwayLength	4349.0	2
+A.C._Cesena	runwayLength	518.0	1
+A.C._Cesena	runwayName	"08/26"	3
+A.C._Chievo_Verona	ground	Stadio_Marc'Antonio_Bentegodi	1
+A.C._Milan	leader	Siege_of_Petersburg	1
+A.F.C._1909	league	Serie_B	1
+A.F.C._1909	league	Uruguayan_Segunda_División	1
+A.F.C._Blackpool	fullName	"Association Football Club Blackpool"	13
+A.F.C._Blackpool	ground	Blackpool	10
+A.F.C._Blackpool	ground	Olympic_Stadium_(footballer)	1
+A.F.C._Blackpool	ground	St._Louis	9
+A.F.C._Blackpool	leader	Frank_G._Slay	1
+A.F.C._Blackpool	league	Serie_B	1
+A.F.C._Blackpool	manager	Stuart_Parker_(footballer)	14
+A.F.C._Blackpool	numberOfMembers	1500	1
+A.F.C._Blackpool	season	2014	1
+A.F.C._Cesena	ground	Stadio_Dino_Manuzzi	2
+A.F.C._Fylde	fullName	"Association Football Club Fylde"	1
+A.F.C._Fylde	fullName	"Associazione Calcio ChievoVerona S.p.A."	1
+A.F.C._Fylde	ground	Stadio_Dino_Manuzzi	6
+A.F.C._Fylde	ground	Stadio_Olimpico	2
+A.F.C._Fylde	league	English_football_league_system	1
+A.F.C._Fylde	league	Serie_A	3
+A.F.C._Fylde	manager	Massimo_Drago	2
+A.F.C._Fylde	manager	Stuart_Parker_(footballer)	2
+A.S._Daggett	genre	Rock_music	1
+A.S._Gubbio_1910	league	English_Freedom	1
+A.S._Gubbio_1910	league	Serie_B	1
+A.S._Gubbio_1910	shipLaunch	2006-12-31	1
+A.S._Livorno_Calcio	manager	Massimo_Drago	1
+A.S._Roma	followedBy	Weymouth_Sands	1
+A.S._Roma	ground	Stadio_Dino_Manuzzi	1
+A.S._Roma	ground	United_States	1
+A.S._Roma	league	English_language	1
+A.S._Roma	league	Serie_B	1
+A.S._Roma	position	Serie_A	1
+A.S._Roma	shipBeam	32.2	1
+A.S._Roma	successor	John_N._Dempsey	1
+A.T._Charlie_Johnson	associatedBand/associatedMusicalArtist	John_Digweed	1
+A.T._Charlie_Johnson	background	"solo_singer"	1
+A.T._Charlie_Johnson	doctoralAdvisor	Michael_Tinkham	1
+A.T._Charlie_Johnson	numberOfMembers	69618	1
+Aarhus	foundingDate	1907-07-14	1
+Aarhus	governmentType	Magistrate	1
+Aarhus	hasToItsNortheast	Mols	1
+Aarhus_Airport	cityServed	Aarhus	1
+Aarhus_Airport	operatingOrganisation	Aktieselskab	1
+Aaron_Bertram	associatedBand/associatedMusicalArtist	Kids_Imagine_Nation	9
+Aaron_Bertram	associatedBand/associatedMusicalArtist	Suburban_Legends	2
+Aaron_Bertram	genre	Ska_punk	13
+Aaron_Bertram	timeInSpace	"8820.0"(minutes)	2
+Aaron_S._Daggett	award	Purple_Heart	1
+Aaron_S._Daggett	genre	Ska_punk	1
+Aaron_Turner	activeYearsStartYear	1995	12
+Aaron_Turner	associatedBand/associatedMusicalArtist	Greymachine	4
+Aaron_Turner	associatedBand/associatedMusicalArtist	Isis_(band)	2
+Aaron_Turner	associatedBand/associatedMusicalArtist	Lotus_Eaters_(band)	7
+Aaron_Turner	associatedBand/associatedMusicalArtist	Old_Man_Gloom	4
+Aaron_Turner	associatedBand/associatedMusicalArtist	Twilight_(band)	16
+Aaron_Turner	genre	Black_metal	7
+Aaron_Turner	genre	Post-metal	15
+Aaron_Turner	genre	Sludge_metal	1
+Aaron_Turner	instrument	Electric_guitar	5
+Aaron_Turner	instrument	Singing	3
+Aaron_Turner	origin	Massachusetts	1
+Aaron_Turner	origin	United_States	4
+Abarth_1000_GT_Coupé	academicStaffSize	737	1
+Abarth_1000_GT_Coupé	bodyStyle	"Two door coupé"	1
+Abarth_1000_GT_Coupé	dishVariation	Bakewell_tart	1
+Abarth_1000_GT_Coupé	engine	Straight-four_engine	1
+Abarth_1000_GT_Coupé	genre	Post-metal	1
+Abarth_1000_GT_Coupé	numberOfStudents	16000	2
+Abarth_1000_GT_Coupé	wheelbase	2160.0 (millimetres)	3
+Abarth_1000_GT_Coupé	width	1.2 (square kilometres)	2
+Abdul_Taib_Mahmud	party	Parti_Pesaka_Bumiputera_Bersatu	2
+Abdul_Taib_Mahmud	residence	"Demak Jaya, Jalan Bako, Kuching, Sarawak"	1
+Abdul_Taib_Mahmud	residence	Sarawak	1
+Abdulsalami_Abubakar	genre	Post-metal	1
+Abdulsalami_Abubakar	inOfficeWhileVicePresident	Mike_Akhigbe	2
+Abdulsalami_Abubakar	successor	Olusegun_Obasanjo	1
+Abner_(comicsCharacter)	creator	Carmine_Infantino	1
+Abner_(comicsCharacter)	creator	Ernie_Colón	2
+Abner_(footballer)	birthDate	1989-01-01	1
+Abner_(footballer)	birthDate	1989-01-17	1
+Abner_(footballer)	birthDate	1989-01-19	1
+Abner_(footballer)	birthDate	1989-01-30	1
+Abner_(footballer)	birthDate	1996-11-30	1
+Abner_(footballer)	birthPlace	Romania	1
+Abner_(footballer)	birthPlace	Turkey	1
+Abner_(footballer)	club	A.S._Roma	1
+Abner_(footballer)	club	Accrington_Stanley_F.C.	2
+Abner_(footballer)	club	Aldershot_Town_F.C.	2
+Abner_(footballer)	club	C.D._FAS	4
+Abner_(footballer)	club	Coritiba_Foot_Ball_Club	3
+Abner_(footballer)	club	Crewe_Alexandra_F.C.	1
+Abner_(footballer)	club	Pallacanestro_Cantù	1
+Abner_(footballer)	club	Scotland_national_under-19_football_team	1
+Abner_(footballer)	maidenFlight	2008-01-09	1
+Abner_(footballer)	status	"In service"	1
+Abner_W._Sibal	birthDate	1856-09-22	2
+Abner_W._Sibal	birthDate	1921-04-11	1
+Abner_W._Sibal	birthDate	1921-04-23	2
+Abner_W._Sibal	birthDate	1921-05-30	2
+Abner_W._Sibal	birthPlace	England	1
+Abner_W._Sibal	birthPlace	India	1
+Abner_W._Sibal	deathPlace	Alexandria,_Virginia	1
+Abner_W._Sibal	deathPlace	Parkersburg,_West_Virginia	1
+Abner_W._Sibal	militaryBranch	2.032	1
+Abner_W._Sibal	militaryBranch	2.F.C._Bari_1908	1
+Abner_W._Sibal	militaryBranch	United_Kingdom	1
+Abner_W._Sibal	nationality	Germany	1
+Abner_W._Sibal	office	"DeputyL/20R"	1
+Abner_W._Sibal	status	"Retired"	1
+Abradab	birthYear	1989	1
+Abradab	origin	Poland	2
+Abraham_A._Ribicoff	birthPlace	Connecticut	4
+Abraham_A._Ribicoff	birthPlace	United_States	19
+Abraham_A._Ribicoff	birthPlace	"United States Secretary of Health, Education, and Welfare"	1
+Abraham_A._Ribicoff	deathPlace	New_York	1
+Abraham_A._Ribicoff	deathPlace	New_York_City	1
+Abraham_A._Ribicoff	deathPlace	United_States	6
+Abraham_A._Ribicoff	inOfficeWhilePresident	John_F._Kennedy	5
+Abraham_A._Ribicoff	nationality	American	13
+Abraham_A._Ribicoff	nationality	United_States	2
+Abraham_A._Ribicoff	office	"United States Secretary of Health, Education, and Welfare"	5
+Abraham_A._Ribicoff	party	Democratic_Party_(United_States)	3
+Abraham_A._Ribicoff	spouse	Casey_Ribicoff	10
+Abraham_A._Ribicoff	spouse	"Ruth Ribicoff"	14
+Abraham_A._Ribicoff	successor	Anthony_J._Celebrezze	1
+Abraham_A._Ribicoff	successor	John_N._Dempsey	4
+AC_Hotel_Bella_Sky_Copenhagen	tenant	Marriott_International	2
+Acharya_Institute_of_Technology	academicStaffSize	"~500"	2
+Acharya_Institute_of_Technology	affiliation	Visvesvaraya_Technological_University	59
+Acharya_Institute_of_Technology	birthDate	1856-09-27	5
+Acharya_Institute_of_Technology	birthPlace	United_States	1
+Acharya_Institute_of_Technology	campus	"In Soldevanahalli, Acharya Dr. Sarvapalli Radhakrishnan Road, Hessarghatta Main Road, Bangalore – 560090."	34
+Acharya_Institute_of_Technology	city	Bangalore	36
+Acharya_Institute_of_Technology	country	"India"	21
+Acharya_Institute_of_Technology	country	United_States	1
+Acharya_Institute_of_Technology	director	"Dr. G. P. Prabhukumar"	19
+Acharya_Institute_of_Technology	elevationAboveTheSeaLevel	346.0	1
+Acharya_Institute_of_Technology	established	2000	8
+Acharya_Institute_of_Technology	motto	"Nurturing Excellence"	3
+Acharya_Institute_of_Technology	numberOfPostgraduateStudents	700	10
+Acharya_Institute_of_Technology	president	"B.M. Reddy"	10
+Acharya_Institute_of_Technology	servingTemperature	"Warm (freshly baked) or cold"	1
+Acharya_Institute_of_Technology	sportsOffered	Tennis	2
+Acharya_Institute_of_Technology	state	Karnataka	13
+Acharya_Institute_of_Technology	wasGivenTheTechnicalCampusStatusBy	All_India_Council_for_Technical_Education	12
+Adam_B._Miller_Hall	address	"101 Ukrop Way"	5
+Adam_B._Miller_Hall	architect	Alfred_Giles_(architect)	1
+Adam_B._Miller_Hall	birthDate	1987-09-27	1
+Adam_B._Miller_Hall	birthPlace	Cleveland	1
+Adam_B._Miller_Hall	birthPlace	Poland	2
+Adam_B._Miller_Hall	completionDate	1931	2
+Adam_B._Miller_Hall	completionDate	1976	1
+Adam_B._Miller_Hall	completionDate	1988-06-01	1
+Adam_B._Miller_Hall	completionDate	2005-08-27	1
+Adam_B._Miller_Hall	currentTenants	Mason_School_of_Business	1
+Adam_B._Miller_Hall	floorArea	140000.0 (square metres)	1
+Adam_B._Miller_Hall	height	1.5 (metres)	4
+Adam_B._Miller_Hall	inaugurationDate	"2009-08-27"	1
+Adam_B._Miller_Hall	location	Cleveland	1
+Adam_B._Miller_Hall	location	Ícolo_e_Bengo	2
+Adam_B._Miller_Hall	mass	5.3 (kilograms)	1
+Adam_B._Miller_Hall	office	Mayor_of_Valour_(Poland)	1
+Adam_B._Miller_Hall	weight	96.3 (kilograms)	2
+Adam_Holloway	nationality	Germany	1
+Adam_Holloway	nationality	Poland	1
+Adam_Holloway	numberOfVotesAttained	9312	1
+Adam_Holloway	office	Member_of_Parliament_for_Gravesham	1
+Adam_Koc	battle	Battle_of_Parliament_for_Gravesham	1
+Adam_Koc	deathPlace	West_Germany	1
+Adam_McQuaid	birthPlace	West_Germany	1
+Adam_McQuaid	birthYear	1989	1
+Adam_McQuaid	deathPlace	West_Germany	5
+Adam_McQuaid	debutTeam	Tennessee_Titans	1
+Adam_McQuaid	established	2000	1
+Adam_McQuaid	office	Socialist_Party_(UK)	1
+Adams_County,_Pennsylvania	hasToItsNorth	Cumberland_County,_Pennsylvania	19
+Adams_County,_Pennsylvania	hasToItsSoutheast	Carroll_County,_Maryland	21
+Adams_County,_Pennsylvania	hasToItsSouthwest	Frederick_County,_Maryland	8
+Adams_County,_Pennsylvania	hasToItsWest	Franklin_County,_Pennsylvania	11
+Adare_Manor	country	China	6
+Addis_Ababa_City_Hall	completionDate	2005-08-27	1
+Adisham_Hall	address	"101 Ukrop Way"	1
+Adisham_Hall	architecturalStyle	Arts_and_Crafts_movement	2
+Adisham_Hall	birthDate	1856-09-27	2
+Adisham_Hall	birthDate	"1927-07-23"	1
+Adisham_Hall	birthDate	1987-08-27	1
+Adisham_Hall	birthDate	1987-09-27	2
+Adisham_Hall	birthPlace	German_Empire	1
+Adisham_Hall	birthPlace	Poland	1
+Adisham_Hall	birthYear	1987	3
+Adisham_Hall	buildingStartDate	"January, 2014"	1
+Adisham_Hall	completionDate	1931	2
+Adisham_Hall	height	1.5 (metres)	1
+Adisham_Hall	height	28.0 (metres)	5
+Adisham_Hall	location	Germany	1
+Adisham_Hall	mass	5.3 (kilograms)	1
+Adisham_Hall	weight	96.3 (kilograms)	1
+Administrative_Science_Quarterly	abbreviation	"Admin. Sci. Q."	1
+Administrative_Science_Quarterly	issnNumber	"0001-8392"	1
+Adolf_Schärf	birthPlace	Austria	1
+Adolf_Schärf	birthPlace	Mikulov	1
+Adolf_Schärf	birthPlace	Niger_State	1
+Adolf_Schärf	birthPlace	South_Africa	6
+Adolf_Schärf	birthPlace	South-East_Asian_theatre_of_World_War_II	1
+Adolf_Schärf	birthPlace	South-Hungary	1
+Adolf_Schärf	birthPlace	Washington,_D.C.	1
+Adolfo_Suárez_Madrid–Barajas_Airport	cityServed	Lahore	1
+Adolfo_Suárez_Madrid–Barajas_Airport	deathDate	"1966-02-28"	1
+Adolfo_Suárez_Madrid–Barajas_Airport	elevationAboveTheSeaLevel	610.0	19
+Adolfo_Suárez_Madrid–Barajas_Airport	inaugurationDate	"1932-07-13"	1
+Adolfo_Suárez_Madrid–Barajas_Airport	location	Alcobendas	16
+Adolfo_Suárez_Madrid–Barajas_Airport	location	"East Link Bridge"	1
+Adolfo_Suárez_Madrid–Barajas_Airport	location	French_language	2
+Adolfo_Suárez_Madrid–Barajas_Airport	location	India	1
+Adolfo_Suárez_Madrid–Barajas_Airport	location	Madrid	7
+Adolfo_Suárez_Madrid–Barajas_Airport	location	"Madrid, Paracuellos de Jarama, San Sebastián de los Reyes and Alcobendas"	3
+Adolfo_Suárez_Madrid–Barajas_Airport	location	Paracuellos_de_Jarama	1
+Adolfo_Suárez_Madrid–Barajas_Airport	location	San_Sebastián_de_los_Reyes	3
+Adolfo_Suárez_Madrid–Barajas_Airport	location	Wilson_Township,_Alpena_County,_Michigan	1
+Adolfo_Suárez_Madrid–Barajas_Airport	operatingOrganisation	ENAIRE	26
+Adolfo_Suárez_Madrid–Barajas_Airport	runwayLength	2.0	1
+Adolfo_Suárez_Madrid–Barajas_Airport	runwayLength	3500.0	13
+Adolfo_Suárez_Madrid–Barajas_Airport	runwayLength	4349.0	8
+Adolfo_Suárez_Madrid–Barajas_Airport	runwayLength	8.0	2
+Adolfo_Suárez_Madrid–Barajas_Airport	runwayName	"14L/32R"	4
+Adolfo_Suárez_Madrid–Barajas_Airport	runwayName	"14R/32L"	4
+Adolfo_Suárez_Madrid–Barajas_Airport	runwayName	"18L/36R"	1
+Adolfo_Suárez_Madrid–Barajas_Airport	runwayName	"18R/36L"	1
+Adonis_Georgiadis	deathDate	"1966-02-18"	1
+AEK_Athens_F.C.	chairman	Gábor_Kubatov	1
+AEK_Athens_F.C.	ground	Olympic_Stadium_(Athens)	4
+AEK_Athens_F.C.	ground	Palo_Seco	1
+AEK_Athens_F.C.	ground	St._Louis	1
+AEK_Athens_F.C.	ground	Stadio_Dino_Manuzzi	1
+AEK_Athens_F.C.	league	Serie_A	1
+AEK_Athens_F.C.	numberOfMembers	2900	1
+AEK_Athens_F.C.	numberOfMembers	69618	1
+AEK_Athens_F.C.	timeInSpace	"8820.0"(minutes)	1
+Aenir	genre	Ambient_music	1
+AFC_Ajax_(amateurs)	league	Serie_A	1
+Agra_Airport	iataLocationIdentifier	"AGR"	1
+Agra_Airport	icaoLocationIdentifier	"VIAG"	3
+Agra_Airport	location	E.2	1
+Agra_Airport	location	India	1
+Agra_Airport	occupation	Singing	1
+Agra_Airport	operatingOrganisation	Airports_Authority_of_India	1
+Agra_Airport	runwayLength	1818.0	1
+Agra_Airport	runwayLength	4000.0	1
+Agra_Airport_(New_Zealand)	operatingOrganisation	Civil_Aviation_Authority_of_India	1
+Agra_Airport_(New_Zealand)	runwayLength	1411.0	1
+Agra_Airport_(New_Zealand)	runwayLength	518.0	1
+Agremiação_Sportiva_Arapiraquense	fullName	"Agremiação Sportiva Arapiraquense"	10
+Agremiação_Sportiva_Arapiraquense	ground	Estádio_Municipal_Coaracy_da_Mata_Fonseca	25
+Agremiação_Sportiva_Arapiraquense	league	Campeonato_Brasileiro_Série_C	35
+Agremiação_Sportiva_Arapiraquense	nickname	"''Alvinegro"	3
+Agremiação_Sportiva_Arapiraquense	numberOfMembers	17000	27
+Agremiação_Sportiva_Arapiraquense	season	2015	2
+Agremiação_Sportiva_Arapiraquense	season	2015_Campeonato_Brasileiro_Série_C	18
+Ahmad_Kadhim_Assad	club	FC_Tom_Tomsk	1
+Ahmad_Kadhim_Assad	club	T&TEC_Sports_Club	1
+AIDAstella	builder	Meyer_Werft	1
+AIDAstella	builder	Samuda_Brothers	1
+AIDAstella	christeningDate	2013-03-16	2
+AIDAstella	elevationAboveTheSeaLevel	324.0	1
+AIDAstella	length	253260.0 (millimetres)	11
+AIDAstella	length	63800.0 (millimetres)	1
+AIDAstella	maidenVoyage	2013-03-16	1
+AIDAstella	maidenVoyage	2013-03-17	2
+AIDAstella	operator	AIDA_Cruises	1
+AIDAstella	populationDensity	746.0 (inhabitants per square kilometre)	1
+AIDAstella	shipBeam	3.8 m	1
+AIDAstella	shipBeam	32.2	1
+AIDAstella	shipLaunch	2004-05-22	1
+AIDAstella	status	"Deceased"	1
+AIDAstella	status	"In service"	1
+AIDAstella	status	"Retired"	1
+AIDAstella	topSpeed	38.892	1
+AIDAstella	utcOffset	"-7"	1
+AIDS_(journal)	birthDate	"1930-01-17"	1
+AIDS_(journal)	country	United_Kingdom	1
+AIDS_(journal)	deathDate	"1966-02-17"	1
+AIDS_(journal)	deathDate	"1966-02-18"	1
+AIP_Advances	editor	"Vincent H. Crespi, Bernard S. Gerstman, A.S. Charlie Johnson,  Masaaki Tanaka, Enge G. Wang"	1
+Airey_B._White	birthDate	1856-09-22	2
+Airey_B._White	birthPlace	Knightsbridge	1
+Airey_B._White	birthPlace	Niger_State	1
+Airey_B._White	deathDate	1941-07-03	1
+Airey_B._White	deathPlace	Parkersburg,_West_Virginia	2
+Airman_(comicsCharacter)	alternativeName	"Drake Stevens"	1
+Airman_(comicsCharacter)	creator	Duncan_Rouleau	1
+Airman_(comicsCharacter)	creator	Steven_T._Seagle	1
+Ajoblanco	country	Germany	1
+Akeem_Ayers	activeYearsStartYear	1989	1
+Akeem_Ayers	activeYearsStartYear	2011	1
+Akeem_Ayers	birthDate	1989-07-10	1
+Akeem_Ayers	debutTeam	Tennessee_Titans	3
+Akeem_Ayers	draftRound	"2"	1
+Akeem_Ayers	formerTeam	New_England_Patriots	1
+Akeem_Ayers	formerTeam	Tennessee_Titans	1
+Akeem_Dent	almaMater	Atlanta_Falcons	5
+Akeem_Dent	almaMater	"Atlanta, Georgia"	1
+Akeem_Dent	almaMater	University_of_New_Jersey	1
+Akeem_Dent	birthDate	1987-09-01	5
+Akeem_Dent	birthDate	1987-09-27	10
+Akeem_Dent	birthPlace	"Atlanta, Georgia"	6
+Akeem_Dent	birthPlace	"Atlanta, United States"	2
+Akeem_Dent	birthPlace	New_Jersey	3
+Akeem_Dent	birthPlace	United_States	4
+Akeem_Dent	birthYear	1987	9
+Akeem_Dent	birthYear	1989	1
+Akeem_Dent	debutTeam	Atlanta_Falcons	3
+Akeem_Dent	formerTeam	Atlanta_Falcons	5
+Akeem_Dent	formerTeam	New_Jersey_Volunteer_Infantry_Monument	1
+Akeem_Dent	nationality	United_States	7
+Akeem_Dent	playerNumber	"50"	4
+Akeem_Priestley	club	T&TEC_Sports_Club	1
+Akron_Summit_Assault	ground	St._Louis	1
+Akron_Summit_Assault	ground	St._Vincent–St._Mary_High_School	2
+Akron_Summit_Assault	manager	John_Buscema	1
+Al_Anderson_(NRBQ band)	associatedBand/associatedMusicalArtist	The_Wildweeds	1
+Al_Asad_Airbase	icaoLocationIdentifier	"ORAA"	1
+Al_Asad_Airbase	location	"Al Anbar Province, Iraq"	1
+Al_Asad_Airbase	location	United_States_Air_Force	1
+Al_Asad_Airbase	operatingOrganisation	United_States_Air_Force	7
+Al_Asad_Airbase	runwayLength	3078.48	1
+Al_Asad_Airbase	runwayLength	3992.88	1
+Al_Asad_Airbase	runwayName	"09L/27R"	1
+Al_Asad_Airbase	runwayName	"09R/27L"	1
+Al-Taqaddum_Air_Base	cityServed	Fallujah	1
+Alan_B._Miller_Hall	address	"101 Ukrop Way"	33
+Alan_B._Miller_Hall	address	"United States"	1
+Alan_B._Miller_Hall	almaMater	Radboud_University_Nijmegen	1
+Alan_B._Miller_Hall	architect	Robert_A._M._Stern	32
+Alan_B._Miller_Hall	architecturalStyle	Georgian_architecture	4
+Alan_B._Miller_Hall	birthDate	1856-09-22	2
+Alan_B._Miller_Hall	birthDate	1856-09-27	3
+Alan_B._Miller_Hall	birthPlace	Ridgewood,_Queens	1
+Alan_B._Miller_Hall	buildingStartDate	"30 March 2007"	1
+Alan_B._Miller_Hall	completionDate	2009-06-01	15
+Alan_B._Miller_Hall	country	United_States	1
+Alan_B._Miller_Hall	currentTenants	Mason_School_of_Business	43
+Alan_B._Miller_Hall	deathDate	"1998-07-17"	1
+Alan_B._Miller_Hall	deathPlace	Alexandria,_Virginia	1
+Alan_B._Miller_Hall	deathPlace	Parkersburg,_West_Virginia	3
+Alan_B._Miller_Hall	deathPlace	United_States	1
+Alan_B._Miller_Hall	elevationAboveTheSeaLevel	167.94	1
+Alan_B._Miller_Hall	icaoLocationIdentifier	"VIAG"	1
+Alan_B._Miller_Hall	inaugurationDate	"1932-03-27"	1
+Alan_B._Miller_Hall	inaugurationDate	"2009-07-01"	1
+Alan_B._Miller_Hall	location	Siege_of_Petersburg	1
+Alan_B._Miller_Hall	location	Virginia	19
+Alan_B._Miller_Hall	location	Williamsburg,_Virginia	6
+Alan_B._Miller_Hall	owner	College_of_William_&_Mary	31
+Alan_B._White	birthDate	1856-09-22	2
+Alan_B._White	birthDate	1856-09-27	2
+Alan_B._White	birthPlace	United_States	1
+Alan_Bean	mission	Apollo_8	1
+Alan_Bean	occupation	Test_pilot	1
+Alan_Bean	timeInSpace	"13017.0"(minutes)	1
+Alan_Frew	activeYearsStartYear	1963	1
+Alan_Frew	associatedBand/associatedMusicalArtist	K2_(confectionery)	1
+Alan_Frew	associatedBand/associatedMusicalArtist	K9_(rapper)	1
+Alan_Frew	background	"solo_singer"	2
+Alan_Frew	birthDate	"1932-07-01"	1
+Alan_Frew	deathDate	"1998-07-21"	4
+Alan_Frew	genre	Rock_music	2
+Alan_Frew	occupation	Test_pilot	3
+Alan_Frew	officialLanguage	English_language	1
+Alan_Frew	origin	California	1
+Alan_Frew	origin	Canada	1
+Alan_Frew	origin	New_wave_music	4
+Alan_Frew	origin	Newmarket,_New_Mexico	1
+Alan_Frew	origin	Newmarket,_Ontario	1
+Alan_Frew	timeInSpace	"13017.0"(minutes)	1
+Alan_Martin_(footballer)	birthDate	"1932-07-01"	1
+Alan_Martin_(footballer)	birthDate	1989-08-01	1
+Alan_Martin_(footballer)	club	A.S._Roma	1
+Alan_Martin_(footballer)	club	Aldershot_Town_F.C.	1
+Alan_Martin_(footballer)	club	Real_Madrid_Castilla	2
+Alan_Martin_(footballer)	club	T._S._Thakur	1
+Alan_Martin_(footballer)	cost	"75.0 million (dollars)"	1
+Alan_Martin_(footballer)	height	185.42 (metres)	1
+Alan_Martin_(footballer)	length	17068.8 (millimetres)	1
+Alan_Shepard	almaMater	"NWC, M.A. 1957"	12
+Alan_Shepard	award	Distinguished_Service_Medal_(United_States_Navy)	14
+Alan_Shepard	birthDate	"1923-11-18"	34
+Alan_Shepard	birthPlace	New_Hampshire	38
+Alan_Shepard	dateOfRetirement	"1974-08-01"	2
+Alan_Shepard	deathDate	"1998-07-21"	5
+Alan_Shepard	deathPlace	California	37
+Alan_Shepard	deathPlace	New_wave_music	1
+Alan_Shepard	mission	Apollo_14	6
+Alan_Shepard	mission	Apollo_8	1
+Alan_Shepard	nationality	French_people	3
+Alan_Shepard	nationality	United_States	14
+Alan_Shepard	occupation	Test_pilot	4
+Alan_Shepard	selectedByNasa	1959	13
+Alan_Shepard	selectedByNasa	1963	1
+Alan_Shepard	servedAsChiefOfTheAstronautOfficeIn	1963	1
+Alan_Shepard	status	"Deceased"	8
+Alan_Shepard	timeInSpace	"13017.0"(minutes)	1
+Albennie_Jones	genre	Blues	1
+Albert_B._Miller_Hall	address	"St. Benedict's Monastery, Adisham, Haputhale, England"	1
+Albert_B._White	activeYearsEndDate	1905-03-09	1
+Albert_B._White	activeYearsEndDate	1905-03-17	1
+Albert_B._White	birthDate	1856-09-17	1
+Albert_B._White	birthDate	1856-09-22	5
+Albert_B._White	birthDate	1856-09-27	1
+Albert_B._White	deathDate	1941-07-03	1
+Albert_B._White	deathPlace	India	1
+Albert_B._White	deathPlace	Parkersburg,_West_Virginia	4
+Albert_B._White	dishVariation	Cookie	1
+Albert_B._White	genre	Post-metal	1
+Albert_B._White	militaryBranch	Nigerian_Army	1
+Albert_B._White	recordLabel	B-Unique_Records	1
+Albert_B._White	spouse	Agnes_Ward_White	1
+Albert_B._White	successor	William_M._O._Dawson	4
+Albert_Jennings_Fountain	battle	American_Civil_War	1
+Albert_Jennings_Fountain	genre	Post-metal	3
+Albert_Jennings_Fountain	inOfficeWhileVicePresident	Mike_Akhigbe	1
+Albert_Jennings_Fountain	recordLabel	Alligator_Records	1
+Alberto_Teisaire	deathPlace	Buenos_Aires	1
+Albuquerque,_New_Mexico	areaCode	505, 575	1
+Albuquerque,_New_Mexico	areaTotal	16.55 (square kilometres)	1
+Albuquerque,_New_Mexico	areaTotal	16.7 (square kilometres)	1
+Albuquerque,_New_Mexico	areaTotal	490.7 (square kilometres)	2
+Albuquerque,_New_Mexico	elevationAboveTheSeaLevel	324.0	2
+Albuquerque,_New_Mexico	isPartOf	New_Mexico	2
+Albuquerque,_New_Mexico	isPartOf	New_Netherland	1
+Albuquerque,_New_Mexico	leaderTitle	City_Manager	2
+Albuquerque,_New_Mexico	populationDensity	1142.3 (inhabitants per square kilometre)	4
+Albuquerque,_New_Mexico	populationDensity	1142.6 (inhabitants per square kilometre)	1
+Albuquerque,_New_Mexico	populationDensity	1142.7 (inhabitants per square kilometre)	3
+Albuquerque,_New_Mexico	populationTotal	336265	2
+Albuquerque,_New_Mexico	utcOffset	"-5"	1
+Albuquerque,_New_Mexico	utcOffset	"-7"	1
+Alcatraz_Versus_the_Evil_Librarians	affiliation	European_University_Association	1
+Alcatraz_Versus_the_Evil_Librarians	almaMater	University_of_Adelaide	1
+Alcatraz_Versus_the_Evil_Librarians	birthDate	1988-01-19	1
+Alcatraz_Versus_the_Evil_Librarians	birthDate	1989-01-01	1
+Alcatraz_Versus_the_Evil_Librarians	failedLaunches	1	1
+Alcatraz_Versus_the_Evil_Librarians	followedBy	Alcatraz_Versus_the_Scrivener's_Bones	3
+Alcatraz_Versus_the_Evil_Librarians	isbnNumber	"0-01-01"	1
+ALCO_RS-3	buildDate	"May 1950 - August 1956"	16
+ALCO_RS-3	builder	American_Locomotive_Company	6
+ALCO_RS-3	builder	Montreal_Locomotive_Works	4
+ALCO_RS-3	cylinderCount	12	7
+ALCO_RS-3	engine	Four-stroke_engine	6
+ALCO_RS-3	engine	V12_engine	5
+ALCO_RS-3	length	17068.8 (millimetres)	20
+ALCO_RS-3	powerType	Diesel-electric_transmission	5
+ALCO_RS-3	totalProduction	1418	2
+Alcobendas	areaTotal	4.9 (square kilometres)	1
+Alcobendas	country	Spain	10
+Alcobendas	isPartOf	Community_of_Madrid	2
+Aleksander_Barkov,_Jr.	birthDate	1995-09-30	1
+Aleksander_Barkov,_Jr.	draftTeam	Florida_Panthers	1
+Aleksander_Barkov,_Jr.	formerTeam	Tappara	1
+Aleksander_Barkov,_Jr.	numberOfLocations	Centre_(ice_hockey)	1
+Aleksander_Barkov,_Jr.	weight	96.1632 (kilograms)	2
+Aleksandr_Prudnikov	birthDate	1989-02-24	10
+Aleksandr_Prudnikov	club	FC_Amkar_Perm	12
+Aleksandr_Prudnikov	club	FC_Kuban_Krasnodar	2
+Aleksandr_Prudnikov	club	FC_Spartak_Moscow	7
+Aleksandr_Prudnikov	club	FC_Terek_Grozny	13
+Aleksandr_Prudnikov	height	185.0 (centimetres)	5
+Aleksandr_Prudnikov	youthclub	FC_Spartak_Moscow	15
+Aleksandra_Kovač	genre	Post-metal	1
+Aleksandra_Kovač	genre	Rock_music	3
+Aleksandra_Kovač	recordLabel	Deram_Records	1
+Alex_Day	absoluteMagnitude	1.7	1
+Alex_Day	activeYearsStartYear	2006	2
+Alex_Day	apoapsis	475426000.0 (kilometres)	3
+Alex_Day	areaTotal	490.9 (square kilometres)	1
+Alex_Day	associatedBand/associatedMusicalArtist	Chameleon_Circuit_(band)	13
+Alex_Day	associatedBand/associatedMusicalArtist	Charlie_McDonnell	1
+Alex_Day	averageSpeed	4.56 (kilometrePerSeconds)	1
+Alex_Day	background	"solo_singer"	1
+Alex_Day	birthDate	2006-12-16	1
+Alex_Day	birthPlace	United_States	1
+Alex_Day	density	2.5 (gramPerCubicCentimetres)	1
+Alex_Day	discoverer	St._Louis	3
+Alex_Day	elevationAboveTheSeaLevel	166.0	1
+Alex_Day	epoch	2006-12-31	4
+Alex_Day	genre	Electronic_music	7
+Alex_Day	genre	Folk_music	4
+Alex_Day	orbitalPeriod	139705000.0	2
+Alex_Day	orbitalPeriod	142603000.0	1
+Alex_Day	periapsis	29919600000.0	2
+Alex_Day	periapsis	479343000.0 (kilometres)	1
+Alex_Day	populationDensity	1142.3 (inhabitants per square kilometre)	1
+Alex_Tyus	activeYearsStartYear	1989	1
+Alex_Tyus	league	Turkish_Basketball_Super_League	1
+Alex_Tyus	timeInSpace	"8820.0"(minutes)	2
+Alfons_Gorbach	birthPlace	Austria	1
+Alfons_Gorbach	birthPlace	Sumac_(automobile)	1
+Alfons_Gorbach	birthPlace	Tyrol_(state)	2
+Alfons_Gorbach	birthYear	1986	2
+Alfons_Gorbach	deathPlace	Austria	1
+Alfons_Gorbach	height	1.524 (metres)	1
+Alfons_Gorbach	height	1.905	1
+Alfons_Gorbach	inOfficeWhilePresident	Adolf_Schärf	6
+Alfons_Gorbach	party	Austrian_People's_Party	1
+Alfred_Garth_Jones	almaMater	University_of_England	1
+Alfred_Garth_Jones	birthDate	2005-01-17	1
+Alfred_Garth_Jones	birthPlace	England	6
+Alfred_Garth_Jones	birthPlace	"Faversham, Kent, England"	1
+Alfred_Garth_Jones	deathDate	"1966-02-01"	1
+Alfred_Garth_Jones	deathPlace	London	3
+Alfred_Garth_Jones	nationality	United_Kingdom	9
+Alfred_Moore_Scales	battle	Peninsula_Campaign	1
+Alfred_N._Phillips	birthPlace	England	1
+Alfredo_Zitarrosa	deathPlace	2003	1
+Alfredo_Zitarrosa	recordLabel	Fruits_de_Mer_Records	1
+Alfredo_Zitarrosa	recordLabel	RCA_Records	1
+Alhambra	builder	Samuda_Brothers	2
+Alhambra	length	63800.0 (millimetres)	7
+Alhambra	maidenVoyage	1855-03-11	1
+Alhambra	owner	P&O_(company)	1
+Alhambra	powerType	Caterpillar_Inc.	1
+Alhambra	powerType	Humphrys,_Tennant_and_Dykes	3
+Alhambra	revenue	10264000000	1
+Alhambra	shipBeam	32.2	1
+Alhambra	shipLaunch	1855-05-20	1
+Alhambra	status	"In service"	1
+Alison_O'Donnell	associatedBand/associatedMusicalArtist	Kaiser_Chiefs	1
+Alison_O'Donnell	birthDate	"1932-07-17"	1
+Alison_O'Donnell	birthPlace	"Faversham, Kent, England"	1
+Alison_O'Donnell	diameter	1.7 (metres)	1
+Alison_O'Donnell	genre	Folk_music	1
+Alison_O'Donnell	genre	Jazz	1
+Alison_O'Donnell	iataLocationIdentifier	"AGR"	1
+Alison_O'Donnell	icaoLocationIdentifier	"UTAA"	1
+Alison_O'Donnell	instrument	Bodhrán	2
+Alison_O'Donnell	nationality	United_Kingdom	1
+All_India_Council_for_Technical_Education	location	California	1
+All_India_Council_for_Technical_Education	location	England	1
+All_India_Council_for_Technical_Education	location	India	1
+All_India_Council_for_Technical_Education	location	Mumbai	10
+Allen_Forrest	activeYearsStartYear	2006	1
+Allen_Forrest	activeYearsStartYear	2011	1
+Allen_Forrest	almaMater	"Fort Campbell, KY, raised in Dothan, AL"	3
+Allen_Forrest	associatedBand/associatedMusicalArtist	Andreea_Bălan	1
+Allen_Forrest	associatedBand/associatedMusicalArtist	Chrysler	1
+Allen_Forrest	associatedBand/associatedMusicalArtist	George_Richard_A._Teague	2
+Allen_Forrest	associatedBand/associatedMusicalArtist	George_Richard_Pain	1
+Allen_Forrest	associatedBand/associatedMusicalArtist	George_Winkler	2
+Allen_Forrest	associatedBand/associatedMusicalArtist	Johnny_Sansone	2
+Allen_Forrest	associatedBand/associatedMusicalArtist	The_Black_Eyed_Peas	1
+Allen_Forrest	background	"solo_singer"	4
+Allen_Forrest	birthDate	1981-07-23	2
+Allen_Forrest	birthPlace	Belgrade	1
+Allen_Forrest	birthPlace	Fort_Campbell	1
+Allen_Forrest	birthPlace	"Fort Campbell, KY, raised in Dothan, AL"	1
+Allen_Forrest	birthYear	1981	2
+Allen_Forrest	club	FK_Austria_Wien	1
+Allen_Forrest	deathDate	"1966-02-28"	2
+Allen_Forrest	discoverer	George_H._W._Bush	1
+Allen_Forrest	discoverer	George_Richard_A._Teague	1
+Allen_Forrest	foundingDate	1907-07-04	1
+Allen_Forrest	genre	Acoustic_music	1
+Allen_Forrest	genre	George_music	1
+Allen_Forrest	genre	Jazz	1
+Allen_Forrest	genre	Pop_music	3
+Allen_Forrest	genre	Soul_music	1
+Allen_Forrest	influencedBy	George_H._W._Bush	1
+Allen_Forrest	influencedBy	George_Richard_A._Teague	1
+Allen_Forrest	numberOfEmployees	5594	1
+Allen_Forrest	office	"Minister of Transport"	1
+Allen_Forrest	publisher	George_H._W._Bush	2
+Allen_Forrest	publisher	George_Winkler	2
+Allen_Forrest	successor	George_H._W._Bush	1
+Allen_Forrest	successor	George_Richard_A._Teague	1
+Alliant_Techsystems	foundingDate	1898-01-01	1
+Alliant_Techsystems	owner	P&O_(company)	1
+Alliant_Techsystems	product	AGM-88_HARM	1
+Alliant_Techsystems	product	XM25_CDTE	1
+Alliant_Techsystems	revenue	1800000000	1
+Alligator_Records	distributingCompany	Legacy_Recordings	1
+Alligator_Records	genre	Pop_music	1
+Alternative_rock	musicFusionGenre	Nu_metal	18
+Alternative_rock	musicSubgenre	Christian_alternative_rock	5
+Alternative_rock	stylisticOrigin	Blues	1
+Alternative_rock	stylisticOrigin	New_wave_music	2
+Alternative_rock	stylisticOrigin	Pop_music	7
+Alternative_rock	stylisticOrigin	Punk_rock	3
+ALV_X-1	countryOrigin	United_States	2
+ALV_X-1	diameter	1.5 (metres)	1
+ALV_X-1	diameter	1.524 (metres)	3
+ALV_X-1	diameter	1.7 (metres)	2
+ALV_X-1	diameter	1.9 (metres)	1
+ALV_X-1	diameter	3.5 (metres)	5
+ALV_X-1	diameter	5.4 (metres)	3
+ALV_X-1	engine	1.524 (litres)	1
+ALV_X-1	failedLaunches	1	2
+ALV_X-1	launchSite	Mid-Atlantic_Regional_Spaceport	11
+ALV_X-1	manufacturer	Alliant_Techsystems	1
+ALV_X-1	manufacturer	Yuzhnoye_Design_Office	1
+ALV_X-1	orbitalPeriod	16244700.0	1
+ALV_X-1	relatedMeanOfTransportation	John_Buscema	1
+ALV_X-1	rocketStages	2	5
+ALV_X-1	successor	John_N._Dempsey	1
+ALV_X-1	totalLaunches	1	10
+Alvah_Sabin	deathPlace	Buenos_Aires	1
+Alvah_Sabin	deathPlace	California	1
+Alvis_Car_and_Dykes	location	South_Africa	1
+Alvis_Car_and_Engineering_Company	city	Coventry	1
+Alvis_Car_and_Engineering_Company	foundationPlace	Coventry	2
+Alvis_Car_and_Engineering_Company	successor	Rover_Company	1
+Alvis_Speed_25	class	Full-size_car	1
+Alvis_Speed_25	manufacturer	Alvis_Car_and_Engineering_Company	3
+Alvis_Speed_25	timeInSpace	"52.0"(minutes)	1
+Alvis_Speed_25	transmission	"single plate clutch, separate 4-speed gearbox all-silent and all-syncromesh, centre change lever, open tubular propellor shaft with metal joints , spiral bevel fully floating back axle"	1
+American_Civil_War	commander	Abraham_Lincoln	1
+American_Journal_of_Mathematics	abbreviation	"Am. J. Math."	4
+American_Journal_of_Mathematics	academicDiscipline	Mathematics	2
+American_Journal_of_Mathematics	birthDate	1856-09-27	1
+American_Journal_of_Mathematics	epoch	2006-12-31	1
+American_Journal_of_Mathematics	frequency	"Bimonthly"	1
+American_Journal_of_Mathematics	publisher	Johns_Hopkins_University_Press	1
+American_submarine_NR-1	builder	General_Dynamics_Electric_Boat	4
+American_submarine_NR-1	builder	General_Dynamics_F-16_Fighting_Falcon	1
+American_submarine_NR-1	builder	General_Dynamics_F.C.	1
+American_submarine_NR-1	length	125800.0 (millimetres)	2
+American_submarine_NR-1	length	45000.0 (millimetres)	7
+American_submarine_NR-1	shipBeam	3.5 (metres)	4
+American_submarine_NR-1	shipBeam	3.8 m	1
+American_submarine_NR-1	shipBeam	3.9 m	1
+American_submarine_NR-1	shipDraft	4.6 m	2
+American_submarine_NR-1	shipLaunch	1969-01-25	1
+American_submarine_NR-1	shipLaunch	2004-01-25	1
+American_submarine_NR-1	shipLaunch	2006-12-31	1
+American_submarine_NR-1	topSpeed	24.0	2
+AmeriGas	city	King_of_Prussia,_Pennsylvania	4
+AmeriGas	country	French_people	1
+AmeriGas	country	United_States	6
+AmeriGas	foundingDate	1920-08-16	1
+AmeriGas	foundingDate	1959-01-01	1
+AmeriGas	industry	Energy_industry	2
+AmeriGas	industry	Entertainment	1
+AmeriGas	numberOfEmployees	8500	2
+AmeriGas	operatingIncome	380700000	2
+AmeriGas	regionServed	United_States	6
+Ampara_Hospital	country	United_States	1
+Anaheim,_California	isPartOf	California	4
+Anaheim,_California	leaderTitle	California_State_Assembly	1
+Anders_Osborne	associatedBand/associatedMusicalArtist	Old_Man_Gloom	1
+Anders_Osborne	associatedBand/associatedMusicalArtist	San_Francisco	1
+Anders_Osborne	genre	Black_metal	1
+Anders_Osborne	genre	Rock_music	4
+Anders_Osborne	recordLabel	Alligator_Records	1
+Anders_Osborne	recordLabel	B-Unique_Records	1
+Anders_Osborne	recordLabel	Polydor_Records	1
+Anders_Osborne	recordLabel	Universal_Records_(defunct_record_label)	1
+Anders_Osborne	recordLabel	Warner_Music_Group	1
+Anders_Osborne	timeInSpace	"52.0"(minutes)	1
+Andra_(singer)	genre	Rhythm_and_blues	1
+Andrew_Rayel	associatedBand/associatedMusicalArtist	Armin_van_Buuren	2
+Andrew_Rayel	associatedBand/associatedMusicalArtist	"Armin Van Buuren, Bobina, Mark Sixma, Jonathan Mendelsohn, Christian Burns, Jwaydan, Alexander Popov, Jano, Alexandre Bergheau, Jonny Rose, Sylvia Tosun, Lira Yin, Alexandra Badoi"	1
+Andrew_Rayel	associatedBand/associatedMusicalArtist	Bobina	1
+Andrew_Rayel	associatedBand/associatedMusicalArtist	Christian_Burns	3
+Andrew_Rayel	associatedBand/associatedMusicalArtist	Jwaydan_Moyine	4
+Andrew_Rayel	associatedBand/associatedMusicalArtist	Mark_Sixma	1
+Andrew_Rayel	genre	Trance_music	5
+Andrew_White_(musician)	associatedBand/associatedMusicalArtist	John_Wilkes_Booze	2
+Andrew_White_(musician)	associatedBand/associatedMusicalArtist	Johnny_Sansone	1
+Andrew_White_(musician)	associatedBand/associatedMusicalArtist	Jwaydan_Moyine	1
+Andrew_White_(musician)	associatedBand/associatedMusicalArtist	Marry_Banilow	1
+Andrew_White_(musician)	associatedBand/associatedMusicalArtist	Old_Man_Gloom	3
+Andrew_White_(musician)	associatedBand/associatedMusicalArtist	United_States	1
+Andrew_White_(musician)	birthDate	2001-10-22	1
+Andrew_White_(musician)	birthPlace	United_Kingdom	1
+Andrew_White_(musician)	genre	Alternative_rock	2
+Andrew_White_(musician)	genre	Post-metal	2
+Andrew_White_(musician)	genre	Rock_music	16
+Andrew_White_(musician)	genre	Ska	1
+Andrew_White_(musician)	genre	Ska_punk	1
+Andrew_White_(musician)	length	125800.0 (millimetres)	2
+Andrew_White_(musician)	recordLabel	B-Unique_Records	6
+Andrew_White_(musician)	recordLabel	Deram_Records	1
+Andrew_White_(musician)	recordLabel	Fruits_de_Mer_Records	1
+Andrew_White_(musician)	recordLabel	Polydor_Records	15
+Andrew_White_(musician)	recordLabel	Universal_Records_(defunct_record_label)	12
+Andrew_White_(musician)	timeInSpace	"52.0"(minutes)	1
+Andrew_White_(musician)	timeInSpace	"8820.0"(minutes)	2
+Ann_Arbor,_Michigan	areaCode	734	1
+Ann_Arbor,_Michigan	areaTotal	74.33 (square kilometres)	2
+Ann_Arbor,_Michigan	areaTotal	74.4 (square kilometres)	1
+Ann_Arbor,_Michigan	bodyStyle	Coupé	1
+Ann_Arbor,_Michigan	isPartOf	Michigan	9
+Ann_Arbor,_Michigan	isPartOf	Washtenaw_County,_Michigan	2
+Ann_Arbor,_Michigan	leader	Christopher_Taylor_(politician)	1
+Ann_Arbor,_Michigan	populationDensity	1580.7 (inhabitants per square kilometre)	2
+Antares_(rocket)	manufacturer	Yuzhnoye_Design_Office	1
+Antioch,_California	areaTotal	75.324 (square kilometres)	1
+Antioch,_California	utcOffset	"-8"	1
+Antioquia_Department	country	Colombia	1
+Antonis_Samaras	champions	Olympiacos_F.C.	2
+Antwerp_International_Airport	recordLabel	Sony_Music_Entertainment	1
+Apollo_8	crewMembers	Frank_Borman	1
+Apollo_8	language	English_language	1
+Apollo_8	relatedMeanOfTransportation	General_Dynamics_F.C.	1
+Appleton_International_Airport	runwayName	"08/26"	1
+ARA_Veinticinco_de_Mayo_(V-2)	birthPlace	Siege_of_Petersburg	1
+ARA_Veinticinco_de_Mayo_(V-2)	builder	Arctech_Helsinki_Shipyard	1
+ARA_Veinticinco_de_Mayo_(V-2)	builder	Cammell_Laird	6
+ARA_Veinticinco_de_Mayo_(V-2)	builder	Helsinki	1
+ARA_Veinticinco_de_Mayo_(V-2)	country	Argentina	1
+ARA_Veinticinco_de_Mayo_(V-2)	country	French_people	1
+ARA_Veinticinco_de_Mayo_(V-2)	country	United_States	1
+ARA_Veinticinco_de_Mayo_(V-2)	deathDate	"1966-02-28"	1
+ARA_Veinticinco_de_Mayo_(V-2)	language	English_language	1
+ARA_Veinticinco_de_Mayo_(V-2)	length	125800.0 (millimetres)	4
+ARA_Veinticinco_de_Mayo_(V-2)	length	192000.0 (millimetres)	1
+ARA_Veinticinco_de_Mayo_(V-2)	operator	NASA	2
+ARA_Veinticinco_de_Mayo_(V-2)	shipBeam	24.4	1
+ARA_Veinticinco_de_Mayo_(V-2)	shipBeam	8.9	1
+ARA_Veinticinco_de_Mayo_(V-2)	shipDisplacement	1850.0 (tonnes)	1
+ARA_Veinticinco_de_Mayo_(V-2)	shipLaunch	1969-12-31	1
+ARA_Veinticinco_de_Mayo_(V-2)	status	"Provided spare parts for NAeL Minas Geraisand and remainder was scrapped in 2000"	1
+ARA_Veinticinco_de_Mayo_(V-2)	status	"Retired"	1
+ARA_Veinticinco_de_Mayo_(V-2)	timeInSpace	"52.0"(minutes)	1
+Ardmore_Airport_(New_Zealand)	2ndRunwaySurfaceType	Poaceae	1
+Ardmore_Airport_(New_Zealand)	3rdRunwaySurfaceType	Poaceae	4
+Ardmore_Airport_(New_Zealand)	elevationAboveTheSeaLevel	34.0	7
+Ardmore_Airport_(New_Zealand)	icaoLocationIdentifier	"VIAG"	3
+Ardmore_Airport_(New_Zealand)	operatingOrganisation	Civil_Aviation_Authority_of_India	1
+Ardmore_Airport_(New_Zealand)	operatingOrganisation	Civil_Aviation_Authority_of_local_government	1
+Ardmore_Airport_(New_Zealand)	operatingOrganisation	Civil_Aviation_Authority_of_New_Zealand	1
+Ardmore_Airport_(New_Zealand)	operatingOrganisation	ENAIRE	1
+Ardmore_Airport_(New_Zealand)	runwayLength	1411.0	1
+Ardmore_Airport_(New_Zealand)	runwayLength	3800.0	1
+Ardmore_Airport_(New_Zealand)	runwayLength	4349.0	1
+Ardmore_Airport_(New_Zealand)	runwayName	"06/19"	1
+Ardmore_Airport_(New_Zealand)	runwayName	"08/26"	7
+Argentina	language	English_language	8
+Ariane_5	diameter	5.4 (metres)	9
+Ariane_5	finalFlight	2004-12-18	6
+Ariane_5	finalFlight	2009-12-18	1
+Ariane_5	launchSite	ELA-3	1
+Ariane_5	launchSite	Guiana_Space_Centre	1
+Ariane_5	launchSite	Mid-Atlantic_Regional_Spaceport	7
+Ariane_5	launchSite	Vandenberg_Air_Force_Base	3
+Ariane_5	manufacturer	Airbus_Defence_and_Space	1
+Ariane_5	manufacturer	Arianespace	2
+Ariane_5	manufacturer	European_Space_Agency	1
+Ariane_5	manufacturer	Honda	1
+Ariane_5	manufacturer	K2	1
+Ariane_5	manufacturer	Lockheed_Martin	1
+Ariane_5	partialFailures	2	2
+Arrabbiata_sauce	ingredient	Tomato	1
+Ashgabat_International_Airport	operatingOrganisation	Port_Authority_of_New_York_and_New_Jersey	1
+Asilomar_Conference_Grounds	architect	Julia_Morgan	1
+Asser_Levy_Public_Baths	abbreviation	"Asser Levy Place and East 23rd Street"	1
+Asser_Levy_Public_Baths	addedToTheNationalRegisterOfHistoricPlaces	"1987-02-27"	1
+Asser_Levy_Public_Baths	architecturalStyle	Romanesque_Revival_architecture	1
+Asser_Levy_Public_Baths	birthDate	"1930-01-20"	1
+Asser_Levy_Public_Baths	birthDate	1989-10-02	1
+Asser_Levy_Public_Baths	buildingStartDate	"January, 2014"	1
+Asser_Levy_Public_Baths	cost	"120 million (Australian dollars)"	2
+Asser_Levy_Public_Baths	deathPlace	St._Louis	1
+Asser_Levy_Public_Baths	density	2.5 (gramPerCubicCentimetres)	1
+Asser_Levy_Public_Baths	floorArea	111484 (square metres)	2
+Asser_Levy_Public_Baths	floorArea	39500.0 (square metres)	1
+Asser_Levy_Public_Baths	floorArea	62145.2 (square metres)	1
+Asser_Levy_Public_Baths	genre	Post-metal	1
+Asser_Levy_Public_Baths	location	Buffalo,_New_York	1
+Asser_Levy_Public_Baths	location	Cleveland	1
+Asser_Levy_Public_Baths	location	England	1
+Asser_Levy_Public_Baths	location	New_York_City	3
+Asser_Levy_Public_Baths	location	St._Louis	7
+Asser_Levy_Public_Baths	location	Turkey	1
+Asser_Levy_Public_Baths	NationalRegisterOfHistoricPlacesReferenceNumber	"80002709"	5
+Asser_Levy_Public_Baths	occupation	Test_pilot	1
+Asser_Levy_Public_Baths	runwayLength	4000.0	1
+Asser_Levy_Public_Baths	shipLaunch	2004-12-31	1
+Asser_Levy_Public_Baths	yearOfConstruction	1904	1
+Asterix_(comicsCharacter)	activeYearsStartYear	2014	1
+Asterix_(comicsCharacter)	alternativeName	"Kelvin Mao"	1
+Asterix_(comicsCharacter)	creator	Gary_Cohn_(comics)	3
+Asterix_(comicsCharacter)	firstAired	"1983-10-03"	1
+Aston_Martin_V8	bodyStyle	Hatchback	1
+Aston_Martin_V8	elevationAboveTheSeaLevel	346.0	1
+Aston_Martin_V8	relatedMeanOfTransportation	Aston_Martin_RHAM/1	2
+Atatürk_Monument_(İzmir)	birthDate	1856-09-22	1
+Atatürk_Monument_(İzmir)	birthPlace	"Istanbul, Turkey"	1
+Atatürk_Monument_(İzmir)	birthPlace	Turkey	5
+Atatürk_Monument_(İzmir)	designer	Pietro_Canonica	11
+Atatürk_Monument_(İzmir)	inaugurationDate	"1932-07-27"	13
+Atatürk_Monument_(İzmir)	location	Germany	1
+Atatürk_Monument_(İzmir)	location	Karl_Kesel	1
+Atatürk_Monument_(İzmir)	location	Turkey	30
+Atatürk_Monument_(İzmir)	material	"Bronze"	15
+Atatürk_Monument_(İzmir)	residence	Turkey	1
+Athens_International_Airport	1stRunwayLengthFeet	13123	1
+Athens_International_Airport	elevationAboveTheSeaLevelInMetres	94	2
+Atlanta	areaTotal	347.1 (square kilometres)	1
+Atlanta	country	United_States	14
+Atlanta	isPartOf	"50"	1
+Atlanta	isPartOf	United_States	2
+Atlantic_City_International_Airport	icaoLocationIdentifier	"KACY"	1
+Atlantic_City_International_Airport	runwayLength	1873.0	1
+Atlantic_City,_New_Jersey	areaCode	609	2
+Atlantic_City,_New_Jersey	areaTotal	16.55 (square kilometres)	3
+Atlantic_City,_New_Jersey	areaTotal	286.5 (square kilometres)	1
+Atlantic_City,_New_Jersey	areaTotal	44.125 (square kilometres)	2
+Atlantic_City,_New_Jersey	isPartOf	New_Jersey	5
+Atlantic_City,_New_Jersey	leaderTitle	City_Manager	1
+Atlantic_City,_New_Jersey	leaderTitle	Clerk_(municipal_official)	5
+Atlantic_City,_New_Jersey	populationDensity	1421.0 (inhabitants per square kilometre)	2
+Atlantic_City,_New_Jersey	populationDensity	1421.5 (inhabitants per square kilometre)	3
+Atlantic_City,_New_Jersey	populationDensity	1421.65 (inhabitants per square kilometre)	1
+Atlantic_City,_New_Jersey	populationDensity	1421.7 (inhabitants per square kilometre)	1
+Atlantic_City,_New_Jersey	populationDensity	1421.9 (inhabitants per square kilometre)	1
+Atlantic_City,_New_Jersey	populationDensity	524.5 (inhabitants per square kilometre)	1
+Atlas_II	countryOrigin	United_States	1
+Atlas_II	diameter	3.5 (metres)	1
+Atlas_II	diameter	5.4 (metres)	1
+Atlas_II	finalFlight	2004-12-18	1
+Atlas_II	finalFlight	2015-06-27	1
+Atlas_II	launchSite	Spaceport_Florida_Launch_Complex_36	1
+Atlas_II	launchSite	Vandenberg_AFB_Space_Launch_Complex_2	1
+Atlas_II	launchSite	Vandenberg_Air_Force_Base	3
+Atlas_II	manufacturer	Lockheed_Martin	1
+Attica,_Turkey	areaTotal	4.2 (square kilometres)	1
+Attica,_Turkey	areaTotal	4.4 (square kilometres)	1
+Attica,_Turkey	populationDensity	783.3 (inhabitants per square kilometre)	3
+Auburn,_Washington	populationDensity	914.3 (inhabitants per square kilometre)	1
+Audi	keyPerson	CEO	1
+Audi_A1	assembly	"Brussels, Belgium"	1
+Audi_A1	broadcastedBy	"STV"	1
+Audi_A1	elevationAboveTheSeaLevel	973.0	1
+Audi_A1	manufacturer	Airbus_Defence_and_Space	1
+Audi_A1	manufacturer	"ESA and Arianespace"	1
+Audi_A1	manufacturer	"ESA and events venue"	1
+Audi_A1	relatedMeanOfTransportation	SEAT_Ibiza	4
+Audi_A1	transmission	"5-speed manual"	1
+Auron_(comicsCharacter)	alternativeName	"Lambien"	4
+Auron_(comicsCharacter)	birthDate	1996-05-30	1
+Auron_(comicsCharacter)	creator	Karl_Kesel	12
+Auron_(comicsCharacter)	creator	Marv_Wolfman	1
+Auron_(comicsCharacter)	creator	Walt_Simonson	1
+Auron_(comicsCharacter)	deathPlace	Karl_Kesel	1
+Auron_(comicsCharacter)	elevationAboveTheSeaLevel	German.0	1
+Auron_(comicsCharacter)	floorArea	173.0 (square kilometres)	1
+Auron_(comicsCharacter)	modelYears	1971	1
+Auron_(comicsCharacter)	status	"Retired"	1
+Avocado	isPartOf	DuPage_County,_Tennant_and_Dykes	1
+AWH_Engineering_College	country	India	5
+AWH_Engineering_College	deathDate	"c. 1944"	1
+Ayam_penyet	country	China	1
+Azerbaijan	governmentType	Magistrate	1
+Azerbaijan	leader	T._S._Thakur	1
+B._Miller_Hall	address	"101 Ukrop Way"	3
+B._Miller_Hall	architect	John_Wiley_&_Sons	1
+B._Miller_Hall	architect	Robert_A._M._Stern	1
+B._Miller_Hall	currentTenants	Mason_School_of_Business	1
+B._Miller_Hall	floorArea	140000.0 (square metres)	1
+B._Miller_Hall	icaoLocationIdentifier	"VIAG"	3
+B._Miller_Hall	inaugurationDate	"2009-08-26"	1
+B._Miller_Hall	location	Australian_Motor_Industries	1
+B._Miller_Hall	location	Ticino	1
+B._Miller_Hall	runwayLength	518.0	1
+B._Miller_Hall	spouse	Agnes_Ward_White	1
+B._Miller_Hall	timeInSpace	"8820.0"(minutes)	1
+B._White	address	"101 Ukrop Way"	1
+B._White	birthDate	1856-09-22	5
+B._White	birthDate	1856-09-27	1
+B._White	birthPlace	Knightsbridge	1
+B._White	birthYear	1856	3
+B._White	dishVariation	Cookie	1
+B._White	elevationAboveTheSeaLevel	346.0	1
+B._White	icaoLocationIdentifier	"VIAG"	1
+B._White	length	253260.0 (millimetres)	2
+B._White	occupation	Singing	1
+B._White	profession	Politician	2
+B._White	runwayName	"08/26"	1
+B._White	shipClass	"Sphinx-class cruise ship"	3
+B._White	successor	William_M._O._Dawson	2
+B._White	timeInSpace	"8820.0"(minutes)	1
+B._White_(comicsCharacter)	creator	Marv_Wolfman	1
+B.C.	language	English_language	1
+B.C._Cesena	background	"solo_singer"	1
+B.C._Cesena	birthYear	1856	1
+B.C._White	alternativeName	"B.M. Reddy"	1
+Baked_Alaska	country	France	1
+Baked_Alaska	region	Hong_Kong	1
+Bakso	ingredient	Noodle	1
+Baku_Turkish_Martyrs'_Memorial	activeYearsEndDate	1939-12-27	1
+Baku_Turkish_Martyrs'_Memorial	dedicatedTo	"Ottoman Army soldiers killed in the Battle of Baku"	3
+Baku_Turkish_Martyrs'_Memorial	dedicatedTo	"Ottoman Army soldiers killed in the Battle of Technology, Sc.D. 1963"	1
+Baku_Turkish_Martyrs'_Memorial	designer	"Hüseyin Bütüner and Hilmi Güner"	5
+Baku_Turkish_Martyrs'_Memorial	location	Azerbaijan	1
+Baku_Turkish_Martyrs'_Memorial	nativeName	"Türk Şehitleri Anıtı"	1
+Bananaman	broadcastedBy	BBC	29
+Bananaman	broadcastedBy	"STV"	14
+Bananaman	builder	American_Motors	1
+Bananaman	creator	John_Geering	5
+Bananaman	creator	Steve_Bright	13
+Bananaman	firstAired	"1983-10-03"	24
+Bananaman	instrument	Piano	1
+Bananaman	lastAired	"1986-04-15"	8
+Bananaman	length	253260.0 (millimetres)	1
+Bananaman	length	45000.0 (millimetres)	1
+Bananaman	owner	P&O_(company)	1
+Bananaman	servingTemperature	"6"	1
+Bananaman	starring	Bill_Oddie	17
+Bananaman	starring	Daniel_Martínez_(politician)	1
+Bananaman	starring	George_Richard_Pain	1
+Bananaman	starring	Graeme_Garden	5
+Bananaman	starring	Jamie_Chung	1
+Bananaman	starring	Maya_Rudolph	1
+Bananaman	starring	Richard_J._Berry	2
+Bananaman	starring	Scott_Adsit	3
+Bananaman	starring	Tim_Brooke-Taylor	4
+Bananaman	starring	Tom_Tait	3
+Bananaman	timeInSpace	"8820.0"(minutes)	1
+Bandeja_paisa	ingredient	Rice	1
+Bangalore	founder	Kempe_Gowda_I	7
+Barny_Cakes	affiliation	Visvesvaraya_Technological_University	1
+Barny_Cakes	country	France	10
+Barny_Cakes	country	French_people	1
+Barny_Cakes	dishVariation	Bakewell_tart	1
+Barny_Cakes	ingredient	2900	1
+Barny_Cakes	numberOfPostgraduateStudents	700	2
+Barny_Cakes	timeInSpace	"52.0"(minutes)	1
+Baymax	series	Big_Hero_6_(film)	5
+Baymax	successor	T._S._Thakur	1
+BBC	city	Broadcasting_House	16
+BBC	city	Courcouronnes	3
+BBC	city	King_of_Prussia,_Pennsylvania	1
+BBC	city	London	1
+BBC	foundedBy	John_Reith,_1st_Baron_Reith	5
+BBC	industry	Building_materials	1
+BBC	keyPerson	Rona_Fairhead	1
+BBC	product	Healthcare	1
+BBC	revenue	1800000000	1
+Belgium	currency	Euro	1
+Belgium	leader	Labour_Party_(UK)	1
+Belgium	officialLanguage	Finnish_language	1
+Belgium	servingTemperature	"6"	1
+Ben_Urich	creator	Roger_McKenzie_(comic_book_writer)	1
+Bhajji	alternativeName	"A. Nugetre"	1
+Bhajji	alternativeName	"B.M. Reddy"	1
+Bhajji	alternativeName	"Bhaji, bajji"	1
+Bhajji	award	Distinguished_Service_Medal_(United_States_Navy)	1
+Bhajji	country	Australians	1
+Bhajji	country	India	5
+Bhajji	country	United_Kingdom	1
+Bhajji	country	United_States	1
+Bhajji	foundingDate	1913-01-01	1
+Bhajji	ingredient	Gram_flour	1
+Bhajji	ingredient	Vegetable	2
+Bhajji	region	Visayas	1
+Bhajji	related	Pakora	3
+Big_Hero_6_(film)	distributor	Walt_Disney_Studios_Motion_Pictures	8
+Big_Hero_6_(film)	starring	Damon_Wayans,_front-wheel_drive_layout	1
+Big_Hero_6_(film)	starring	Damon_Wayans,_Jr.	1
+Big_Hero_6_(film)	starring	Maya_Rudolph	7
+Big_Hero_6_(film)	starring	Scott_Adsit	2
+Big_Hero_6_(film)	starring	Tom_Lyle	1
+Big_Hero_6_(film)	starring	Tom_Tait	3
+Bill_Oddie	birthPlace	Alabama	1
+Bill_Oddie	birthPlace	Japanese_occupation_of_British_Borneo	1
+Bill_Oddie	birthPlace	Lancashire	1
+Bill_Oddie	birthPlace	Rochdale	2
+Binignit	country	Philippines	1
+Binignit	course	Dessert	1
+Bionico	country	Mexico	51
+Bionico	course	Dessert	41
+Bionico	dishVariation	Cottage_cheese	1
+Bionico	dishVariation	Honey	2
+Bionico	ingredient	Condensed_milk	2
+Bionico	ingredient	Granola	12
+Bionico	ingredient	Raisin	2
+Bionico	ingredient	Sour_cream	1
+Bionico	mainIngredient	"Chopped Fruits, Sour Cream, Condensed Milk, Granola, Shredded Coconut, Raisins"	5
+Bionico	region	Guadalajara	17
+Bionico	region	Jalisco	6
+Black_metal	musicFusionGenre	Death_metal	3
+Blackpool	leader	Frank_G._Jackson	1
+Blockbuster_(comicsCharacter)	creator	Steven_T._Seagle	2
+Bolt_(comicsCharacter)	creator	Gardner_Fox	1
+Bozo_the_Iron_Man	creator	Steve_Bright	1
+Bozo_the_Iron_Man	keyPerson	CEO	1
+Bozo_the_Iron_Man	status	"In service"	1
+Bozo_the_United_States	foundingDate	1776-07-04	2
+Brandon_Sanderson	almaMater	University_of_Adelaide	2
+Brandon_Sanderson	almaMater	University_of_Manitoba	1
+Brandon_Sanderson	birthPlace	England	4
+Brandon_Sanderson	birthPlace	Lincoln,_Nebraska	7
+Brandon_Sanderson	club	Brandon_Sanderson	2
+Brandon_Sanderson	club	Lincoln,_Nebraska	1
+Brandon,_Manitoba	birthPlace	England	1
+Brandon,_Manitoba	leader	David_Cameron	1
+Brandon,_New_Jersey	areaTotal	44.125 (square kilometres)	1
+Brandon,_New_Jersey	isPartOf	New_Jersey	1
+Brandon,_New_Jersey	populationDensity	1142.3 (inhabitants per square kilometre)	1
+Brandon,_New_Jersey	populationDensity	1421.6 (inhabitants per square kilometre)	1
+Brandon,_New_Media	keyPerson	Felipe_Gozon	1
+Brandon,_New_Mexico	areaCode	609	1
+Brandon,_New_Mexico	populationTotal	324720797	1
+Brandon,_New_York	isPartOf	New_England	1
+Brazil	areaTotal	16.7 (square kilometres)	1
+Brazil	areaTotal	8514837.14  (square kilometres)	2
+Brazil	leaderTitle	"President of the Supreme Federal Court"	1
+Brazil	leaderTitle	"Vice President"	1
+Brazil	populationDensity	1299.0 (inhabitants per square kilometre)	1
+Brazil	populationDensity	523.9 (inhabitants per square kilometre)	1
+Brazil	populationDensity	524.5 (inhabitants per square kilometre)	1
+Brazil	populationDensity	746.0 (inhabitants per square kilometre)	2
+British_Hong_Kong	representative	Chris_Patten	4
+Buzz_Aldrin	absoluteMagnitude	4.5 (kilograms)	2
+Buzz_Aldrin	almaMater	"Massachusetts Institute of Technology, Sc.D. 1963"	2
+Buzz_Aldrin	apoapsis	373513000.0 (kilometres)	3
+Buzz_Aldrin	birthDate	"1930-01-20"	1
+Buzz_Aldrin	birthPlace	Glen_Ridge,_New_Jersey	2
+Buzz_Aldrin	discoverer	St._Louis	1
+Buzz_Aldrin	epoch	2006-12-31	1
+Buzz_Aldrin	formerName	"1930 ST; 1952 HE4"	1
+Buzz_Aldrin	mission	Apollo_11	5
+Buzz_Aldrin	mission	Apollo_8	1
+Buzz_Aldrin	nationality	United_States	2
+Buzz_Aldrin	orbitalPeriod	16244700.0	2
+Buzz_Aldrin	orbitalPeriod	360.29 (days)	2
+Buzz_Aldrin	periapsis	29919600000.0	1
+Buzz_Aldrin	status	"Retired"	1
+Buzz_Aldrin	timeInSpace	"52.0"(minutes)	1
+C.	league	Premier_Development_League	1
+C.D._FAS	followedBy	Weymouth_Sands	1
+C.D._FAS	position	Salvadoran_Primera_División	2
+California	capital	Rome	1
+California	gemstone	Benitoite	1
+California	language	English_language	2
+California	language	French_language	1
+California	leader	John_Roberts	1
+California	leader	T._S._Thakur	1
+California	senators	Dianne_Feinstein	4
+California_State_Assembly	location	California_State_Capitol	1
+Campeonato_Brasileiro_Série_C	champions	Vila_Nova_Futebol_Clube	19
+Campeonato_Brasileiro_Série_C	country	Brazil	21
+Canada	language	French_language	1
+Celery	status	"In service"	1
+China	officialLanguage	Filipino_language	1
+Chinabank	foundationPlace	Insular_Government_of_the_Philippine_Islands	1
+Chinabank	foundationPlace	Manila	2
+Chinabank	foundingDate	1920-08-16	3
+Chinabank	location	Philippines	3
+Chinabank	netIncome	15100000000	2
+Chinabank	netIncome	211200000	1
+Chinabank	numberOfEmployees	5594	3
+Chinabank	numberOfLocations	295	3
+Chinabank	service	Banking	1
+Chinabank	type	Public_company	3
+Christian_Burns	genre	House_music	2
+Cleveland	country	United_States	1
+Cleveland	isPartOf	Ohio	1
+Cleveland	leader	Frank_G._Jackson	2
+Cleveland	leader	Tom_Tait	1
+Contra_Costa_County,_Alabama	leader	San_Francisco_Bay_Area	1
+Contra_Costa_County,_California	areaCode	San_Francisco_Bay_Area	1
+Contra_Costa_County,_California	country	United_States	1
+Contra_Costa_County,_California	isPartOf	San_Francisco_Bay_Area	4
+Contra_Costa_Crociere	location	San_Francisco_Bay_Area	2
+Cornell_University	numberOfStudents	16000	2
+Country_music	instrument	Banjo	3
+Country_music	stylisticOrigin	Blues	1
+Dane_Whitman_Black_Knight_(comicsCharacter)	creator	John_Buscema	5
+Dane_Whitman_Black_Knight_(comicsCharacter)	creator	Steven_T._Seagle	1
+Daniel_Gould_Fowle	almaMater	University_of_Santiago_de_Compostela	1
+Dead_Man's_Party_(United_Kingdom)	leader	George_H._W._Bush	1
+Dead_Man's_Plack	birthDate	1891-01-17	1
+Dead_Man's_Plack	deathDate	"1966-02-17"	1
+Dead_Man's_Plack	inaugurationDate	"1927-07-23"	1
+Dead_Man's_Plack	inaugurationDate	"1930-01-17"	1
+Dead_Man's_Plack	length	253260.0 (millimetres)	1
+Dead_Man's_Plack	location	England	21
+Dead_Man's_Plack	material	"Red granite and white marble"	1
+Dead_Man's_Plack	runwayName	"17L/35R"	1
+Dead_Man's_Plack	runwayName	"17L/36R"	1
+Dead_Man's_Plack	runwayName	"18L/36R"	1
+Democratic_Party_(United_States)	birthDate	1891-01-18	1
+Democratic_Party_(United_States)	headquarter	Washington,_D.C.	3
+Democratic_Party_(United_States)	language	English_language	1
+Deram_Records	foundingDate	1920-08-27	1
+Deram_Records	genre	Pop_music	2
+Deram_Records	genre	Rock_music	1
+Deram_Records	location	England	1
+Dessert	dishVariation	Cake	4
+Dessert	dishVariation	Cookie	7
+Dessert	dishVariation	Ice_cream	2
+Dessert	dishVariation	Sandesh_(confectionery)	8
+Dick_Dillin	nationality	United_States	1
+Distinguished_Service_Medal_(United_States_Navy)	higher	Department_of_Commerce_Gold_Medal	2
+Dodge	keyPerson	CEO	1
+Doug_Moench	award	Eisner_Award	1
+Eastern_Province,_Sri_Lanka	leader	T._S._Thakur	1
+Eastern_Province,_Turkey	areaTotal	4.2 (square kilometres)	1
+Elliot_See	almaMater	University_of_Comic_Book_Arts	4
+Elliot_See	almaMater	University_of_Texas_at_Austin	8
+Elliot_See	birthDate	"1927-05-20"	1
+Elliot_See	birthDate	"1927-07-23"	5
+Elliot_See	birthPlace	German_Empire	2
+Elliot_See	birthPlace	Niger_State	1
+Elliot_See	birthPlace	St._Louis	3
+Elliot_See	dateOfRetirement	"1969-09-01"	1
+Elliot_See	dateOfRetirement	"1971-07-01"	4
+Elliot_See	deathDate	"1966-02-27"	1
+Elliot_See	deathDate	"1966-02-28"	1
+Elliot_See	deathPlace	Russia	1
+Elliot_See	deathPlace	St._Louis	11
+Elliot_See	genre	Rock_music	1
+Elliot_See	nationality	United_States	8
+Elliot_See	occupation	Test_pilot	1
+Elliot_See	recordLabel	Polydor_Records	1
+Elliot_See	timeInSpace	"52.0"(minutes)	4
+ENAIRE	city	Courcouronnes	1
+ENAIRE	city	Madrid	3
+England	capital	London	6
+England	currency	Euro	2
+England	ethnicGroup	British_Arabs	1
+England	governmentType	Magistrate	2
+England	language	English_language	1
+English_language	spokenIn	Great_Britain	31
+Erasmus_University_Association	headquarter	Brussels	1
+Erasmus_University_of_Fire_II	launchSite	Vandenberg_Air_Force_Base	1
+Erasmus_University_Rotterdam	affiliation	Association_of_American_football_team	2
+Erasmus_University_Rotterdam	affiliation	Association_of_MBAs	2
+Eric_Flint	birthPlace	California	1
+Eric_Flint	influencedBy	Robert_A._Heinlein	1
+Esteghlal_Ahvaz_F.C.	ground	Palo_Seco_Velodrome	1
+Esteghlal_Ahvaz_F.C.	ground	Stadio_Dino_Manuzzi	1
+Estádio_Municipal_Coaracy_da_Mata_Fonseca	location	Arapiraca	3
+Estádio_Municipal_Coaracy_da_Mata_Fonseca	location	Brazil	1
+Ethiopia	governmentType	Magistrate	1
+European_University_Association	headquarter	94	1
+European_University_Association	headquarter	Brussels	4
+FC_Amkar_Perm	manager	Gadzhi_Gadzhiyev	6
+FC_Spartak_Moscow	ground	Otkrytiye_Arena	4
+FC_Terek_Grozny	ground	Grozny	6
+FC_Terek_Grozny	manager	Rashid_Rakhimov	3
+Felipe_Gozon	birthDate	1939-12-08	2
+Felipe_Gozon	birthDate	1939-12-17	1
+Felipe_Gozon	birthDate	1989-01-01	1
+Felipe_Gozon	birthDate	1989-10-03	2
+Felipe_Gozon	birthDate	1989-10-23	1
+Felipe_Gozon	birthPlace	England	1
+Felipe_Gozon	birthPlace	German_Empire	1
+Fiat_Croma	relatedMeanOfTransportation	John_Wiley_&_Sons	1
+Fiat_Croma	relatedMeanOfTransportation	Opel_Vectra	1
+France	almaMater	University_of_France	1
+France	governmentType	Magistrate	1
+France	language	French_language	3
+France	leader	Claude_Bartolone	2
+France	leader	François_Hollande	5
+France	leader	Gérard_Larcher	4
+France	leader	T._S._Thakur	1
+Gene_Colan	nationality	Americans	1
+General_Dynamics_F-16_Fighting_Falcon	coach	Jeff_Fisher	1
+General_Dynamics_F.C.	league	Iran_Football's_3rd_Division	1
+George_Winkler	country	India	1
+Germany	currency	Euro	3
+Germany	demonym	Mexicans	1
+Germany	leader	Joachim_Gauck	1
+GMA_Network_(company)	type	Media_company)	1
+GMA_New_Media	foundingDate	2000-01-01	3
+GMA_New_Media	industry	Entertainment	5
+GMA_New_Media	industry	Mass_Media	6
+GMA_New_Media	keyPerson	Felipe_Gozon	6
+GMA_New_Media	location	GMA_Network_Center	5
+GMA_New_Media	location	Philippines	6
+GMA_New_Media	location	Quezon_City	3
+GMA_New_Media	parentCompany	GMA_Network_(company)	2
+GMA_New_Media	product	Mobile_Applications	5
+GMA_New_Media	product	Online_Game	2
+GMA_New_Media	product	World_Wide_Web	8
+GMA_New_Media	subsidiary	Digify,_Inc.	1
+GMA_New_Media	subsidiary	Philippine_Entertainment_Portal	2
+GMA_New_Media	type	Media_company	4
+Graeme_Garden	birthPlace	Aberdeen	2
+Greece	leader	Michel_Temer	1
+Guiana_Space_Centre	location	French_Guiana	1
+Gujarat	leader	Anandiben_Patel	1
+Gulf_War	commander	Colin_Powell	1
+Gus_Poyet	club	FC_Tom_Tomsk	1
+Gus_Poyet	club	T&TEC_Sports_Club	1
+Gus_Poyet	club	T._S._Thakur	1
+Hamilton_Academical_F.C.	ground	New_Douglas_Park	1
+Hip_hop_music	derivative	Drum_and_bass	2
+Hip_hop_music	musicFusionGenre	Bhangra_(music)	1
+Hip_hop_music	musicSubgenre	Gangsta_rap	6
+Hip_hop_music	stylisticOrigin	Disco	1
+Hip_hop_music	stylisticOrigin	Funk	2
+Honda	division	Flowering_plant	1
+Honda_K_engine	bandMember	Brian_Robertson_(comics)	1
+Honda_K_engine	manufacturer	Honda	2
+Hong_Kong	representative	Chris_Patten	2
+Houston_Texans	city	Courcouronnes	1
+Houston_Texans	city	New_Jersey	1
+Hull_City_A.F.C.	manager	Steve_Bruce	1
+Humphrys,_Jr.	birthYear	1995	1
+Hypermarcas	foundingDate	2001-01-01	7
+Hypermarcas	industry	Pharmaceuticals	7
+Hypermarcas	keyPerson	CEO	5
+Hypermarcas	location	Brazil	8
+Hypermarcas	location	São_Paulo	3
+Hypermarcas	netIncome	108600000	5
+Hypermarcas	numberOfEmployees	10252	6
+Hypermarcas	product	Cosmetics	3
+Hypermarcas	product	Drugs	6
+Hypermarcas	product	Healthcare	5
+Hypermarcas	revenue	1800000000	2
+Hypermarcas	subsidiary	Mantecorp	4
+Hypermarcas	type	S.A._(corporation)	7
+India	demonym	Indian_people	4
+India	governmentType	Magistrate	2
+India	language	English_language	2
+India	largestCity	T._S._Thakur	1
+India	leader	Felipe_VI_of_India	1
+India	leader	Narendra_Modi	2
+India	leader	Sumitra_Mahajan	1
+India	leader	T._S._Thakur	10
+India	leaderTitle	President_of_the_United_States	2
+Indie_rock	stylisticOrigin	Blues	2
+Indie_rock	stylisticOrigin	Garage_rock	1
+Indie_rock	stylisticOrigin	Pop_music	2
+Italy	demonym	Italians	1
+Italy	leader	Enrique_Peña_Nieto	1
+Italy_national_under-19_football_team	coach	Daniele_Zoratto	1
+Jamaica	leader	Silvano_Aureoles_Conejo	1
+Jazz	derivative	Funk	1
+Jerry_Ordway	nationality	Americans	4
+Jerry_Ordway	nationality	United_States	1
+John_Buscema	associatedBand/associatedMusicalArtist	John_Buscema	1
+John_Buscema	associatedBand/associatedMusicalArtist	John_Wilkes_Booze	1
+John_Buscema	award	Distinguished_Service_Medal_(United_States_Navy)	1
+John_Buscema	award	Distinguished_Service_Order	1
+John_Buscema	award	Inkpot_Award	1
+John_Buscema	club	A.S._Roma	1
+John_Buscema	recordLabel	Kissing_Spell_Records	1
+John_Buscema	timeInSpace	"8820.0"(minutes)	2
+John_Buscema	unit	Royal_Artillery	1
+John_Cowper_Powys	birthPlace	California	1
+John_Cowper_Powys	deathPlace	2005	1
+John_Cowper_Powys	deathPlace	Blaenau_Ffestiniog	1
+John_Cowper_Powys	deathPlace	California	1
+John_Cowper_Powys	notableWork	Owen_Glendower_(novel)	5
+John_Cowper_Powys	notableWork	Porius:_A_Romance_of_the_Dark_Ages	1
+John_Cowper_Powys	notableWork	Spaceport_Florida_Launch_Complex_36	1
+John_F._Kennedy	birthDate	1856-09-27	1
+John_F._Kennedy	commander	John_F._Kennedy	1
+John_F._Kennedy	predecessor	Alfonso_XIII_of_Spain	1
+John_F._Kennedy	predecessor	Oladipo_Diya	1
+John_F.C.	league	Uruguayan_Segunda_División	1
+John_F.C._1909	birthPlace	"North Wall Quay"	1
+John_F.C._1909	followedBy	Maiden_Castle_(novel)	1
+John_F.C._1909	manager	John_Buscema	1
+John_F.C._1909	manager	John_F._Kennedy	1
+John_F.C._1909	season	2014	1
+Johns_Hopkins_University_Press	country	United_States	1
+Juan_Perón	inOfficeWhileGovernor	Hortensio_Quijano	1
+Juan_Perón	inOfficeWhileVicePresident	George_MacDonald	1
+Juan_Perón	spouse	Eva_Perón	2
+Julia_Morgan	birthPlace	Niger_State	1
+Julia_Morgan	birthPlace	San_Francisco	1
+Julia_Morgan	significantBuilding	Asilomar_State_Beach	1
+Julia_Morgan	significantBuilding	Chinatown,_San_Francisco	2
+Julia_Morgan	significantBuilding	Riverside_Art_Museum	2
+Jwaydan_Moyine	associatedBand/associatedMusicalArtist	John_Digweed	5
+Jwaydan_Moyine	associatedBand/associatedMusicalArtist	John_Wilkes_Booze	1
+Jwaydan_Moyine	associatedBand/associatedMusicalArtist	K2_(Kovač_sisters_duo)	1
+Karl_Kesel	birthPlace	German_Empire	1
+Karl_Kesel	birthPlace	Karl_Kesel	3
+Karl_Kesel	nationality	Americans	2
+Karl_Kesel	nationality	Germany	1
+Karnataka	hasToItsWest	Arabian_Sea	4
+Karnataka	leader	Vajubhai_Vala	3
+Kill_Rock_music	musicFusionGenre	Bhangra_(music)	1
+Kill_Rock_Stars	location	Portland,_Oregon	7
+King_of_Prussia,_New_Mexico	populationDensity	1421.0 (inhabitants per square kilometre)	1
+King_of_Prussia,_Pennsylvania	timeZone	North_American_Eastern_Time_Zone	1
+King_of_Prussia,_Pennsylvania	type	Census-designated_place	2
+L'Engle	genre	Country_music	1
+La_Crosse,_Wisconsin	elevationAboveTheSeaLevel	166.0	1
+La_Crosse,_Wisconsin	isPartOf	La_Crosse_County,_Wisconsin	1
+La_Crosse,_Wisconsin	isPartOf	Wisconsin	1
+La_Crosse,_Wisconsin	leaderTitle	Mayor	1
+Lemon	musicSubgenre	Christian_alternative_rock	1
+Lemon	order	Sapindales	1
+London	governingBody	Greater_London_Authority	1
+London	leader	John_Roberts	1
+Madeleine_L'Engle	influencedBy	George_MacDonald	1
+Madrid	isPartOf	Community_of_Madrid	2
+Makis_Voridis	birthPlace	German_Empire	6
+Makis_Voridis	birthPlace	N._R._Oberhelman	1
+Makis_Voridis	birthPlace	United_States	1
+Makis_Voridis	deathPlace	Göttingen	1
+Makis_Voridis	deathPlace	T&S._Thakur	2
+Makis_Voridis	deathPlace	West_Germany	1
+Manhattan	leader	Gale_Brewer	2
+Manila	isPartOf	Metro_Manila	1
+Manila	leaderTitle	"City Council"	1
+Manila	type	Capital_city	1
+Marv_Wolfman	award	Distinguished_Service_Medal_(United_States_Navy)	1
+Marv_Wolfman	birthPlace	Niger_State	1
+Marv_Wolfman	birthPlace	Nottingham	1
+Marv_Wolfman	dishVariation	Basil	1
+Marv_Wolfman	foundationPlace	2003	1
+Marv_Wolfman	nationality	Argentina	1
+Marv_Wolfman	type	S.A._(corporation)	1
+Mason_School_of_Business	country	United_States	12
+Massimo_Drago	birthPlace	Niger_State	1
+Massimo_Drago	club	A.S.D._Licata_1931	3
+Massimo_Drago	club	Delfino_Pescara_1936	1
+Massimo_Drago	genre	Post-metal	1
+Max_Huiberts	activeYearsStartYear	1930	1
+Max_Huiberts	deathPlace	London	1
+Mexico	areaTotal	16.7 (square kilometres)	1
+Mexico	areaTotal	16.9 (square kilometres)	1
+Mexico	areaTotal	490.9 (square kilometres)	2
+Mexico	currency	Mexican_peso	30
+Mexico	demonym	Mexicans	11
+Mexico	governmentType	Magistrate	1
+Mexico	language	Spanish_language	1
+Mexico	leader	Enrique_Peña_Nieto	1
+Mexico	leader	Frank_G._Jackson	1
+Mexico	leader	Silvano_Aureoles_Conejo	13
+Mexico	leaderTitle	President_of_the_United_States	1
+Mexico	populationDensity	1142.3 (inhabitants per square kilometre)	1
+Mexico_Senate	leaderTitle	President_of_the_Mexico_Senate	1
+Mexico_Senate	leaderTitle	President_of_the_United_States	1
+Meyer_Werft	location	United_Kingdom	1
+Michigan	assembly	Detroit	1
+Michigan	capital	Lansing,_Michigan	6
+Michigan	division	Flowering_plant	1
+Michigan	language	English_language	2
+Michigan	largestCity	Detroit	8
+Michigan	owner	P&O_(company)	1
+Mid-Atlantic_Regional_Spaceport_Launch_Pad_0	associatedRocket	Minotaur_V	2
+Mike_Akhigbe	predecessor	Oladipo_Diya	4
+Montevideo	country	Australians	1
+N._R._Pogson	birthDate	1989-10-22	1
+N._R._Pogson	birthDate	1989-10-23	1
+N._R._Pogson	birthPlace	Nottingham	6
+N._R._Pogson	deathPlace	Chennai	3
+N._R._Pogson	nationality	England	1
+N._R._Pogson	occupation	Fighter_pilot	3
+N._R._Pogson	office	"Member of the Hellenic Parliament"	1
+New_Democracy_(Greece)	colour	Blue	1
+New_Hampshire	bird	Purple_finch	1
+New_Jersey	areaOfWater	3.54 (square kilometres)	1
+New_Jersey	country	United_States	2
+New_Jersey	genre	Post-metal	1
+New_Jersey	language	English_language	1
+New_Media	product	World_Wide_Web	3
+New_York	language	English_language	3
+New_York	language	French_language	3
+New_York_City	aircraftHelicopter	HAL_Light_Combat_Helicopter	2
+New_York_City	areaTotal	44.125 (square kilometres)	1
+New_York_City	areaTotal	6.81 (square kilometres)	2
+New_York_City	areaTotal	8.9 (square kilometres)	1
+New_York_City	associatedBand/associatedMusicalArtist	Isis_(automobile)	1
+New_York_City	background	"non_vocal_instrumentalist"	1
+New_York_City	birthPlace	Anzio	1
+New_York_City	champions	Carpi_F.C._1909	1
+New_York_City	city	Ithaca,_New_York	1
+New_York_City	country	Chinese_cuisine	1
+New_York_City	country	French_language	1
+New_York_City	country	French_people	1
+New_York_City	discovered	1868-11-17	1
+New_York_City	fate	Chrysler	1
+New_York_City	fate	HAL_Light_Combat_Helicopter	1
+New_York_City	foundingDate	1898-06-01	1
+New_York_City	foundingDate	1913-01-01	1
+New_York_City	foundingDate	2001-01-01	1
+New_York_City	isPartOf	Brooklyn	6
+New_York_City	isPartOf	New_Netherland	10
+New_York_City	isPartOf	New_wave_music	1
+New_York_City	isPartOf	New_York	1
+New_York_City	isPartOf	Pierce_County,_New_York	1
+New_York_City	isPartOf	South_Region,_New_Jersey	1
+New_York_City	isPartOf	Taylor_First_Republic	1
+New_York_City	musicSubgenre	Christian_alternative_rock	2
+New_York_City	musicSubgenre	Gangsta_rap	5
+New_York_City	numberOfMembers	69618	1
+New_York_City	populationDensity	1421.1 (inhabitants per square kilometre)	1
+New_York_City	residence	Gravesend	1
+New_York_City	type	Cities_of_the_Defence_and_New_Media	1
+Nigerian_Air_Force	aircraftFighter	General_Dynamics_F-16_Fighting_Falcon	1
+Nigerian_Air_Force	commander	General_Dynamics_F.C.	1
+Nigerian_Air_Force	trainerAircraft	Aermacchi_MB-339	1
+Nigerian_F.C.	ground	Palo_Seco	1
+P&O_(company)	keyPerson	P&O_(company)	3
+P&O_(company)	location	"East Link Bridge"	1
+P&O_(company)	location	United_States	1
+P&O_(company)	parentCompany	General_Motors	1
+P&O_(company)	successor	P&O_(company)	1
+Pacific_Grove,_California	country	Mexico	1
+Pacific_Grove,_California	utcOffset	"-7"	1
+Pacific_Grove,_Welfare_and_Crafts	mostChampions	Montreal_Canadiens	1
+Pakora	dishVariation	Cauliflower	7
+Pakora	dishVariation	Cookie	1
+Pakora	dishVariation	Paneer	1
+Paracuellos_de_Jarama	areaTotal	8.9 (square kilometres)	1
+Paracuellos_de_Jarama	populationDensity	1421.9 (inhabitants per square kilometre)	1
+Paraguay	leader	Juan_Afara	2
+Perth	country	Germany	1
+Perth	country	United_States	7
+Peter_Stöger	club	Blackburn_Rovers_F.C.	1
+Philippines	leader	Aquilino_Pimentel_III	1
+Philippines	leader	Maria_Lourdes_Sereno	3
+Philippines	leader	Rodrigo_Duterte	1
+Philippines	officialLanguage	Arabic	1
+Philips_Records	distributingCompany	Sony_Music_Entertainment	1
+Philips_Records	keyPerson	Douglas_R._Oberhelman	1
+Philips_Records	parentCompany	John_Sessions_Stadium	1
+Philips_Records	parentCompany	Universal_Music_Group	7
+Poaceae	areaTotal	74.0 (square kilometres)	1
+Poland	areaTotal	4.5 (square kilometres)	1
+Poland	leader	Francis_G._Slay	1
+Poland	officialLanguage	Filipino_language	1
+Polish_Academy_of_Sciences	birthPlace	Poland	1
+Polydor_Records	distributingCompany	Legacy_Recordings	1
+Polydor_Records	location	London	2
+Polydor_Records	location	San_Francisco	1
+Polydor_Records	location	United_States	1
+Pop_music	musicFusionGenre	Bhangra_(music)	3
+Pop_music	stylisticOrigin	Pop_music	2
+Port_Authority_of_New_York_and_New_Media	foundingDate	1913-01-01	1
+Port_Authority_of_New_York_and_New_Media	industry	Entertainment	2
+Post-metal	instrument	Cello	18
+Post-metal	stylisticOrigin	New_wave_music	2
+Premier_Development_League	champions	K-W_United_FC	1
+Premier_Development_League	champions	K-W_United_States	3
+Premier_League	champions	K-W_United_States	8
+Quezon_City	leaderTitle	City_Manager	1
+RCA_Records	distributingCompany	Sony_Music_Entertainment	3
+RCA_Records	genre	T._S._Thakur	1
+René_Goscinny	birthPlace	Yugoslavia	1
+René_Goscinny	nationality	French_people	3
+Republic_of_Ireland	demonym	Irish_people	11
+Republic_of_Ireland	foundingDate	1776-07-04	1
+Republic_of_Ireland	language	Chinese_language	1
+Republic_of_Ireland	language	Standard_Chinese	2
+Republic_of_Ireland	lastAired	"1986-04-15"	1
+Republic_of_Ireland	leader	Enda_Kenny	3
+Rhythm_and_blues	derivative	Disco	4
+Rhythm_and_blues	derivative	Funk	1
+Rhythm_and_blues	stylisticOrigin	Blues	2
+Richard_A._Teague	deathPlace	St._Louis	1
+Rock_music	musicFusionGenre	Bhangra_(music)	16
+Rock_music	musicSubgenre	Gangsta_rap	1
+Rock_music	stylisticOrigin	Blues	1
+Rock_music	stylisticOrigin	Country_music	2
+Rock_music	stylisticOrigin	New_wave_music	1
+Rock_music	stylisticOrigin	Pop_music	1
+Roger_McKenzie_(comic_book_writer)	nationality	United_States	1
+Rolando_Maran	club	Varese_Calcio_S.S.D.	1
+Romania	governmentType	Magistrate	2
+Romania	leader	Klaus_Iohannis	2
+Romania	occupation	Guitarist	1
+Rostock	country	Mexico	1
+Royal_Artillery	almaMater	University_of_Adelaide	1
+Royal_Artillery	garrison	Hohne	20
+Russia	leader	Valentina_Matviyenko	1
+San_Sebastián_de_los_Reyes	country	China	2
+School of Business and Social Sciences at the Aarhus University	academicStaffSize	737	2
+School of Business and Social Sciences at the Aarhus University	country	Poland	1
+School of Business and Social Sciences at the Aarhus University	numberOfStudents	16000	5
+Scotland_national_under-19_football_team	city	Groton,_Connecticut	1
+Scotland_national_under-19_football_team	coach	Alessandro_Dal_Canto	2
+Scotland_national_under-19_football_team	coach	Ricky_Sbragia	1
+Scotland_national_under-19_football_team	coach	Scot_Gemmill	1
+Scotland_national_under-21_football_team	coach	Ricky_Sbragia	2
+SEAT_Ibiza	relatedMeanOfTransportation	Volkswagen_Polo_Mk3	1
+Serie_A	champions	Carpi_F.C._1909	2
+Serie_A	champions	Juventus_F.C.	4
+Serie_A	champions	Olympiacos_F.C.	10
+Serie_A	utcOffset	"-7"	1
+Serie_B	champions	Carpi_F.C._1909	10
+Serie_B	country	United_Kingdom	1
+Serie_D	champions	S.S._Robur_Siena	1
+Siege_of_Petersburg	affiliation	Visvesvaraya_Technological_University	1
+Siege_of_Petersburg	birthPlace	Anzio	1
+Siege_of_Petersburg	foundingDate	1913-05-17	1
+Siege_of_Petersburg	isPartOfMilitaryConflict	American_Civil_War	3
+Siege_of_Petersburg	leader	Siege_of_Petersburg	1
+Siege_of_Petersburg	numberOfPostgraduateStudents	700	1
+Ska_punk	stylisticOrigin	Blues	17
+Ska_punk	stylisticOrigin	Garage_rock	1
+Ska_punk	stylisticOrigin	Punk_rock	1
+South_Africa	capital	Cape_Town	7
+South_Africa	division	Flowering_plant	1
+South_Africa	ethnicGroup	Coloured	2
+South_Africa	foundationPlace	2004	1
+South_Africa	genus	Citrus	1
+Sportpark_De_Toekomst	location	Kent	1
+Sri_Lanka	language	Arabic	1
+Sri_Lanka	language	Tamil_language	1
+Sri_Lanka	leader	David_Cameron	1
+St_Georges_Terrace	absoluteMagnitude	4.5 (kilograms)	1
+St_Georges_Terrace	almaMater	University_of_Comic_Book_Arts	1
+St_Georges_Terrace	discoverer	Lincoln_Near-Earth_Asteroid_Research	1
+St_Georges_Terrace	location	St._Louis	1
+St_Georges_Terrace	orbitalPeriod	135589000.0	2
+St_Georges_Terrace	periapsis	296521000.0 (kilometres)	2
+St_Georges_Terrace	periapsis	29919600000.0	1
+St._Louis	areaTotal	4.7 (square kilometres)	1
+St._Louis	areaTotal	75.324 (square kilometres)	1
+St._Louis	areaTotal	9833516.63  (square kilometres)	1
+St._Louis	country	United_States	1
+St._Louis	isPartOf	Brooklyn	1
+St._Louis	isPartOf	England	1
+St._Louis	isPartOf	French_First_Republic	2
+St._Louis	isPartOf	Greater_St._Louis	6
+St._Louis	isPartOf	Kingdom_of_France	5
+St._Louis	isPartOf	San_Francisco_Bay_Area	3
+St._Louis	isPartOf	Summit_County,_Pennsylvania	1
+St._Louis	isPartOf	United_States	5
+St._Louis	isPartOf	United_States_Congress	1
+St._Louis	leader	Democratic_Party_(United_States)	2
+St._Louis	leader	Francis_G._Slay	5
+St._Louis	leader	Frank_G._Slay	8
+St._Louis	leader	John_Clancy_(Labour_politician)	1
+St._Louis	leader	Siege_of_Petersburg	1
+St._Louis	leader	Tom_Tait	2
+St._Louis	orbitalPeriod	1622.213 (days)	1
+St._Louis_Rams	city	St._Louis	2
+St._Louis_Rams	coach	Joe_Vitt	1
+St._Vincent–St._Mary_High_School	language	English_language	2
+Steel_Azin_F.C.	league	Iran_Football's_3rd_Division	1
+Stuart_Parker_(footballer)	birthDate	1856-09-22	2
+Stuart_Parker_(footballer)	birthDate	1986-10-12	1
+Stuart_Parker_(footballer)	birthYear	1856	1
+Stuart_Parker_(footballer)	club	A.F.C._Blackpool	2
+Stuart_Parker_(footballer)	club	A.S._Roma	1
+Stuart_Parker_(footballer)	club	Blackburn_Rovers_F.C.	1
+Stuart_Parker_(footballer)	club	Chesterfield_F.C.	5
+Stuart_Parker_(footballer)	club	Clyde_F.C.	1
+Stuart_Parker_(footballer)	club	Coritiba_Foot_Ball_Club	5
+Stuart_Parker_(footballer)	club	Real_Zaragoza	1
+Stuart_Parker_(footballer)	club	W_Connection_F.C.	2
+Stuart_Parker_(footballer)	deathPlace	Alexandria,_Virginia	1
+Stuart_Parker_(footballer)	length	125800.0 (millimetres)	1
+Suburban_Legends	bandMember	Brian_Robertson_(trombonist)	6
+Suburban_Legends	genre	Rock_music	1
+Superleague_Greece	champions	Olympiacos_F.C.	2
+Superleague_Greece	musicFusionGenre	Death_F.C.	1
+Swords,_Dublin	isPartOf	Leinster	1
+Swords,_Dublin	leaderTitle	"County Manager"	1
+Swords,_Dublin	part	Kinsealy	1
+Synthpop	derivative	House_music	1
+Synthpop	stylisticOrigin	New_wave_music	1
+T._S._Thakur	birthDate	1989-01-01	1
+Tennis	sportGoverningBody	International_Tennis_Federation	9
+The_Arrow_(comicsCharacter)	creator	Harry_Sahle	1
+The_Arrow_(comicsCharacter)	creator	Paul_Gustavson	1
+Tim_Brooke-Taylor	birthPlace	Buxton	1
+Tim_Brooke-Taylor	birthPlace	England	1
+Tim_Brooke-Taylor	birthPlace	German_Empire	1
+Tim_Brooke-Taylor	birthPlace	Mikulov	1
+Tim_Brooke-Taylor	birthPlace	San_Francisco	1
+Tim_Brooke-Taylor	birthPlace	Yugoslavia	1
+Tomato	leader	Tom_Tait	1
+Trance_music	instrument	Banjo	1
+Trane	foundationPlace	La_Crosse,_Wisconsin	3
+Trane	foundingDate	1913-01-01	5
+Trane	foundingDate	2001-01-01	1
+Trane	industry	Building_materials	4
+Trane	location	Ireland	1
+Trane	location	Swords,_Dublin	2
+Trane	netIncome	556300000	1
+Trane	numberOfEmployees	29000	1
+Trane	operatingIncome	875400000	3
+Trane	product	HVAC	1
+Trane	product	World_Wide_Web	1
+Trane	revenue	10264000000	4
+Turkey	capital	Ankara	4
+Turkey	country	United_States	1
+Turkey	currency	Euro	1
+Turkey	currency	Turkish_lira	6
+Turkey	demonym	Argentines	1
+Turkey	demonym	Finns	1
+Turkey	demonym	Germans	1
+Turkey	governmentType	Magistrate	1
+Turkey	language	English_language	3
+Turkey	language	Sami_languages	1
+Turkey	language	Turkish_language	1
+Turkey	largestCity	Istanbul	6
+Turkey	leader	Ahmet_Davutoğlu	4
+Turkey	leader	T._S._Thakur	2
+Turkey	leaderTitle	President_of_Turkey	5
+Turkey	officialLanguage	Italian_language	1
+Turkey	officialLanguage	Turkish_language	1
+Turkey	percentageOfAreaWater	6.3 (square kilometres)	1
+Turkey	populationDensity	992.6 (inhabitants per square kilometre)	1
+Turkey	religion	Church_of_Turkey	2
+Turkey	timeZone	Istanbul	1
+Twilight_(band)	genre	Black_metal	1
+United_Kingdom	capital	London	2
+United_Kingdom	capital	Washington,_D.C.	2
+United_Kingdom	ethnicGroup	British_Arabs	1
+United_Kingdom	foundingDate	1776-07-04	2
+United_Kingdom	foundingDate	1776-07-11	6
+United_Kingdom	foundingDate	1776-07-17	2
+United_Kingdom	language	French_language	1
+United_Kingdom	leader	Frank_Borman	1
+United_Kingdom	leader	Frank_G._Jackson	1
+United_Kingdom	postalCode	B_postcode_area	1
+United_States	anthem	The_Star-Spangled_Banner	1
+United_States	areaTotal	9833516.5 (square kilometres)	1
+United_States	areaTotal	9833516.63  (square kilometres)	5
+United_States	areaTotal	9833516.8 (square kilometres)	1
+United_States	capital	Washington,_D.C.	5
+United_States	demonym	Americans	1
+United_States	ethnicGroup	African_Americans	10
+United_States	ethnicGroup	African-American	1
+United_States	ethnicGroup	Native_Americans_in_the_United_States	3
+United_States	foundingDate	1776-07-01	1
+United_States	foundingDate	1776-07-04	4
+United_States	foundingDate	1776-07-16	1
+United_States	governmentType	Federalism	27
+United_States	language	English_language	26
+United_States	language	French_language	4
+United_States	leader	Barack_Obama	3
+United_States	leader	Frank_G._Jackson	2
+United_States	leader	Joe_Biden	2
+United_States	leader	John_Roberts	5
+United_States	leader	Paul_Ryan	1
+United_States	leaderTitle	President_of_the_United_States	10
+United_States	populationTotal	324720797	2
+United_States_Air_Force	aircraftFighter	General_Dynamics_F-16_Fighting_Falcon	1
+United_States_Air_Force	aircraftFighter	Tom_Tait	1
+United_States_Air_Force	transportAircraft	Boeing_C-17_Globemaster_III	3
+University_of_Petersburg	affiliation	Visvesvaraya_Technological_University	1
+University_of_Texas_at_Austin	affiliation	Visvesvaraya_Technological_University	3
+University_of_Texas_at_Austin	commander	David_Cameron	1
+University_of_Texas_at_Austin	mascot	Hook_'em_(mascot)	1
+University_of_Texas_at_Austin	numberOfPostgraduateStudents	700	2
+Uruguay	largestCity	Detroit	2
+Uruguay	leader	Raúl_Fernando_Sendic_Rodríguez	1
+Virginia	country	United_Kingdom	1
+Virginia	country	United_States	2
+Visvesvaraya_Technological_University	city	Belgaum	7
+Visvesvaraya_Technological_University	city	Broadcasting_House	1
+Walter_Baade	birthPlace	German_Empire	1
+William_Anders	almaMater	"AFIT, M.S. 1962"	10
+William_Anders	birthDate	"1933-10-17"	11
+William_Anders	birthPlace	Brandon,_Manitoba	1
+William_Anders	birthPlace	England	10
+William_Anders	birthPlace	New_Britain	1
+William_Anders	birthPlace	United_States	1
+William_Anders	dateOfRetirement	"1969-09-01"	11
+William_Anders	mission	Apollo_8	1
+William_Anders	nationality	United_States	1
+William_Anders	occupation	Fighter_pilot	3
+William_Anders	position	Linebacker	1
+William_Anders	status	"Retired"	1
+William_M._O._Dawson	birthPlace	United_States	1
+William_M._O._Dawson	deathPlace	Indian_Air_Force	1
+William_M._O._Dawson	genre	Ambient_music	1
+World_War_II	commander	Chiang_Kai-shek	3
+World_War_II	commander	Colin_Powell	1
+World_War_II	commander	David_Cameron	1
+World_War_II	commander	Franklin_D._Roosevelt	1
+World_War_II	commander	John_Major	2
+World_War_II	commander	John_Wiley_&_Sons	1
+World_War_II	commander	Tom_Tait	1
+World_War_II	manager	Alexander_Nouri	1
+World_War_II	manager	John_Buscema	1
+World_War_II	place	South-East_Asian_theatre_of_World_War_II	1
+Ícolo_e_Bengo	country	China	2
+Ícolo_e_Bengo	isPartOf	Luanda_Province	2

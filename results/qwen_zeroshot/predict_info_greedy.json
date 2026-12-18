@@ -1,0 +1,42 @@
+{
+  "base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null,
+  "few_shot": 0,
+  "results": {
+    "test_greedy": {
+      "n": 1779,
+      "micro_precision": 0.1279150713539854,
+      "micro_recall": 0.13034225926582726,
+      "micro_f1": 0.12911725955204217,
+      "macro_precision": 0.13647826534841712,
+      "macro_recall": 0.13361305174121363,
+      "macro_f1": 0.13336959074061128,
+      "exact_set_acc": 0.03822372119168072,
+      "unparsable_rate": 0.01967397414277684,
+      "n_pred": 5746,
+      "n_gold": 5639,
+      "tp": 735,
+      "strict_micro_f1": 0.02476943346508564,
+      "duplicate_rate": 0.011185682326621925,
+      "decode_time_s": 365.3398973941803
+    }
+  },
+  "peak_gpu_mem_gb": 3.58,
+  "hardware": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "cpu_count": 4,
+    "cuda_available": true,
+    "cuda": "13.0",
+    "gpus": [
+      {
+        "name": "Tesla T4",
+        "memory_gb": 14.6
+      }
+    ],
+    "transformers": "5.20.2",
+    "peft": "0.21.2"
+  }
+}

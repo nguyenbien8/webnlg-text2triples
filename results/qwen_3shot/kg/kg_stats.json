@@ -1,0 +1,20 @@
+{
+  "predicted": {
+    "n_input_triples": 5150,
+    "n_unique_triples": 2895,
+    "n_entities": 1453,
+    "n_relations": 880,
+    "dedup_ratio": 0.4378640776699029
+  },
+  "gold": {
+    "n_input_triples": 5639,
+    "n_unique_triples": 770,
+    "n_entities": 718,
+    "n_relations": 220,
+    "dedup_ratio": 0.863450966483419
+  },
+  "kg_precision": 0.09948186528497409,
+  "kg_recall": 0.37402597402597404,
+  "kg_f1": 0.15716234652114597,
+  "figure_center": "ciudad ayala"
+}

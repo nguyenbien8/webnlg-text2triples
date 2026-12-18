@@ -1,0 +1,4631 @@
+{
+ "stats": {
+  "n_input_triples": 5639,
+  "n_unique_triples": 770,
+  "n_entities": 718,
+  "n_relations": 220,
+  "dedup_ratio": 0.863450966483419
+ },
+ "triples": [
+  {
+   "subject": "1147_Stavropolis",
+   "predicate": "absoluteMagnitude",
+   "object": "11.5",
+   "support": 20
+  },
+  {
+   "subject": "1147_Stavropolis",
+   "predicate": "apoapsis",
+   "object": "418476000000.0",
+   "support": 29
+  },
+  {
+   "subject": "1147_Stavropolis",
+   "predicate": "discovered",
+   "object": "1929-06-11",
+   "support": 23
+  },
+  {
+   "subject": "1147_Stavropolis",
+   "predicate": "discoverer",
+   "object": "Grigory_Neujmin",
+   "support": 21
+  },
+  {
+   "subject": "1147_Stavropolis",
+   "predicate": "epoch",
+   "object": "31 July 2016 (JD2457600.5)",
+   "support": 9
+  },
+  {
+   "subject": "1147_Stavropolis",
+   "predicate": "orbitalPeriod",
+   "object": "1249.6",
+   "support": 22
+  },
+  {
+   "subject": "1147_Stavropolis",
+   "predicate": "periapsis",
+   "object": "260855000000.0",
+   "support": 19
+  },
+  {
+   "subject": "1147_Stavropolis",
+   "predicate": "rotationPeriod",
+   "object": "20378.5",
+   "support": 13
+  },
+  {
+   "subject": "11th_Mississippi_Infantry_Monument",
+   "predicate": "category",
+   "object": "Contributing_property",
+   "support": 32
+  },
+  {
+   "subject": "11th_Mississippi_Infantry_Monument",
+   "predicate": "country",
+   "object": "\"United States\"",
+   "support": 15
+  },
+  {
+   "subject": "11th_Mississippi_Infantry_Monument",
+   "predicate": "established",
+   "object": "2000",
+   "support": 28
+  },
+  {
+   "subject": "11th_Mississippi_Infantry_Monument",
+   "predicate": "location",
+   "object": "Adams_County,_Pennsylvania",
+   "support": 43
+  },
+  {
+   "subject": "11th_Mississippi_Infantry_Monument",
+   "predicate": "municipality",
+   "object": "Gettysburg,_Pennsylvania",
+   "support": 20
+  },
+  {
+   "subject": "11th_Mississippi_Infantry_Monument",
+   "predicate": "state",
+   "object": "\"Pennsylvania\"",
+   "support": 10
+  },
+  {
+   "subject": "1634:_The_Bavarian_Crisis",
+   "predicate": "author",
+   "object": "Eric_Flint",
+   "support": 4
+  },
+  {
+   "subject": "1634:_The_Bavarian_Crisis",
+   "predicate": "author",
+   "object": "\"Virginia DeMarce and Eric Flint\"",
+   "support": 1
+  },
+  {
+   "subject": "1634:_The_Bavarian_Crisis",
+   "predicate": "language",
+   "object": "English_language",
+   "support": 1
+  },
+  {
+   "subject": "1634:_The_Bavarian_Crisis",
+   "predicate": "numberOfPages",
+   "object": "\"448\"",
+   "support": 1
+  },
+  {
+   "subject": "1634:_The_Bavarian_Crisis",
+   "predicate": "precededBy",
+   "object": "\"DeMarce short stories in the The Grantville Gazettes\"",
+   "support": 2
+  },
+  {
+   "subject": "Aaron_Turner",
+   "predicate": "activeYearsStartYear",
+   "object": "1995",
+   "support": 12
+  },
+  {
+   "subject": "Aaron_Turner",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Lotus_Eaters_(band)",
+   "support": 7
+  },
+  {
+   "subject": "Aaron_Turner",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Old_Man_Gloom",
+   "support": 2
+  },
+  {
+   "subject": "Aaron_Turner",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Twilight_(band)",
+   "support": 11
+  },
+  {
+   "subject": "Aaron_Turner",
+   "predicate": "genre",
+   "object": "Black_metal",
+   "support": 6
+  },
+  {
+   "subject": "Aaron_Turner",
+   "predicate": "genre",
+   "object": "Post-metal",
+   "support": 13
+  },
+  {
+   "subject": "Aaron_Turner",
+   "predicate": "instrument",
+   "object": "Electric_guitar",
+   "support": 8
+  },
+  {
+   "subject": "Aaron_Turner",
+   "predicate": "instrument",
+   "object": "Singing",
+   "support": 6
+  },
+  {
+   "subject": "Aaron_Turner",
+   "predicate": "origin",
+   "object": "Boston",
+   "support": 1
+  },
+  {
+   "subject": "Aaron_Turner",
+   "predicate": "origin",
+   "object": "Massachusetts",
+   "support": 4
+  },
+  {
+   "subject": "Aaron_Turner",
+   "predicate": "origin",
+   "object": "United_States",
+   "support": 4
+  },
+  {
+   "subject": "Abdul_Taib_Mahmud",
+   "predicate": "party",
+   "object": "Parti_Pesaka_Bumiputera_Bersatu",
+   "support": 2
+  },
+  {
+   "subject": "Abdul_Taib_Mahmud",
+   "predicate": "residence",
+   "object": "\"Demak Jaya, Jalan Bako, Kuching, Sarawak\"",
+   "support": 1
+  },
+  {
+   "subject": "Abdul_Taib_Mahmud",
+   "predicate": "residence",
+   "object": "Sarawak",
+   "support": 1
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "birthPlace",
+   "object": "Connecticut",
+   "support": 4
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "birthPlace",
+   "object": "United_States",
+   "support": 17
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "deathPlace",
+   "object": "New_York",
+   "support": 1
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "deathPlace",
+   "object": "New_York_City",
+   "support": 1
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "deathPlace",
+   "object": "United_States",
+   "support": 7
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "inOfficeWhilePresident",
+   "object": "John_F._Kennedy",
+   "support": 8
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "nationality",
+   "object": "American",
+   "support": 11
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "nationality",
+   "object": "United_States",
+   "support": 4
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "office",
+   "object": "\"Governor of Connecticut\"",
+   "support": 1
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "office",
+   "object": "\"United States Secretary of Health, Education, and Welfare\"",
+   "support": 5
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "party",
+   "object": "Democratic_Party_(United_States)",
+   "support": 3
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "spouse",
+   "object": "Casey_Ribicoff",
+   "support": 10
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "spouse",
+   "object": "\"Ruth Ribicoff\"",
+   "support": 15
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "successor",
+   "object": "Anthony_J._Celebrezze",
+   "support": 1
+  },
+  {
+   "subject": "Abraham_A._Ribicoff",
+   "predicate": "successor",
+   "object": "John_N._Dempsey",
+   "support": 4
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "academicStaffSize",
+   "object": "\"~500\"",
+   "support": 2
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "affiliation",
+   "object": "Visvesvaraya_Technological_University",
+   "support": 29
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "campus",
+   "object": "\"In Soldevanahalli, Acharya Dr. Sarvapalli Radhakrishnan Road, Hessarghatta Main Road, Bangalore – 560090.\"",
+   "support": 32
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "city",
+   "object": "Bangalore",
+   "support": 21
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "country",
+   "object": "\"India\"",
+   "support": 11
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "director",
+   "object": "\"Dr. G. P. Prabhukumar\"",
+   "support": 19
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "established",
+   "object": "2000",
+   "support": 8
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "motto",
+   "object": "\"Nurturing Excellence\"",
+   "support": 1
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "numberOfPostgraduateStudents",
+   "object": "700",
+   "support": 4
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "president",
+   "object": "\"B.M. Reddy\"",
+   "support": 4
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "sportsOffered",
+   "object": "Tennis",
+   "support": 3
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "state",
+   "object": "Karnataka",
+   "support": 9
+  },
+  {
+   "subject": "Acharya_Institute_of_Technology",
+   "predicate": "wasGivenTheTechnicalCampusStatusBy",
+   "object": "All_India_Council_for_Technical_Education",
+   "support": 24
+  },
+  {
+   "subject": "Adam_West",
+   "predicate": "activeYearsStartYear",
+   "object": "1954-01-01",
+   "support": 1
+  },
+  {
+   "subject": "Adam_West",
+   "predicate": "birthYear",
+   "object": "1928",
+   "support": 2
+  },
+  {
+   "subject": "Adams_County,_Pennsylvania",
+   "predicate": "hasToItsNorth",
+   "object": "Cumberland_County,_Pennsylvania",
+   "support": 18
+  },
+  {
+   "subject": "Adams_County,_Pennsylvania",
+   "predicate": "hasToItsSoutheast",
+   "object": "Carroll_County,_Maryland",
+   "support": 21
+  },
+  {
+   "subject": "Adams_County,_Pennsylvania",
+   "predicate": "hasToItsSouthwest",
+   "object": "Frederick_County,_Maryland",
+   "support": 8
+  },
+  {
+   "subject": "Adams_County,_Pennsylvania",
+   "predicate": "hasToItsWest",
+   "object": "Franklin_County,_Pennsylvania",
+   "support": 11
+  },
+  {
+   "subject": "Adolfo_Suárez_Madrid–Barajas_Airport",
+   "predicate": "elevationAboveTheSeaLevel",
+   "object": "610.0",
+   "support": 19
+  },
+  {
+   "subject": "Adolfo_Suárez_Madrid–Barajas_Airport",
+   "predicate": "location",
+   "object": "Alcobendas",
+   "support": 16
+  },
+  {
+   "subject": "Adolfo_Suárez_Madrid–Barajas_Airport",
+   "predicate": "location",
+   "object": "Madrid",
+   "support": 2
+  },
+  {
+   "subject": "Adolfo_Suárez_Madrid–Barajas_Airport",
+   "predicate": "location",
+   "object": "\"Madrid, Paracuellos de Jarama, San Sebastián de los Reyes and Alcobendas\"",
+   "support": 3
+  },
+  {
+   "subject": "Adolfo_Suárez_Madrid–Barajas_Airport",
+   "predicate": "location",
+   "object": "San_Sebastián_de_los_Reyes",
+   "support": 2
+  },
+  {
+   "subject": "Adolfo_Suárez_Madrid–Barajas_Airport",
+   "predicate": "operatingOrganisation",
+   "object": "ENAIRE",
+   "support": 28
+  },
+  {
+   "subject": "Adolfo_Suárez_Madrid–Barajas_Airport",
+   "predicate": "runwayLength",
+   "object": "3500.0",
+   "support": 12
+  },
+  {
+   "subject": "Adolfo_Suárez_Madrid–Barajas_Airport",
+   "predicate": "runwayLength",
+   "object": "4349.0",
+   "support": 8
+  },
+  {
+   "subject": "Adolfo_Suárez_Madrid–Barajas_Airport",
+   "predicate": "runwayName",
+   "object": "\"14L/32R\"",
+   "support": 4
+  },
+  {
+   "subject": "Adolfo_Suárez_Madrid–Barajas_Airport",
+   "predicate": "runwayName",
+   "object": "\"14R/32L\"",
+   "support": 3
+  },
+  {
+   "subject": "Adolfo_Suárez_Madrid–Barajas_Airport",
+   "predicate": "runwayName",
+   "object": "\"18L/36R\"",
+   "support": 1
+  },
+  {
+   "subject": "Adolfo_Suárez_Madrid–Barajas_Airport",
+   "predicate": "runwayName",
+   "object": "\"18R/36L\"",
+   "support": 1
+  },
+  {
+   "subject": "Agremiação_Sportiva_Arapiraquense",
+   "predicate": "chairmanTitle",
+   "object": "\"President\"",
+   "support": 1
+  },
+  {
+   "subject": "Agremiação_Sportiva_Arapiraquense",
+   "predicate": "fullName",
+   "object": "\"Agremiação Sportiva Arapiraquense\"",
+   "support": 12
+  },
+  {
+   "subject": "Agremiação_Sportiva_Arapiraquense",
+   "predicate": "ground",
+   "object": "Estádio_Municipal_Coaracy_da_Mata_Fonseca",
+   "support": 26
+  },
+  {
+   "subject": "Agremiação_Sportiva_Arapiraquense",
+   "predicate": "league",
+   "object": "Campeonato_Brasileiro_Série_C",
+   "support": 44
+  },
+  {
+   "subject": "Agremiação_Sportiva_Arapiraquense",
+   "predicate": "manager",
+   "object": "Vica",
+   "support": 1
+  },
+  {
+   "subject": "Agremiação_Sportiva_Arapiraquense",
+   "predicate": "nickname",
+   "object": "\"''Alvinegro\"",
+   "support": 6
+  },
+  {
+   "subject": "Agremiação_Sportiva_Arapiraquense",
+   "predicate": "nickname",
+   "object": "\"Asa Gigante ''\"",
+   "support": 2
+  },
+  {
+   "subject": "Agremiação_Sportiva_Arapiraquense",
+   "predicate": "numberOfMembers",
+   "object": "17000",
+   "support": 28
+  },
+  {
+   "subject": "Agremiação_Sportiva_Arapiraquense",
+   "predicate": "season",
+   "object": "2015",
+   "support": 11
+  },
+  {
+   "subject": "Agremiação_Sportiva_Arapiraquense",
+   "predicate": "season",
+   "object": "2015_Campeonato_Brasileiro_Série_C",
+   "support": 9
+  },
+  {
+   "subject": "Akeem_Ayers",
+   "predicate": "activeYearsStartYear",
+   "object": "2011",
+   "support": 1
+  },
+  {
+   "subject": "Akeem_Ayers",
+   "predicate": "birthDate",
+   "object": "1989-07-10",
+   "support": 1
+  },
+  {
+   "subject": "Akeem_Ayers",
+   "predicate": "birthYear",
+   "object": "1989",
+   "support": 1
+  },
+  {
+   "subject": "Akeem_Ayers",
+   "predicate": "debutTeam",
+   "object": "Tennessee_Titans",
+   "support": 4
+  },
+  {
+   "subject": "Akeem_Ayers",
+   "predicate": "draftRound",
+   "object": "\"2\"",
+   "support": 1
+  },
+  {
+   "subject": "Al_Asad_Airbase",
+   "predicate": "icaoLocationIdentifier",
+   "object": "\"ORAA\"",
+   "support": 1
+  },
+  {
+   "subject": "Al_Asad_Airbase",
+   "predicate": "location",
+   "object": "\"Al Anbar Province, Iraq\"",
+   "support": 1
+  },
+  {
+   "subject": "Al_Asad_Airbase",
+   "predicate": "operatingOrganisation",
+   "object": "United_States_Air_Force",
+   "support": 7
+  },
+  {
+   "subject": "Al_Asad_Airbase",
+   "predicate": "runwayLength",
+   "object": "3078.48",
+   "support": 1
+  },
+  {
+   "subject": "Al_Asad_Airbase",
+   "predicate": "runwayLength",
+   "object": "3992.88",
+   "support": 1
+  },
+  {
+   "subject": "Al_Asad_Airbase",
+   "predicate": "runwayName",
+   "object": "\"09L/27R\"",
+   "support": 1
+  },
+  {
+   "subject": "Al_Asad_Airbase",
+   "predicate": "runwayName",
+   "object": "\"09R/27L\"",
+   "support": 1
+  },
+  {
+   "subject": "Alan_B._Miller_Hall",
+   "predicate": "address",
+   "object": "\"101 Ukrop Way\"",
+   "support": 30
+  },
+  {
+   "subject": "Alan_B._Miller_Hall",
+   "predicate": "architect",
+   "object": "Robert_A._M._Stern",
+   "support": 31
+  },
+  {
+   "subject": "Alan_B._Miller_Hall",
+   "predicate": "architecturalStyle",
+   "object": "Georgian_architecture",
+   "support": 4
+  },
+  {
+   "subject": "Alan_B._Miller_Hall",
+   "predicate": "buildingStartDate",
+   "object": "\"30 March 2007\"",
+   "support": 16
+  },
+  {
+   "subject": "Alan_B._Miller_Hall",
+   "predicate": "completionDate",
+   "object": "2009-06-01",
+   "support": 15
+  },
+  {
+   "subject": "Alan_B._Miller_Hall",
+   "predicate": "currentTenants",
+   "object": "Mason_School_of_Business",
+   "support": 42
+  },
+  {
+   "subject": "Alan_B._Miller_Hall",
+   "predicate": "location",
+   "object": "Virginia",
+   "support": 19
+  },
+  {
+   "subject": "Alan_B._Miller_Hall",
+   "predicate": "location",
+   "object": "Williamsburg,_Virginia",
+   "support": 6
+  },
+  {
+   "subject": "Alan_B._Miller_Hall",
+   "predicate": "owner",
+   "object": "College_of_William_&_Mary",
+   "support": 32
+  },
+  {
+   "subject": "Alan_B._Miller_Hall",
+   "predicate": "tenant",
+   "object": "Mason_School_of_Business",
+   "support": 3
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "almaMater",
+   "object": "\"NWC, M.A. 1957\"",
+   "support": 12
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "award",
+   "object": "Distinguished_Service_Medal_(United_States_Navy)",
+   "support": 14
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "birthDate",
+   "object": "\"1923-11-18\"",
+   "support": 32
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "birthPlace",
+   "object": "New_Hampshire",
+   "support": 39
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "dateOfRetirement",
+   "object": "\"1974-08-01\"",
+   "support": 3
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "deathDate",
+   "object": "\"1998-07-21\"",
+   "support": 3
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "deathPlace",
+   "object": "California",
+   "support": 37
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "mission",
+   "object": "Apollo_14",
+   "support": 6
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "nationality",
+   "object": "United_States",
+   "support": 21
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "occupation",
+   "object": "Test_pilot",
+   "support": 4
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "selectedByNasa",
+   "object": "1959",
+   "support": 5
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "servedAsChiefOfTheAstronautOfficeIn",
+   "object": "1963",
+   "support": 12
+  },
+  {
+   "subject": "Alan_Shepard",
+   "predicate": "status",
+   "object": "\"Deceased\"",
+   "support": 3
+  },
+  {
+   "subject": "ALCO_RS-3",
+   "predicate": "buildDate",
+   "object": "\"May 1950 - August 1956\"",
+   "support": 17
+  },
+  {
+   "subject": "ALCO_RS-3",
+   "predicate": "builder",
+   "object": "American_Locomotive_Company",
+   "support": 6
+  },
+  {
+   "subject": "ALCO_RS-3",
+   "predicate": "builder",
+   "object": "Montreal_Locomotive_Works",
+   "support": 4
+  },
+  {
+   "subject": "ALCO_RS-3",
+   "predicate": "cylinderCount",
+   "object": "12",
+   "support": 9
+  },
+  {
+   "subject": "ALCO_RS-3",
+   "predicate": "engine",
+   "object": "Four-stroke_engine",
+   "support": 4
+  },
+  {
+   "subject": "ALCO_RS-3",
+   "predicate": "engine",
+   "object": "V12_engine",
+   "support": 5
+  },
+  {
+   "subject": "ALCO_RS-3",
+   "predicate": "length",
+   "object": "17068.8 (millimetres)",
+   "support": 20
+  },
+  {
+   "subject": "ALCO_RS-3",
+   "predicate": "powerType",
+   "object": "Diesel-electric_transmission",
+   "support": 5
+  },
+  {
+   "subject": "ALCO_RS-3",
+   "predicate": "totalProduction",
+   "object": "1418",
+   "support": 2
+  },
+  {
+   "subject": "Alcobendas",
+   "predicate": "country",
+   "object": "Spain",
+   "support": 3
+  },
+  {
+   "subject": "Aleksandr_Prudnikov",
+   "predicate": "birthDate",
+   "object": "1989-02-24",
+   "support": 11
+  },
+  {
+   "subject": "Aleksandr_Prudnikov",
+   "predicate": "club",
+   "object": "FC_Amkar_Perm",
+   "support": 6
+  },
+  {
+   "subject": "Aleksandr_Prudnikov",
+   "predicate": "club",
+   "object": "FC_Spartak_Moscow",
+   "support": 4
+  },
+  {
+   "subject": "Aleksandr_Prudnikov",
+   "predicate": "club",
+   "object": "FC_Terek_Grozny",
+   "support": 11
+  },
+  {
+   "subject": "Aleksandr_Prudnikov",
+   "predicate": "currentclub",
+   "object": "FC_Amkar_Perm",
+   "support": 7
+  },
+  {
+   "subject": "Aleksandr_Prudnikov",
+   "predicate": "height",
+   "object": "185.0 (centimetres)",
+   "support": 9
+  },
+  {
+   "subject": "Aleksandr_Prudnikov",
+   "predicate": "youthclub",
+   "object": "FC_Spartak_Moscow",
+   "support": 16
+  },
+  {
+   "subject": "All_India_Council_for_Technical_Education",
+   "predicate": "location",
+   "object": "Mumbai",
+   "support": 23
+  },
+  {
+   "subject": "AmeriGas",
+   "predicate": "city",
+   "object": "King_of_Prussia,_Pennsylvania",
+   "support": 3
+  },
+  {
+   "subject": "AmeriGas",
+   "predicate": "country",
+   "object": "United_States",
+   "support": 3
+  },
+  {
+   "subject": "AmeriGas",
+   "predicate": "foundingDate",
+   "object": "1959-01-01",
+   "support": 1
+  },
+  {
+   "subject": "AmeriGas",
+   "predicate": "industry",
+   "object": "Energy_industry",
+   "support": 1
+  },
+  {
+   "subject": "AmeriGas",
+   "predicate": "netIncome",
+   "object": "211200000",
+   "support": 1
+  },
+  {
+   "subject": "AmeriGas",
+   "predicate": "numberOfEmployees",
+   "object": "8500",
+   "support": 2
+  },
+  {
+   "subject": "AmeriGas",
+   "predicate": "operatingIncome",
+   "object": "380700000",
+   "support": 1
+  },
+  {
+   "subject": "AmeriGas",
+   "predicate": "regionServed",
+   "object": "United_States",
+   "support": 3
+  },
+  {
+   "subject": "Anatole_de_Grunwald",
+   "predicate": "birthDate",
+   "object": "1910-12-25",
+   "support": 2
+  },
+  {
+   "subject": "Anatole_de_Grunwald",
+   "predicate": "birthPlace",
+   "object": "Saint_Petersburg",
+   "support": 3
+  },
+  {
+   "subject": "Anatole_de_Grunwald",
+   "predicate": "deathPlace",
+   "object": "London",
+   "support": 1
+  },
+  {
+   "subject": "Andrew_Rayel",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Armin_van_Buuren",
+   "support": 1
+  },
+  {
+   "subject": "Andrew_Rayel",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "\"Armin Van Buuren, Bobina, Mark Sixma, Jonathan Mendelsohn, Christian Burns, Jwaydan, Alexander Popov, Jano, Alexandre Bergheau, Jonny Rose, Sylvia Tosun, Lira Yin, Alexandra Badoi\"",
+   "support": 1
+  },
+  {
+   "subject": "Andrew_Rayel",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Bobina",
+   "support": 1
+  },
+  {
+   "subject": "Andrew_Rayel",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Christian_Burns",
+   "support": 1
+  },
+  {
+   "subject": "Andrew_Rayel",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Jwaydan_Moyine",
+   "support": 1
+  },
+  {
+   "subject": "Andrew_Rayel",
+   "predicate": "genre",
+   "object": "Trance_music",
+   "support": 5
+  },
+  {
+   "subject": "Andrzej_Piotr_Ruszczyński",
+   "predicate": "knownFor",
+   "object": "Stochastic_programming",
+   "support": 1
+  },
+  {
+   "subject": "Andrzej_Piotr_Ruszczyński",
+   "predicate": "professionalField",
+   "object": "Mathematical_optimization",
+   "support": 2
+  },
+  {
+   "subject": "Baku_Turkish_Martyrs'_Memorial",
+   "predicate": "dedicatedTo",
+   "object": "\"Ottoman Army soldiers killed in the Battle of Baku\"",
+   "support": 1
+  },
+  {
+   "subject": "Baku_Turkish_Martyrs'_Memorial",
+   "predicate": "designer",
+   "object": "\"Hüseyin Bütüner and Hilmi Güner\"",
+   "support": 1
+  },
+  {
+   "subject": "Baku_Turkish_Martyrs'_Memorial",
+   "predicate": "location",
+   "object": "Azerbaijan",
+   "support": 1
+  },
+  {
+   "subject": "Baku_Turkish_Martyrs'_Memorial",
+   "predicate": "nativeName",
+   "object": "\"Türk Şehitleri Anıtı\"",
+   "support": 1
+  },
+  {
+   "subject": "Bananaman",
+   "predicate": "broadcastedBy",
+   "object": "BBC",
+   "support": 27
+  },
+  {
+   "subject": "Bananaman",
+   "predicate": "creator",
+   "object": "John_Geering",
+   "support": 2
+  },
+  {
+   "subject": "Bananaman",
+   "predicate": "creator",
+   "object": "Steve_Bright",
+   "support": 15
+  },
+  {
+   "subject": "Bananaman",
+   "predicate": "firstAired",
+   "object": "\"1983-10-03\"",
+   "support": 9
+  },
+  {
+   "subject": "Bananaman",
+   "predicate": "lastAired",
+   "object": "\"1986-04-15\"",
+   "support": 8
+  },
+  {
+   "subject": "Bananaman",
+   "predicate": "starring",
+   "object": "Bill_Oddie",
+   "support": 13
+  },
+  {
+   "subject": "Bananaman",
+   "predicate": "starring",
+   "object": "Graeme_Garden",
+   "support": 1
+  },
+  {
+   "subject": "Bananaman",
+   "predicate": "starring",
+   "object": "Tim_Brooke-Taylor",
+   "support": 4
+  },
+  {
+   "subject": "Bangalore",
+   "predicate": "founder",
+   "object": "Kempe_Gowda_I",
+   "support": 6
+  },
+  {
+   "subject": "Baymax",
+   "predicate": "series",
+   "object": "Big_Hero_6_(film)",
+   "support": 1
+  },
+  {
+   "subject": "BBC",
+   "predicate": "city",
+   "object": "Broadcasting_House",
+   "support": 19
+  },
+  {
+   "subject": "BBC",
+   "predicate": "city",
+   "object": "London",
+   "support": 1
+  },
+  {
+   "subject": "BBC",
+   "predicate": "foundedBy",
+   "object": "John_Reith,_1st_Baron_Reith",
+   "support": 2
+  },
+  {
+   "subject": "Bedford_Aerodrome",
+   "predicate": "cityServed",
+   "object": "Bedford_Autodrome",
+   "support": 20
+  },
+  {
+   "subject": "Bedford_Aerodrome",
+   "predicate": "elevationAboveTheSeaLevel",
+   "object": "83.2104",
+   "support": 18
+  },
+  {
+   "subject": "Bedford_Aerodrome",
+   "predicate": "icaoLocationIdentifier",
+   "object": "EGBF",
+   "support": 25
+  },
+  {
+   "subject": "Bedford_Aerodrome",
+   "predicate": "location",
+   "object": "Thurleigh",
+   "support": 28
+  },
+  {
+   "subject": "Bedford_Aerodrome",
+   "predicate": "operatingOrganisation",
+   "object": "MotorSport_Vision",
+   "support": 23
+  },
+  {
+   "subject": "Bedford_Aerodrome",
+   "predicate": "runwayLength",
+   "object": "1095.0",
+   "support": 23
+  },
+  {
+   "subject": "Bedford_Aerodrome",
+   "predicate": "runwayName",
+   "object": "\"08/26\"",
+   "support": 13
+  },
+  {
+   "subject": "Bedford_Aerodrome",
+   "predicate": "runwaySurfaceType",
+   "object": "Concrete",
+   "support": 11
+  },
+  {
+   "subject": "Big_Hero_6_(film)",
+   "predicate": "distributor",
+   "object": "Walt_Disney_Studios_Motion_Pictures",
+   "support": 1
+  },
+  {
+   "subject": "Bill_Oddie",
+   "predicate": "birthPlace",
+   "object": "Lancashire",
+   "support": 1
+  },
+  {
+   "subject": "Bill_Oddie",
+   "predicate": "birthPlace",
+   "object": "Rochdale",
+   "support": 2
+  },
+  {
+   "subject": "Binignit",
+   "predicate": "country",
+   "object": "Philippines",
+   "support": 1
+  },
+  {
+   "subject": "Binignit",
+   "predicate": "course",
+   "object": "Dessert",
+   "support": 1
+  },
+  {
+   "subject": "Bionico",
+   "predicate": "country",
+   "object": "Mexico",
+   "support": 43
+  },
+  {
+   "subject": "Bionico",
+   "predicate": "course",
+   "object": "Dessert",
+   "support": 39
+  },
+  {
+   "subject": "Bionico",
+   "predicate": "dishVariation",
+   "object": "Cottage_cheese",
+   "support": 1
+  },
+  {
+   "subject": "Bionico",
+   "predicate": "dishVariation",
+   "object": "Honey",
+   "support": 2
+  },
+  {
+   "subject": "Bionico",
+   "predicate": "ingredient",
+   "object": "Condensed_milk",
+   "support": 1
+  },
+  {
+   "subject": "Bionico",
+   "predicate": "ingredient",
+   "object": "Granola",
+   "support": 7
+  },
+  {
+   "subject": "Bionico",
+   "predicate": "ingredient",
+   "object": "Raisin",
+   "support": 4
+  },
+  {
+   "subject": "Bionico",
+   "predicate": "ingredient",
+   "object": "Sour_cream",
+   "support": 2
+  },
+  {
+   "subject": "Bionico",
+   "predicate": "mainIngredient",
+   "object": "\"Chopped Fruits, Sour Cream, Condensed Milk, Granola, Shredded Coconut, Raisins\"",
+   "support": 6
+  },
+  {
+   "subject": "Bionico",
+   "predicate": "region",
+   "object": "Guadalajara",
+   "support": 17
+  },
+  {
+   "subject": "Bionico",
+   "predicate": "region",
+   "object": "Jalisco",
+   "support": 6
+  },
+  {
+   "subject": "Black_metal",
+   "predicate": "musicFusionGenre",
+   "object": "Death_metal",
+   "support": 2
+  },
+  {
+   "subject": "Bootleg_Series_Volume_1:_The_Quine_Tapes",
+   "predicate": "artist",
+   "object": "The_Velvet_Underground",
+   "support": 15
+  },
+  {
+   "subject": "Bootleg_Series_Volume_1:_The_Quine_Tapes",
+   "predicate": "genre",
+   "object": "Rock_music",
+   "support": 18
+  },
+  {
+   "subject": "Bootleg_Series_Volume_1:_The_Quine_Tapes",
+   "predicate": "precededBy",
+   "object": "Squeeze_(The_Velvet_Underground_album)",
+   "support": 24
+  },
+  {
+   "subject": "Bootleg_Series_Volume_1:_The_Quine_Tapes",
+   "predicate": "producer",
+   "object": "The_Velvet_Underground",
+   "support": 16
+  },
+  {
+   "subject": "Bootleg_Series_Volume_1:_The_Quine_Tapes",
+   "predicate": "recordedIn",
+   "object": "San_Francisco",
+   "support": 10
+  },
+  {
+   "subject": "Bootleg_Series_Volume_1:_The_Quine_Tapes",
+   "predicate": "recordedIn",
+   "object": "St._Louis,_Missouri",
+   "support": 13
+  },
+  {
+   "subject": "Bootleg_Series_Volume_1:_The_Quine_Tapes",
+   "predicate": "recordedIn",
+   "object": "United_States",
+   "support": 16
+  },
+  {
+   "subject": "Bootleg_Series_Volume_1:_The_Quine_Tapes",
+   "predicate": "recordLabel",
+   "object": "Polydor_Records",
+   "support": 19
+  },
+  {
+   "subject": "Bootleg_Series_Volume_1:_The_Quine_Tapes",
+   "predicate": "recordLabel",
+   "object": "Universal_Music_Group",
+   "support": 13
+  },
+  {
+   "subject": "Bootleg_Series_Volume_1:_The_Quine_Tapes",
+   "predicate": "releaseDate",
+   "object": "2001-10-16",
+   "support": 9
+  },
+  {
+   "subject": "Bootleg_Series_Volume_1:_The_Quine_Tapes",
+   "predicate": "runtime",
+   "object": "230.05",
+   "support": 18
+  },
+  {
+   "subject": "Brandon_Carter",
+   "predicate": "almaMater",
+   "object": "University_of_Cambridge",
+   "support": 13
+  },
+  {
+   "subject": "Brandon_Carter",
+   "predicate": "birthDate",
+   "object": "1942-01-01",
+   "support": 15
+  },
+  {
+   "subject": "Brandon_Carter",
+   "predicate": "birthPlace",
+   "object": "England",
+   "support": 18
+  },
+  {
+   "subject": "Brandon_Carter",
+   "predicate": "doctoralAdvisor",
+   "object": "Dennis_William_Sciama",
+   "support": 17
+  },
+  {
+   "subject": "Brandon_Carter",
+   "predicate": "knownFor",
+   "object": "Anthropic_principle",
+   "support": 3
+  },
+  {
+   "subject": "Brandon_Carter",
+   "predicate": "knownFor",
+   "object": "Carter_constant",
+   "support": 12
+  },
+  {
+   "subject": "Brandon_Carter",
+   "predicate": "knownFor",
+   "object": "Doomsday_argument",
+   "support": 3
+  },
+  {
+   "subject": "Brandon_Carter",
+   "predicate": "knownFor",
+   "object": "No-hair_theorem",
+   "support": 10
+  },
+  {
+   "subject": "Brandon_Carter",
+   "predicate": "knownFor",
+   "object": "Penrose_diagram",
+   "support": 1
+  },
+  {
+   "subject": "Brandon_Carter",
+   "predicate": "professionalField",
+   "object": "General_relativity",
+   "support": 13
+  },
+  {
+   "subject": "Brazil",
+   "predicate": "areaTotal",
+   "object": "8514837.14  (square kilometres)",
+   "support": 1
+  },
+  {
+   "subject": "Brazil",
+   "predicate": "leaderTitle",
+   "object": "\"President of the Supreme Federal Court\"",
+   "support": 1
+  },
+  {
+   "subject": "Brazil",
+   "predicate": "leaderTitle",
+   "object": "\"Vice President\"",
+   "support": 1
+  },
+  {
+   "subject": "Buzz_Aldrin",
+   "predicate": "almaMater",
+   "object": "\"Massachusetts Institute of Technology, Sc.D. 1963\"",
+   "support": 2
+  },
+  {
+   "subject": "Buzz_Aldrin",
+   "predicate": "birthDate",
+   "object": "\"1930-01-20\"",
+   "support": 1
+  },
+  {
+   "subject": "Buzz_Aldrin",
+   "predicate": "birthPlace",
+   "object": "Glen_Ridge,_New_Jersey",
+   "support": 2
+  },
+  {
+   "subject": "Buzz_Aldrin",
+   "predicate": "mission",
+   "object": "Apollo_11",
+   "support": 5
+  },
+  {
+   "subject": "Buzz_Aldrin",
+   "predicate": "nationality",
+   "object": "United_States",
+   "support": 1
+  },
+  {
+   "subject": "Buzz_Aldrin",
+   "predicate": "status",
+   "object": "\"Retired\"",
+   "support": 1
+  },
+  {
+   "subject": "California",
+   "predicate": "senators",
+   "object": "Dianne_Feinstein",
+   "support": 1
+  },
+  {
+   "subject": "Campeonato_Brasileiro_Série_C",
+   "predicate": "champions",
+   "object": "Vila_Nova_Futebol_Clube",
+   "support": 17
+  },
+  {
+   "subject": "Campeonato_Brasileiro_Série_C",
+   "predicate": "country",
+   "object": "Brazil",
+   "support": 23
+  },
+  {
+   "subject": "Cecil_Parker",
+   "predicate": "birthName",
+   "object": "Cecil Schwabe",
+   "support": 1
+  },
+  {
+   "subject": "Cecil_Parker",
+   "predicate": "birthYear",
+   "object": "1897",
+   "support": 1
+  },
+  {
+   "subject": "Chinabank",
+   "predicate": "foundationPlace",
+   "object": "Insular_Government_of_the_Philippine_Islands",
+   "support": 1
+  },
+  {
+   "subject": "Chinabank",
+   "predicate": "foundationPlace",
+   "object": "Manila",
+   "support": 2
+  },
+  {
+   "subject": "Chinabank",
+   "predicate": "foundingDate",
+   "object": "1920-08-16",
+   "support": 2
+  },
+  {
+   "subject": "Chinabank",
+   "predicate": "location",
+   "object": "Philippines",
+   "support": 3
+  },
+  {
+   "subject": "Chinabank",
+   "predicate": "netIncome",
+   "object": "15100000000",
+   "support": 2
+  },
+  {
+   "subject": "Chinabank",
+   "predicate": "numberOfEmployees",
+   "object": "5594",
+   "support": 1
+  },
+  {
+   "subject": "Chinabank",
+   "predicate": "numberOfLocations",
+   "object": "295",
+   "support": 3
+  },
+  {
+   "subject": "Chinabank",
+   "predicate": "service",
+   "object": "Banking",
+   "support": 1
+  },
+  {
+   "subject": "Chinabank",
+   "predicate": "type",
+   "object": "Public_company",
+   "support": 3
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "country",
+   "object": "Mexico",
+   "support": 22
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "elevationAboveTheSeaLevel",
+   "object": "1147.0",
+   "support": 13
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "governmentType",
+   "object": "Council-manager_government",
+   "support": 18
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "isPartOf",
+   "object": "Morelos",
+   "support": 21
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "leader",
+   "object": "Juan_Nolasco",
+   "support": 6
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "leaderTitle",
+   "object": "\"City Manager\"",
+   "support": 15
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "leaderTitle",
+   "object": "Governator",
+   "support": 18
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "populationDensity",
+   "object": "1604.0",
+   "support": 38
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "populationMetro",
+   "object": "1777539",
+   "support": 17
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "timeZone",
+   "object": "Pacific_Daylight_Time",
+   "support": 18
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "timeZone",
+   "object": "Pacific_Standard_Time_Zone",
+   "support": 10
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "type",
+   "object": "City",
+   "support": 18
+  },
+  {
+   "subject": "Ciudad_Ayala",
+   "predicate": "utcOffset",
+   "object": "−6",
+   "support": 21
+  },
+  {
+   "subject": "College_of_William_&_Mary",
+   "predicate": "chancellor",
+   "object": "Robert_Gates",
+   "support": 1
+  },
+  {
+   "subject": "Cyril_Frankel",
+   "predicate": "birthPlace",
+   "object": "United_Kingdom",
+   "support": 2
+  },
+  {
+   "subject": "Cyril_Frankel",
+   "predicate": "occupation",
+   "object": "Television_director",
+   "support": 2
+  },
+  {
+   "subject": "Darinka_Dentcheva",
+   "predicate": "almaMater",
+   "object": "Humboldt_University",
+   "support": 13
+  },
+  {
+   "subject": "Darinka_Dentcheva",
+   "predicate": "birthDate",
+   "object": "1958-01-01",
+   "support": 15
+  },
+  {
+   "subject": "Darinka_Dentcheva",
+   "predicate": "citizenship",
+   "object": "United_States",
+   "support": 18
+  },
+  {
+   "subject": "Darinka_Dentcheva",
+   "predicate": "influencedBy",
+   "object": "Andrzej_Piotr_Ruszczyński",
+   "support": 16
+  },
+  {
+   "subject": "Darinka_Dentcheva",
+   "predicate": "knownFor",
+   "object": "Stochastic_programming",
+   "support": 15
+  },
+  {
+   "subject": "Darinka_Dentcheva",
+   "predicate": "professionalField",
+   "object": "Mathematical_optimization",
+   "support": 15
+  },
+  {
+   "subject": "Darinka_Dentcheva",
+   "predicate": "residence",
+   "object": "New_Jersey",
+   "support": 13
+  },
+  {
+   "subject": "Darinka_Dentcheva",
+   "predicate": "residence",
+   "object": "United_States",
+   "support": 9
+  },
+  {
+   "subject": "Darlington",
+   "predicate": "areaCode",
+   "object": "01325",
+   "support": 1
+  },
+  {
+   "subject": "Darlington",
+   "predicate": "country",
+   "object": "United_Kingdom",
+   "support": 1
+  },
+  {
+   "subject": "Darlington",
+   "predicate": "gridReference",
+   "object": "NZ289147",
+   "support": 3
+  },
+  {
+   "subject": "Darlington",
+   "predicate": "populationTotal",
+   "object": "106000",
+   "support": 2
+  },
+  {
+   "subject": "Darlington",
+   "predicate": "postalCode",
+   "object": "\"DL1, DL2, DL3\"",
+   "support": 1
+  },
+  {
+   "subject": "Darlington",
+   "predicate": "region",
+   "object": "North_East_England",
+   "support": 2
+  },
+  {
+   "subject": "Death_on_a_Factory_Farm",
+   "predicate": "broadcastedBy",
+   "object": "HBO",
+   "support": 17
+  },
+  {
+   "subject": "Death_on_a_Factory_Farm",
+   "predicate": "director",
+   "object": "Sarah_Teale",
+   "support": 10
+  },
+  {
+   "subject": "Death_on_a_Factory_Farm",
+   "predicate": "director",
+   "object": "Tom_Simon",
+   "support": 20
+  },
+  {
+   "subject": "Death_on_a_Factory_Farm",
+   "predicate": "editor",
+   "object": "Geof_Bartz",
+   "support": 15
+  },
+  {
+   "subject": "Death_on_a_Factory_Farm",
+   "predicate": "musicComposer",
+   "object": "Jamie_Lawrence",
+   "support": 16
+  },
+  {
+   "subject": "Death_on_a_Factory_Farm",
+   "predicate": "producer",
+   "object": "Sarah_Teale",
+   "support": 10
+  },
+  {
+   "subject": "Death_on_a_Factory_Farm",
+   "predicate": "producer",
+   "object": "Tom_Simon",
+   "support": 18
+  },
+  {
+   "subject": "Death_on_a_Factory_Farm",
+   "predicate": "runtime",
+   "object": "83.0",
+   "support": 16
+  },
+  {
+   "subject": "Dessert",
+   "predicate": "dishVariation",
+   "object": "Cake",
+   "support": 1
+  },
+  {
+   "subject": "Dessert",
+   "predicate": "dishVariation",
+   "object": "Cookie",
+   "support": 6
+  },
+  {
+   "subject": "Dessert",
+   "predicate": "dishVariation",
+   "object": "Sandesh_(confectionery)",
+   "support": 8
+  },
+  {
+   "subject": "Detroit",
+   "predicate": "areaTotal",
+   "object": "370.03",
+   "support": 2
+  },
+  {
+   "subject": "Detroit",
+   "predicate": "isPartOf",
+   "object": "Michigan",
+   "support": 2
+  },
+  {
+   "subject": "Detroit",
+   "predicate": "isPartOf",
+   "object": "Wayne_County,_Michigan",
+   "support": 2
+  },
+  {
+   "subject": "Dijon",
+   "predicate": "country",
+   "object": "France",
+   "support": 3
+  },
+  {
+   "subject": "Dijon",
+   "predicate": "elevationAboveTheSeaLevel",
+   "object": "245.0",
+   "support": 2
+  },
+  {
+   "subject": "Dijon",
+   "predicate": "postalCode",
+   "object": "21000",
+   "support": 2
+  },
+  {
+   "subject": "Distinguished_Service_Medal_(United_States_Navy)",
+   "predicate": "higher",
+   "object": "Department_of_Commerce_Gold_Medal",
+   "support": 1
+  },
+  {
+   "subject": "ENAIRE",
+   "predicate": "city",
+   "object": "Madrid",
+   "support": 16
+  },
+  {
+   "subject": "English_language",
+   "predicate": "iso6391Code",
+   "object": "en",
+   "support": 1
+  },
+  {
+   "subject": "English_language",
+   "predicate": "iso6392Code",
+   "object": "eng",
+   "support": 1
+  },
+  {
+   "subject": "English_language",
+   "predicate": "spokenIn",
+   "object": "Great_Britain",
+   "support": 1
+  },
+  {
+   "subject": "English_Without_Tears",
+   "predicate": "cinematography",
+   "object": "Bernard_Knowles",
+   "support": 11
+  },
+  {
+   "subject": "English_Without_Tears",
+   "predicate": "director",
+   "object": "Harold_French",
+   "support": 19
+  },
+  {
+   "subject": "English_Without_Tears",
+   "predicate": "editing",
+   "object": "Alan_Jaggs",
+   "support": 18
+  },
+  {
+   "subject": "English_Without_Tears",
+   "predicate": "musicComposer",
+   "object": "Nicholas_Brodszky",
+   "support": 20
+  },
+  {
+   "subject": "English_Without_Tears",
+   "predicate": "producer",
+   "object": "Anatole_de_Grunwald",
+   "support": 23
+  },
+  {
+   "subject": "English_Without_Tears",
+   "predicate": "releaseDate",
+   "object": "1944-07-28",
+   "support": 15
+  },
+  {
+   "subject": "English_Without_Tears",
+   "predicate": "runtime",
+   "object": "89.0",
+   "support": 21
+  },
+  {
+   "subject": "English_Without_Tears",
+   "predicate": "writer",
+   "object": "Anatole_de_Grunwald",
+   "support": 16
+  },
+  {
+   "subject": "English_Without_Tears",
+   "predicate": "writer",
+   "object": "Terence_Rattigan",
+   "support": 10
+  },
+  {
+   "subject": "Eric_Flint",
+   "predicate": "influencedBy",
+   "object": "Robert_A._Heinlein",
+   "support": 1
+  },
+  {
+   "subject": "Estádio_Municipal_Coaracy_da_Mata_Fonseca",
+   "predicate": "location",
+   "object": "Arapiraca",
+   "support": 23
+  },
+  {
+   "subject": "Expect_a_Miracle",
+   "predicate": "artist",
+   "object": "Brian_Kelly_(composer_&_pianist)",
+   "support": 12
+  },
+  {
+   "subject": "Expect_a_Miracle",
+   "predicate": "followedBy",
+   "object": "Afterplay_(Brian_Kelly_album)",
+   "support": 10
+  },
+  {
+   "subject": "Expect_a_Miracle",
+   "predicate": "genre",
+   "object": "Easy_listening",
+   "support": 8
+  },
+  {
+   "subject": "Expect_a_Miracle",
+   "predicate": "genre",
+   "object": "Instrumental_music",
+   "support": 16
+  },
+  {
+   "subject": "Expect_a_Miracle",
+   "predicate": "precededBy",
+   "object": "Pools_of_Light_(Brian_Kelly_album)",
+   "support": 17
+  },
+  {
+   "subject": "Expect_a_Miracle",
+   "predicate": "producer",
+   "object": "Brian_Kelly_(composer_&_pianist)",
+   "support": 13
+  },
+  {
+   "subject": "Expect_a_Miracle",
+   "predicate": "runtime",
+   "object": "54.56",
+   "support": 18
+  },
+  {
+   "subject": "Expect_a_Miracle",
+   "predicate": "type",
+   "object": "Compilation_Album",
+   "support": 10
+  },
+  {
+   "subject": "FC_Amkar_Perm",
+   "predicate": "manager",
+   "object": "Gadzhi_Gadzhiyev",
+   "support": 6
+  },
+  {
+   "subject": "FC_Spartak_Moscow",
+   "predicate": "ground",
+   "object": "Otkrytiye_Arena",
+   "support": 5
+  },
+  {
+   "subject": "FC_Terek_Grozny",
+   "predicate": "ground",
+   "object": "Grozny",
+   "support": 8
+  },
+  {
+   "subject": "FC_Terek_Grozny",
+   "predicate": "manager",
+   "object": "Rashid_Rakhimov",
+   "support": 3
+  },
+  {
+   "subject": "France",
+   "predicate": "governmentType",
+   "object": "Unitary_state",
+   "support": 2
+  },
+  {
+   "subject": "France",
+   "predicate": "leader",
+   "object": "Claude_Bartolone",
+   "support": 2
+  },
+  {
+   "subject": "France",
+   "predicate": "longName",
+   "object": "\"French Republic\"",
+   "support": 2
+  },
+  {
+   "subject": "Gdynia,_Poland",
+   "predicate": "areaTotal",
+   "object": "135000000.0",
+   "support": 2
+  },
+  {
+   "subject": "Gdynia,_Poland",
+   "predicate": "foundingDate",
+   "object": "1926-02-10",
+   "support": 1
+  },
+  {
+   "subject": "Gdynia,_Poland",
+   "predicate": "leaderTitle",
+   "object": "Mayor",
+   "support": 2
+  },
+  {
+   "subject": "Gdynia,_Poland",
+   "predicate": "timeZone",
+   "object": "Central_European_Summer_Time",
+   "support": 3
+  },
+  {
+   "subject": "Gdynia,_Poland",
+   "predicate": "timeZone",
+   "object": "Central_European_Time",
+   "support": 4
+  },
+  {
+   "subject": "Gdynia,_Poland",
+   "predicate": "utcOffset",
+   "object": "+2",
+   "support": 1
+  },
+  {
+   "subject": "German_Empire",
+   "predicate": "anthem",
+   "object": "Das_Lied_der_Deutschen",
+   "support": 1
+  },
+  {
+   "subject": "German_Empire",
+   "predicate": "anthem",
+   "object": "Die_Wacht_am_Rhein",
+   "support": 1
+  },
+  {
+   "subject": "German_Empire",
+   "predicate": "currency",
+   "object": "German_Papiermark",
+   "support": 2
+  },
+  {
+   "subject": "German_Empire",
+   "predicate": "currency",
+   "object": "South_German_gulden",
+   "support": 2
+  },
+  {
+   "subject": "German_Empire",
+   "predicate": "foundingDate",
+   "object": "1871-01-01",
+   "support": 3
+  },
+  {
+   "subject": "GMA_Network_(company)",
+   "predicate": "type",
+   "object": "Public_company",
+   "support": 1
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "foundingDate",
+   "object": "2000-01-01",
+   "support": 3
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "industry",
+   "object": "Entertainment",
+   "support": 6
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "industry",
+   "object": "Mass_Media",
+   "support": 4
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "keyPerson",
+   "object": "Felipe_Gozon",
+   "support": 4
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "location",
+   "object": "GMA_Network_Center",
+   "support": 5
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "location",
+   "object": "Philippines",
+   "support": 6
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "location",
+   "object": "Quezon_City",
+   "support": 3
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "parentCompany",
+   "object": "GMA_Network_(company)",
+   "support": 2
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "product",
+   "object": "Mobile_Applications",
+   "support": 5
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "product",
+   "object": "Online_Game",
+   "support": 2
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "product",
+   "object": "World_Wide_Web",
+   "support": 5
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "subsidiary",
+   "object": "Digify,_Inc.",
+   "support": 1
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "subsidiary",
+   "object": "Philippine_Entertainment_Portal",
+   "support": 2
+  },
+  {
+   "subject": "GMA_New_Media",
+   "predicate": "type",
+   "object": "Media_company",
+   "support": 2
+  },
+  {
+   "subject": "Grigory_Neujmin",
+   "predicate": "birthDate",
+   "object": "1886-01-01",
+   "support": 2
+  },
+  {
+   "subject": "Grigory_Neujmin",
+   "predicate": "birthPlace",
+   "object": "Tbilisi",
+   "support": 1
+  },
+  {
+   "subject": "Grigory_Neujmin",
+   "predicate": "deathDate",
+   "object": "1946-12-17",
+   "support": 2
+  },
+  {
+   "subject": "Harold_French",
+   "predicate": "activeYearsStartYear",
+   "object": "1920-01-01",
+   "support": 3
+  },
+  {
+   "subject": "Harold_French",
+   "predicate": "birthPlace",
+   "object": "UK",
+   "support": 1
+  },
+  {
+   "subject": "Harold_French",
+   "predicate": "birthYear",
+   "object": "1897",
+   "support": 1
+  },
+  {
+   "subject": "Harold_French",
+   "predicate": "occupation",
+   "object": "Film_director",
+   "support": 2
+  },
+  {
+   "subject": "HBO",
+   "predicate": "formerName",
+   "object": "The Green Channel",
+   "support": 2
+  },
+  {
+   "subject": "HBO",
+   "predicate": "headquarter",
+   "object": "New_York_City,_New_York",
+   "support": 1
+  },
+  {
+   "subject": "HBO",
+   "predicate": "owner",
+   "object": "Time_Warner",
+   "support": 2
+  },
+  {
+   "subject": "HBO",
+   "predicate": "sisterStation",
+   "object": "Cinemax",
+   "support": 1
+  },
+  {
+   "subject": "HBO",
+   "predicate": "timeshiftChannel",
+   "object": "HBO East, HBO West",
+   "support": 2
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "foundingDate",
+   "object": "2001-01-01",
+   "support": 7
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "industry",
+   "object": "Pharmaceuticals",
+   "support": 9
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "keyPerson",
+   "object": "CEO",
+   "support": 5
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "location",
+   "object": "Brazil",
+   "support": 9
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "location",
+   "object": "São_Paulo",
+   "support": 3
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "netIncome",
+   "object": "108600000",
+   "support": 5
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "numberOfEmployees",
+   "object": "10252",
+   "support": 6
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "product",
+   "object": "Cosmetics",
+   "support": 3
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "product",
+   "object": "Drugs",
+   "support": 6
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "product",
+   "object": "Healthcare",
+   "support": 4
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "revenue",
+   "object": "1800000000",
+   "support": 2
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "subsidiary",
+   "object": "Mantecorp",
+   "support": 4
+  },
+  {
+   "subject": "Hypermarcas",
+   "predicate": "type",
+   "object": "S.A._(corporation)",
+   "support": 7
+  },
+  {
+   "subject": "Imagine_(John_Lennon_song)",
+   "predicate": "album",
+   "object": "Imagine_(John_Lennon_album)",
+   "support": 2
+  },
+  {
+   "subject": "Imagine_(John_Lennon_song)",
+   "predicate": "certification",
+   "object": "FIMI",
+   "support": 3
+  },
+  {
+   "subject": "Imagine_(John_Lennon_song)",
+   "predicate": "followedBy",
+   "object": "Happy_Xmas_(War_Is_Over)",
+   "support": 8
+  },
+  {
+   "subject": "Imagine_(John_Lennon_song)",
+   "predicate": "genre",
+   "object": "Pop_music",
+   "support": 2
+  },
+  {
+   "subject": "Imagine_(John_Lennon_song)",
+   "predicate": "musicalArtist",
+   "object": "John_Lennon",
+   "support": 3
+  },
+  {
+   "subject": "Imagine_(John_Lennon_song)",
+   "predicate": "precededBy",
+   "object": "Power_to_the_People_(song)",
+   "support": 2
+  },
+  {
+   "subject": "Imagine_(John_Lennon_song)",
+   "predicate": "producer",
+   "object": "Phil_Spector",
+   "support": 2
+  },
+  {
+   "subject": "India",
+   "predicate": "areaTotal",
+   "object": "3287590000000.0",
+   "support": 3
+  },
+  {
+   "subject": "India",
+   "predicate": "demonym",
+   "object": "Indian",
+   "support": 2
+  },
+  {
+   "subject": "India",
+   "predicate": "foundingDate",
+   "object": "1950-01-26",
+   "support": 2
+  },
+  {
+   "subject": "India",
+   "predicate": "leader",
+   "object": "Pranab_Mukherjee",
+   "support": 2
+  },
+  {
+   "subject": "India",
+   "predicate": "leader",
+   "object": "T._S._Thakur",
+   "support": 1
+  },
+  {
+   "subject": "India",
+   "predicate": "leaderTitle",
+   "object": "Chief Justice",
+   "support": 2
+  },
+  {
+   "subject": "India",
+   "predicate": "leaderTitle",
+   "object": "President",
+   "support": 2
+  },
+  {
+   "subject": "India",
+   "predicate": "longName",
+   "object": "\"Republic of India\"",
+   "support": 1
+  },
+  {
+   "subject": "India",
+   "predicate": "populationTotal",
+   "object": "1293057000",
+   "support": 2
+  },
+  {
+   "subject": "Israel",
+   "predicate": "areaTotal",
+   "object": "20769100000.0",
+   "support": 1
+  },
+  {
+   "subject": "Israel",
+   "predicate": "ethnicGroup",
+   "object": "Arab_citizens_of_Israel",
+   "support": 3
+  },
+  {
+   "subject": "Israel",
+   "predicate": "language",
+   "object": "Modern_Hebrew",
+   "support": 2
+  },
+  {
+   "subject": "Israel",
+   "predicate": "leader",
+   "object": "Reuven_Rivlin",
+   "support": 2
+  },
+  {
+   "subject": "Israel",
+   "predicate": "leaderTitle",
+   "object": "\"Prime Minister\"",
+   "support": 1
+  },
+  {
+   "subject": "Israel",
+   "predicate": "longName",
+   "object": "\"State of Israel\"",
+   "support": 3
+  },
+  {
+   "subject": "Israel",
+   "predicate": "officialLanguage",
+   "object": "Modern_Hebrew",
+   "support": 2
+  },
+  {
+   "subject": "Israel",
+   "predicate": "officialLanguage",
+   "object": "Modern_Standard_Arabic",
+   "support": 2
+  },
+  {
+   "subject": "Israel",
+   "predicate": "populationDensity",
+   "object": "387.63",
+   "support": 4
+  },
+  {
+   "subject": "Istanbul",
+   "predicate": "areaMetro",
+   "object": "5343000000.0",
+   "support": 1
+  },
+  {
+   "subject": "Istanbul",
+   "predicate": "leaderTitle",
+   "object": "Mayor",
+   "support": 1
+  },
+  {
+   "subject": "Istanbul",
+   "predicate": "populationMetroDensity",
+   "object": "2691.0",
+   "support": 2
+  },
+  {
+   "subject": "Istanbul",
+   "predicate": "timeZone",
+   "object": "Eastern_European_Summer_Time",
+   "support": 3
+  },
+  {
+   "subject": "Istanbul",
+   "predicate": "timeZone",
+   "object": "Eastern_European_Time",
+   "support": 3
+  },
+  {
+   "subject": "Istanbul",
+   "predicate": "utcOffset",
+   "object": "+2",
+   "support": 2
+  },
+  {
+   "subject": "It's_Great_to_Be_Young_(1956_film)",
+   "predicate": "cinematography",
+   "object": "Gilbert_Taylor",
+   "support": 14
+  },
+  {
+   "subject": "It's_Great_to_Be_Young_(1956_film)",
+   "predicate": "director",
+   "object": "Cyril_Frankel",
+   "support": 23
+  },
+  {
+   "subject": "It's_Great_to_Be_Young_(1956_film)",
+   "predicate": "editing",
+   "object": "Max_Benedict",
+   "support": 7
+  },
+  {
+   "subject": "It's_Great_to_Be_Young_(1956_film)",
+   "predicate": "gross",
+   "object": "282838.0",
+   "support": 14
+  },
+  {
+   "subject": "It's_Great_to_Be_Young_(1956_film)",
+   "predicate": "musicComposer",
+   "object": "Louis_Levy",
+   "support": 20
+  },
+  {
+   "subject": "It's_Great_to_Be_Young_(1956_film)",
+   "predicate": "runtime",
+   "object": "94.0",
+   "support": 23
+  },
+  {
+   "subject": "It's_Great_to_Be_Young_(1956_film)",
+   "predicate": "starring",
+   "object": "Cecil_Parker",
+   "support": 22
+  },
+  {
+   "subject": "It's_Great_to_Be_Young_(1956_film)",
+   "predicate": "starring",
+   "object": "John_Mills",
+   "support": 23
+  },
+  {
+   "subject": "It's_Great_to_Be_Young_(1956_film)",
+   "predicate": "writer",
+   "object": "Ted_Willis",
+   "support": 9
+  },
+  {
+   "subject": "J._R._R._Tolkien",
+   "predicate": "birthDate",
+   "object": "1892-01-03",
+   "support": 1
+  },
+  {
+   "subject": "J._R._R._Tolkien",
+   "predicate": "notableWork",
+   "object": "The_Silmarillion",
+   "support": 2
+  },
+  {
+   "subject": "Jamie_Lawrence",
+   "predicate": "birthDate",
+   "object": "1970-03-08",
+   "support": 2
+  },
+  {
+   "subject": "Jamie_Lawrence",
+   "predicate": "club",
+   "object": "Ashford_Town_(Middlesex)_F.C.",
+   "support": 1
+  },
+  {
+   "subject": "Jamie_Lawrence",
+   "predicate": "club",
+   "object": "Brentford_F.C.",
+   "support": 1
+  },
+  {
+   "subject": "John_Mills",
+   "predicate": "birthPlace",
+   "object": "North_Elmham",
+   "support": 1
+  },
+  {
+   "subject": "John_Mills",
+   "predicate": "child",
+   "object": "Hayley_Mills",
+   "support": 1
+  },
+  {
+   "subject": "John_Mills",
+   "predicate": "child",
+   "object": "Juliet_Mills",
+   "support": 1
+  },
+  {
+   "subject": "John_Mills",
+   "predicate": "deathPlace",
+   "object": "Denham,_Buckinghamshire",
+   "support": 3
+  },
+  {
+   "subject": "John_Mills",
+   "predicate": "deathYear",
+   "object": "2005",
+   "support": 2
+  },
+  {
+   "subject": "John_Mills",
+   "predicate": "spouse",
+   "object": "Aileen_Raymond",
+   "support": 2
+  },
+  {
+   "subject": "John_Mills",
+   "predicate": "spouse",
+   "object": "Mary_Hayley_Bell",
+   "support": 2
+  },
+  {
+   "subject": "Justin_Whalin",
+   "predicate": "birthPlace",
+   "object": "San_Francisco",
+   "support": 2
+  },
+  {
+   "subject": "Justin_Whalin",
+   "predicate": "occupation",
+   "object": "Presenter",
+   "support": 1
+  },
+  {
+   "subject": "Karlsruhe",
+   "predicate": "areaTotal",
+   "object": "173.46",
+   "support": 2
+  },
+  {
+   "subject": "Karlsruhe",
+   "predicate": "country",
+   "object": "Germany",
+   "support": 1
+  },
+  {
+   "subject": "Karlsruhe",
+   "predicate": "elevationAboveTheSeaLevel",
+   "object": "115.0",
+   "support": 2
+  },
+  {
+   "subject": "Karlsruhe",
+   "predicate": "leaderTitle",
+   "object": "Oberbürgermeister",
+   "support": 3
+  },
+  {
+   "subject": "Karlsruhe",
+   "predicate": "postalCode",
+   "object": "76131–76229",
+   "support": 1
+  },
+  {
+   "subject": "King_of_Prussia,_Pennsylvania",
+   "predicate": "type",
+   "object": "Census-designated_place",
+   "support": 1
+  },
+  {
+   "subject": "Kingdom_of_England",
+   "predicate": "capital",
+   "object": "Winchester",
+   "support": 2
+  },
+  {
+   "subject": "Kingdom_of_England",
+   "predicate": "dissolutionYear",
+   "object": "1707",
+   "support": 1
+  },
+  {
+   "subject": "Kingdom_of_England",
+   "predicate": "foundingYear",
+   "object": "0927",
+   "support": 1
+  },
+  {
+   "subject": "Kingdom_of_England",
+   "predicate": "governmentType",
+   "object": "Unitary_state",
+   "support": 3
+  },
+  {
+   "subject": "La_Crosse,_Wisconsin",
+   "predicate": "elevationAboveTheSeaLevel",
+   "object": "204.0",
+   "support": 2
+  },
+  {
+   "subject": "La_Crosse,_Wisconsin",
+   "predicate": "isPartOf",
+   "object": "La_Crosse_County,_Wisconsin",
+   "support": 1
+  },
+  {
+   "subject": "La_Crosse,_Wisconsin",
+   "predicate": "leaderTitle",
+   "object": "Mayor",
+   "support": 1
+  },
+  {
+   "subject": "Lady_Anne_Monson",
+   "predicate": "birthDate",
+   "object": "1726-01-01",
+   "support": 17
+  },
+  {
+   "subject": "Lady_Anne_Monson",
+   "predicate": "birthPlace",
+   "object": "Darlington",
+   "support": 21
+  },
+  {
+   "subject": "Lady_Anne_Monson",
+   "predicate": "birthPlace",
+   "object": "Kingdom_of_England",
+   "support": 16
+  },
+  {
+   "subject": "Lady_Anne_Monson",
+   "predicate": "deathDate",
+   "object": "1776-02-18",
+   "support": 19
+  },
+  {
+   "subject": "Lady_Anne_Monson",
+   "predicate": "nationality",
+   "object": "Kingdom_of_England",
+   "support": 19
+  },
+  {
+   "subject": "Lady_Anne_Monson",
+   "predicate": "professionalField",
+   "object": "Botany",
+   "support": 8
+  },
+  {
+   "subject": "Lady_Anne_Monson",
+   "predicate": "residence",
+   "object": "India",
+   "support": 15
+  },
+  {
+   "subject": "Lady_Anne_Monson",
+   "predicate": "spouse",
+   "object": "George_Monson",
+   "support": 11
+  },
+  {
+   "subject": "Let_It_Breed",
+   "predicate": "followedBy",
+   "object": "Turn_Me_On_(album)",
+   "support": 1
+  },
+  {
+   "subject": "Let_It_Breed",
+   "predicate": "precededBy",
+   "object": "Love_American_Style_(album)",
+   "support": 2
+  },
+  {
+   "subject": "Lionsgate",
+   "predicate": "foundedBy",
+   "object": "Frank_Giustra",
+   "support": 1
+  },
+  {
+   "subject": "Lionsgate",
+   "predicate": "industry",
+   "object": "Entertainment",
+   "support": 1
+  },
+  {
+   "subject": "Lionsgate",
+   "predicate": "keyPerson",
+   "object": "Jon_Feltheimer",
+   "support": 2
+  },
+  {
+   "subject": "Lionsgate",
+   "predicate": "keyPerson",
+   "object": "Michael_R._Burns",
+   "support": 2
+  },
+  {
+   "subject": "Lionsgate",
+   "predicate": "location",
+   "object": "United_States",
+   "support": 1
+  },
+  {
+   "subject": "Lionsgate",
+   "predicate": "service",
+   "object": "Broadcast_programming",
+   "support": 2
+  },
+  {
+   "subject": "Lionsgate",
+   "predicate": "service",
+   "object": "Digital_distribution",
+   "support": 2
+  },
+  {
+   "subject": "Lionsgate",
+   "predicate": "type",
+   "object": "Public_company",
+   "support": 2
+  },
+  {
+   "subject": "Liselotte_Grschebina",
+   "predicate": "birthDate",
+   "object": "1908-05-02",
+   "support": 29
+  },
+  {
+   "subject": "Liselotte_Grschebina",
+   "predicate": "birthPlace",
+   "object": "German_Empire",
+   "support": 22
+  },
+  {
+   "subject": "Liselotte_Grschebina",
+   "predicate": "birthPlace",
+   "object": "Karlsruhe",
+   "support": 26
+  },
+  {
+   "subject": "Liselotte_Grschebina",
+   "predicate": "deathDate",
+   "object": "1994-06-14",
+   "support": 27
+  },
+  {
+   "subject": "Liselotte_Grschebina",
+   "predicate": "deathPlace",
+   "object": "Israel",
+   "support": 21
+  },
+  {
+   "subject": "Liselotte_Grschebina",
+   "predicate": "deathPlace",
+   "object": "Petah_Tikva",
+   "support": 12
+  },
+  {
+   "subject": "Liselotte_Grschebina",
+   "predicate": "nationality",
+   "object": "Israel",
+   "support": 26
+  },
+  {
+   "subject": "Liselotte_Grschebina",
+   "predicate": "professionalField",
+   "object": "Photographer",
+   "support": 11
+  },
+  {
+   "subject": "Liselotte_Grschebina",
+   "predicate": "training",
+   "object": "School_of_Applied_Arts_in_Stuttgart",
+   "support": 12
+  },
+  {
+   "subject": "Live_at_Roadburn_2008_(Year_of_No_Light_album)",
+   "predicate": "followedBy",
+   "object": "Karysun_/_Year_of_No_Light",
+   "support": 2
+  },
+  {
+   "subject": "Live_at_Roadburn_2008_(Year_of_No_Light_album)",
+   "predicate": "producer",
+   "object": "Roadburn_Festival",
+   "support": 2
+  },
+  {
+   "subject": "Louis_Levy",
+   "predicate": "birthDate",
+   "object": "1894-11-20",
+   "support": 1
+  },
+  {
+   "subject": "Louis_Levy",
+   "predicate": "birthPlace",
+   "object": "England",
+   "support": 1
+  },
+  {
+   "subject": "Madrid",
+   "predicate": "country",
+   "object": "Spain",
+   "support": 6
+  },
+  {
+   "subject": "Manila",
+   "predicate": "isPartOf",
+   "object": "Metro_Manila",
+   "support": 1
+  },
+  {
+   "subject": "Manila",
+   "predicate": "leaderTitle",
+   "object": "\"City Council\"",
+   "support": 1
+  },
+  {
+   "subject": "Manila",
+   "predicate": "type",
+   "object": "Capital_city",
+   "support": 1
+  },
+  {
+   "subject": "Mason_School_of_Business",
+   "predicate": "country",
+   "object": "United_States",
+   "support": 10
+  },
+  {
+   "subject": "Max_Benedict",
+   "predicate": "activeYearsStartYear",
+   "object": "1947-01-01",
+   "support": 2
+  },
+  {
+   "subject": "Max_Benedict",
+   "predicate": "deathPlace",
+   "object": "London",
+   "support": 1
+  },
+  {
+   "subject": "Max_Benedict",
+   "predicate": "deathYear",
+   "object": "1986",
+   "support": 1
+  },
+  {
+   "subject": "McVeagh_of_the_South_Seas",
+   "predicate": "director",
+   "object": "Cyril_Bruce",
+   "support": 14
+  },
+  {
+   "subject": "McVeagh_of_the_South_Seas",
+   "predicate": "director",
+   "object": "Gregory_Allen",
+   "support": 2
+  },
+  {
+   "subject": "McVeagh_of_the_South_Seas",
+   "predicate": "director",
+   "object": "Harry_Carey_(actor_born_1878)",
+   "support": 12
+  },
+  {
+   "subject": "McVeagh_of_the_South_Seas",
+   "predicate": "distributor",
+   "object": "Alliance_Films_Corporation",
+   "support": 7
+  },
+  {
+   "subject": "McVeagh_of_the_South_Seas",
+   "predicate": "imdbId",
+   "object": "0004319",
+   "support": 14
+  },
+  {
+   "subject": "McVeagh_of_the_South_Seas",
+   "predicate": "producer",
+   "object": "The_Progressive_Motion_Picture_Company",
+   "support": 8
+  },
+  {
+   "subject": "McVeagh_of_the_South_Seas",
+   "predicate": "starring",
+   "object": "Harry_Carey_(actor_born_1878)",
+   "support": 13
+  },
+  {
+   "subject": "McVeagh_of_the_South_Seas",
+   "predicate": "writer",
+   "object": "Harry_Carey_(actor_born_1878)",
+   "support": 15
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "album",
+   "object": "California_37_(Train_album)",
+   "support": 7
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "followedBy",
+   "object": "Imagine_(John_Lennon_song)",
+   "support": 27
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "format",
+   "object": "Music_download",
+   "support": 6
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "genre",
+   "object": "Pop_rock",
+   "support": 13
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "genre",
+   "object": "Reggae",
+   "support": 15
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "musicalBand",
+   "object": "Train_(band)",
+   "support": 14
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "precededBy",
+   "object": "This'll_Be_My_Year",
+   "support": 12
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "producer",
+   "object": "Espionage_(production_team)",
+   "support": 15
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "recordLabel",
+   "object": "Columbia_Records",
+   "support": 14
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "recordLabel",
+   "object": "Sony_Music_Entertainment",
+   "support": 11
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "releaseDate",
+   "object": "2012-12-27",
+   "support": 9
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "runtime",
+   "object": "3.16",
+   "support": 19
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "writer",
+   "object": "Amund_Bjørklund",
+   "support": 9
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "writer",
+   "object": "Espen_Lind",
+   "support": 11
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "writer",
+   "object": "Pat_Monahan",
+   "support": 3
+  },
+  {
+   "subject": "Mermaid_(Train_song)",
+   "predicate": "writer",
+   "object": "Stargate_(production_team)",
+   "support": 5
+  },
+  {
+   "subject": "Mexico",
+   "predicate": "areaTotal",
+   "object": "1972550.0",
+   "support": 2
+  },
+  {
+   "subject": "Mexico",
+   "predicate": "currency",
+   "object": "Mexican_peso",
+   "support": 31
+  },
+  {
+   "subject": "Mexico",
+   "predicate": "demonym",
+   "object": "Mexicans",
+   "support": 24
+  },
+  {
+   "subject": "Mexico",
+   "predicate": "language",
+   "object": "Spanish_language",
+   "support": 1
+  },
+  {
+   "subject": "Mexico",
+   "predicate": "leader",
+   "object": "Enrique_Peña_Nieto",
+   "support": 1
+  },
+  {
+   "subject": "Mexico",
+   "predicate": "leader",
+   "object": "Roberto_Gil_Zuarth",
+   "support": 1
+  },
+  {
+   "subject": "Mexico",
+   "predicate": "leader",
+   "object": "Silvano_Aureoles_Conejo",
+   "support": 8
+  },
+  {
+   "subject": "Mexico",
+   "predicate": "leaderTitle",
+   "object": "\"President of the Chamber of Deputies\"",
+   "support": 2
+  },
+  {
+   "subject": "Mexico",
+   "predicate": "leaderTitle",
+   "object": "\"President of the Senate\"",
+   "support": 2
+  },
+  {
+   "subject": "Mexico",
+   "predicate": "populationDensity",
+   "object": "61.0",
+   "support": 1
+  },
+  {
+   "subject": "Michael_Rooker",
+   "predicate": "birthDate",
+   "object": "1955-04-06",
+   "support": 2
+  },
+  {
+   "subject": "Michael_Rooker",
+   "predicate": "birthPlace",
+   "object": "Jasper,_Alabama",
+   "support": 1
+  },
+  {
+   "subject": "Michael_Rooker",
+   "predicate": "birthYear",
+   "object": "1955-01-01",
+   "support": 1
+  },
+  {
+   "subject": "Michigan",
+   "predicate": "areaTotal",
+   "object": "250493000000.0",
+   "support": 2
+  },
+  {
+   "subject": "Michigan",
+   "predicate": "language",
+   "object": "English_language",
+   "support": 1
+  },
+  {
+   "subject": "Morelos",
+   "predicate": "areaTotal",
+   "object": "4879.0",
+   "support": 2
+  },
+  {
+   "subject": "Morelos",
+   "predicate": "country",
+   "object": "Mexico",
+   "support": 1
+  },
+  {
+   "subject": "Morelos",
+   "predicate": "isPartOf",
+   "object": "Cuernavaca",
+   "support": 2
+  },
+  {
+   "subject": "Morelos",
+   "predicate": "leader",
+   "object": "Adrián_Rivera_Pérez",
+   "support": 2
+  },
+  {
+   "subject": "Morelos",
+   "predicate": "leader",
+   "object": "Graco_Ramírez",
+   "support": 1
+  },
+  {
+   "subject": "Morelos",
+   "predicate": "leaderTitle",
+   "object": "Governor",
+   "support": 2
+  },
+  {
+   "subject": "Morelos",
+   "predicate": "type",
+   "object": "States_of_Mexico",
+   "support": 1
+  },
+  {
+   "subject": "MotorSport_Vision",
+   "predicate": "city",
+   "object": "Fawkham",
+   "support": 1
+  },
+  {
+   "subject": "MotorSport_Vision",
+   "predicate": "city",
+   "object": "Kent",
+   "support": 2
+  },
+  {
+   "subject": "MotorSport_Vision",
+   "predicate": "city",
+   "object": "Longfield",
+   "support": 2
+  },
+  {
+   "subject": "MotorSport_Vision",
+   "predicate": "foundedBy",
+   "object": "Jonathan_Palmer",
+   "support": 1
+  },
+  {
+   "subject": "MotorSport_Vision",
+   "predicate": "foundedBy",
+   "object": "Peter_Ogden",
+   "support": 3
+  },
+  {
+   "subject": "MotorSport_Vision",
+   "predicate": "foundingYear",
+   "object": "2004",
+   "support": 2
+  },
+  {
+   "subject": "New_Hampshire",
+   "predicate": "bird",
+   "object": "Purple_finch",
+   "support": 2
+  },
+  {
+   "subject": "New_Jersey",
+   "predicate": "areaOfWater",
+   "object": "3544040000.0",
+   "support": 2
+  },
+  {
+   "subject": "New_Jersey",
+   "predicate": "areaTotal",
+   "object": "22591.38",
+   "support": 2
+  },
+  {
+   "subject": "New_Jersey",
+   "predicate": "language",
+   "object": "English_language",
+   "support": 1
+  },
+  {
+   "subject": "Nicholas_Brodszky",
+   "predicate": "background",
+   "object": "non_performing_personnel",
+   "support": 2
+  },
+  {
+   "subject": "Nie_Haisheng",
+   "predicate": "birthDate",
+   "object": "1964-10-13",
+   "support": 11
+  },
+  {
+   "subject": "Nie_Haisheng",
+   "predicate": "birthPlace",
+   "object": "Hubei",
+   "support": 12
+  },
+  {
+   "subject": "Nie_Haisheng",
+   "predicate": "birthPlace",
+   "object": "Zaoyang",
+   "support": 17
+  },
+  {
+   "subject": "Nie_Haisheng",
+   "predicate": "mission",
+   "object": "Shenzhou_10",
+   "support": 13
+  },
+  {
+   "subject": "Nie_Haisheng",
+   "predicate": "mission",
+   "object": "Shenzhou_6",
+   "support": 12
+  },
+  {
+   "subject": "Nie_Haisheng",
+   "predicate": "nationality",
+   "object": "People's_Republic_of_China",
+   "support": 14
+  },
+  {
+   "subject": "Nie_Haisheng",
+   "predicate": "occupation",
+   "object": "Fighter_pilot",
+   "support": 6
+  },
+  {
+   "subject": "Noise_rock",
+   "predicate": "derivative",
+   "object": "Post-hardcore",
+   "support": 1
+  },
+  {
+   "subject": "Noise_rock",
+   "predicate": "musicFusionGenre",
+   "object": "Noise_pop",
+   "support": 3
+  },
+  {
+   "subject": "Noise_rock",
+   "predicate": "stylisticOrigin",
+   "object": "Noise_music",
+   "support": 2
+  },
+  {
+   "subject": "Nord_(Year_of_No_Light_album)",
+   "predicate": "artist",
+   "object": "Year_of_No_Light",
+   "support": 16
+  },
+  {
+   "subject": "Nord_(Year_of_No_Light_album)",
+   "predicate": "followedBy",
+   "object": "Live_at_Roadburn_2008_(Year_of_No_Light_album)",
+   "support": 18
+  },
+  {
+   "subject": "Nord_(Year_of_No_Light_album)",
+   "predicate": "genre",
+   "object": "Post-metal",
+   "support": 16
+  },
+  {
+   "subject": "Nord_(Year_of_No_Light_album)",
+   "predicate": "genre",
+   "object": "Sludge_metal",
+   "support": 19
+  },
+  {
+   "subject": "Nord_(Year_of_No_Light_album)",
+   "predicate": "precededBy",
+   "object": "Demo_2004_(Year_of_No_Light_album)",
+   "support": 6
+  },
+  {
+   "subject": "Nord_(Year_of_No_Light_album)",
+   "predicate": "producer",
+   "object": "Year_of_No_Light",
+   "support": 17
+  },
+  {
+   "subject": "Nord_(Year_of_No_Light_album)",
+   "predicate": "recordLabel",
+   "object": "Crucial_Blast",
+   "support": 14
+  },
+  {
+   "subject": "Nord_(Year_of_No_Light_album)",
+   "predicate": "recordLabel",
+   "object": "E-Vinyl",
+   "support": 7
+  },
+  {
+   "subject": "Nord_(Year_of_No_Light_album)",
+   "predicate": "releaseDate",
+   "object": "2006-09-06",
+   "support": 22
+  },
+  {
+   "subject": "Nord_(Year_of_No_Light_album)",
+   "predicate": "runtime",
+   "object": "58.41",
+   "support": 6
+  },
+  {
+   "subject": "Nurhan_Atasoy",
+   "predicate": "award",
+   "object": "State_Award_for_Superior_Achievement",
+   "support": 7
+  },
+  {
+   "subject": "Nurhan_Atasoy",
+   "predicate": "birthDate",
+   "object": "1934-01-01",
+   "support": 15
+  },
+  {
+   "subject": "Nurhan_Atasoy",
+   "predicate": "birthPlace",
+   "object": "Reşadiye",
+   "support": 8
+  },
+  {
+   "subject": "Nurhan_Atasoy",
+   "predicate": "birthPlace",
+   "object": "Turkey",
+   "support": 18
+  },
+  {
+   "subject": "Nurhan_Atasoy",
+   "predicate": "citizenship",
+   "object": "Turkey",
+   "support": 15
+  },
+  {
+   "subject": "Nurhan_Atasoy",
+   "predicate": "nationality",
+   "object": "Turkish_people",
+   "support": 15
+  },
+  {
+   "subject": "Nurhan_Atasoy",
+   "predicate": "residence",
+   "object": "Istanbul",
+   "support": 22
+  },
+  {
+   "subject": "Nurhan_Atasoy",
+   "predicate": "residence",
+   "object": "Teşvikiye",
+   "support": 3
+  },
+  {
+   "subject": "Nurhan_Atasoy",
+   "predicate": "residence",
+   "object": "Turkey",
+   "support": 14
+  },
+  {
+   "subject": "Olga_Bondareva",
+   "predicate": "almaMater",
+   "object": "Leningrad_State_University",
+   "support": 16
+  },
+  {
+   "subject": "Olga_Bondareva",
+   "predicate": "birthDate",
+   "object": "1937-04-27",
+   "support": 18
+  },
+  {
+   "subject": "Olga_Bondareva",
+   "predicate": "birthName",
+   "object": "\"Olga Nikolaevna Bondareva\"",
+   "support": 13
+  },
+  {
+   "subject": "Olga_Bondareva",
+   "predicate": "birthPlace",
+   "object": "Leningrad,_USSR",
+   "support": 13
+  },
+  {
+   "subject": "Olga_Bondareva",
+   "predicate": "deathDate",
+   "object": "1991-12-09",
+   "support": 8
+  },
+  {
+   "subject": "Olga_Bondareva",
+   "predicate": "deathPlace",
+   "object": "Saint_Petersburg",
+   "support": 20
+  },
+  {
+   "subject": "Olga_Bondareva",
+   "predicate": "knownFor",
+   "object": "Bondareva–Shapley_theorem",
+   "support": 15
+  },
+  {
+   "subject": "Olga_Bondareva",
+   "predicate": "professionalField",
+   "object": "Economics",
+   "support": 10
+  },
+  {
+   "subject": "Olga_Bondareva",
+   "predicate": "professionalField",
+   "object": "Mathematics",
+   "support": 7
+  },
+  {
+   "subject": "Petah_Tikva",
+   "predicate": "country",
+   "object": "Israel",
+   "support": 2
+  },
+  {
+   "subject": "Petah_Tikva",
+   "predicate": "leader",
+   "object": "Itzik_Braverman",
+   "support": 2
+  },
+  {
+   "subject": "Petah_Tikva",
+   "predicate": "meaning",
+   "object": "\"Opening of hope\"",
+   "support": 2
+  },
+  {
+   "subject": "Philippines",
+   "predicate": "foundingDate",
+   "object": "1898-06-12",
+   "support": 1
+  },
+  {
+   "subject": "Philippines",
+   "predicate": "leader",
+   "object": "Aquilino_Pimentel_III",
+   "support": 1
+  },
+  {
+   "subject": "Philippines",
+   "predicate": "leader",
+   "object": "Leni_Robredo",
+   "support": 1
+  },
+  {
+   "subject": "Philippines",
+   "predicate": "leader",
+   "object": "Rodrigo_Duterte",
+   "support": 1
+  },
+  {
+   "subject": "Piotr_Hallmann",
+   "predicate": "birthDate",
+   "object": "1987-08-25",
+   "support": 8
+  },
+  {
+   "subject": "Piotr_Hallmann",
+   "predicate": "birthPlace",
+   "object": "Gdynia,_Poland",
+   "support": 11
+  },
+  {
+   "subject": "Piotr_Hallmann",
+   "predicate": "height",
+   "object": "175.26",
+   "support": 9
+  },
+  {
+   "subject": "Piotr_Hallmann",
+   "predicate": "weight",
+   "object": "70.308",
+   "support": 10
+  },
+  {
+   "subject": "Polydor_Records",
+   "predicate": "distributingLabel",
+   "object": "Interscope_Geffen_A&M",
+   "support": 1
+  },
+  {
+   "subject": "Polydor_Records",
+   "predicate": "location",
+   "object": "London",
+   "support": 2
+  },
+  {
+   "subject": "Polydor_Records",
+   "predicate": "parentCompany",
+   "object": "Universal_Music_Group",
+   "support": 1
+  },
+  {
+   "subject": "Pontiac",
+   "predicate": "extinctionDate",
+   "object": "2010-10-31",
+   "support": 1
+  },
+  {
+   "subject": "Pontiac",
+   "predicate": "foundationPlace",
+   "object": "United_States",
+   "support": 1
+  },
+  {
+   "subject": "Pontiac",
+   "predicate": "parentCompany",
+   "object": "General_Motors",
+   "support": 2
+  },
+  {
+   "subject": "Pontiac",
+   "predicate": "product",
+   "object": "Automobile",
+   "support": 1
+  },
+  {
+   "subject": "Pontiac",
+   "predicate": "successor",
+   "object": "Buick",
+   "support": 3
+  },
+  {
+   "subject": "Pontiac_Rageous",
+   "predicate": "assembly",
+   "object": "Detroit",
+   "support": 10
+  },
+  {
+   "subject": "Pontiac_Rageous",
+   "predicate": "assembly",
+   "object": "Michigan",
+   "support": 14
+  },
+  {
+   "subject": "Pontiac_Rageous",
+   "predicate": "bodyStyle",
+   "object": "Coupe",
+   "support": 9
+  },
+  {
+   "subject": "Pontiac_Rageous",
+   "predicate": "manufacturer",
+   "object": "Pontiac",
+   "support": 11
+  },
+  {
+   "subject": "Pontiac_Rageous",
+   "predicate": "productionEndYear",
+   "object": "1997",
+   "support": 10
+  },
+  {
+   "subject": "Pontiac_Rageous",
+   "predicate": "productionStartYear",
+   "object": "1997",
+   "support": 12
+  },
+  {
+   "subject": "Pop_rock",
+   "predicate": "musicFusionGenre",
+   "object": "Baroque_pop",
+   "support": 2
+  },
+  {
+   "subject": "Pop_rock",
+   "predicate": "musicSubgenre",
+   "object": "Indie_pop",
+   "support": 1
+  },
+  {
+   "subject": "Pop_rock",
+   "predicate": "stylisticOrigin",
+   "object": "Rock_music",
+   "support": 2
+  },
+  {
+   "subject": "Post-metal",
+   "predicate": "instrument",
+   "object": "Synthesizer",
+   "support": 2
+  },
+  {
+   "subject": "Punk_blues",
+   "predicate": "instrument",
+   "object": "Drum_kit",
+   "support": 2
+  },
+  {
+   "subject": "Punk_blues",
+   "predicate": "stylisticOrigin",
+   "object": "Garage_rock",
+   "support": 3
+  },
+  {
+   "subject": "Quezon_City",
+   "predicate": "leaderParty",
+   "object": "Liberal_Party_(Philippines)",
+   "support": 1
+  },
+  {
+   "subject": "Ray_Griggs_(director)",
+   "predicate": "birthYear",
+   "object": "1974",
+   "support": 2
+  },
+  {
+   "subject": "Reggae",
+   "predicate": "derivative",
+   "object": "Hip_hop_music",
+   "support": 1
+  },
+  {
+   "subject": "Reggae",
+   "predicate": "stylisticOrigin",
+   "object": "Rhythm_and_Blues",
+   "support": 2
+  },
+  {
+   "subject": "Reggae",
+   "predicate": "stylisticOrigin",
+   "object": "Ska",
+   "support": 1
+  },
+  {
+   "subject": "Reşadiye",
+   "predicate": "country",
+   "object": "Turkey",
+   "support": 2
+  },
+  {
+   "subject": "Reşadiye",
+   "predicate": "isPartOf",
+   "object": "Tokat_Province",
+   "support": 2
+  },
+  {
+   "subject": "Roadside_Attractions",
+   "predicate": "foundingYear",
+   "object": "2003-01-01",
+   "support": 2
+  },
+  {
+   "subject": "Rock_music",
+   "predicate": "musicFusionGenre",
+   "object": "Noise_rock",
+   "support": 1
+  },
+  {
+   "subject": "Rock_music",
+   "predicate": "musicSubgenre",
+   "object": "Proto-punk",
+   "support": 2
+  },
+  {
+   "subject": "Saint_Petersburg",
+   "predicate": "areaTotal",
+   "object": "1439.0",
+   "support": 2
+  },
+  {
+   "subject": "Saint_Petersburg",
+   "predicate": "country",
+   "object": "Russia",
+   "support": 1
+  },
+  {
+   "subject": "Saint_Petersburg",
+   "predicate": "foundingDate",
+   "object": "1703-05-27",
+   "support": 7
+  },
+  {
+   "subject": "Saint_Petersburg",
+   "predicate": "leader",
+   "object": "Georgy_Poltavchenko",
+   "support": 2
+  },
+  {
+   "subject": "Saint_Petersburg",
+   "predicate": "leaderTitle",
+   "object": "Governor",
+   "support": 2
+  },
+  {
+   "subject": "San_Francisco",
+   "predicate": "areaCode",
+   "object": "628",
+   "support": 2
+  },
+  {
+   "subject": "San_Francisco",
+   "predicate": "leader",
+   "object": "Ed_Lee_(politician)",
+   "support": 2
+  },
+  {
+   "subject": "San_Francisco",
+   "predicate": "timeZone",
+   "object": "Pacific_Time_Zone",
+   "support": 1
+  },
+  {
+   "subject": "San_Francisco",
+   "predicate": "utcOffset",
+   "object": "&minus;7",
+   "support": 2
+  },
+  {
+   "subject": "Shenzhou_10",
+   "predicate": "cosparId",
+   "object": "2013-029A",
+   "support": 2
+  },
+  {
+   "subject": "Shenzhou_6",
+   "predicate": "cosparId",
+   "object": "2005-040A",
+   "support": 1
+  },
+  {
+   "subject": "Sludge_metal",
+   "predicate": "instrument",
+   "object": "Singing",
+   "support": 2
+  },
+  {
+   "subject": "Sludge_metal",
+   "predicate": "musicSubgenre",
+   "object": "Southern_sludge",
+   "support": 3
+  },
+  {
+   "subject": "Sludge_metal",
+   "predicate": "musicSubgenre",
+   "object": "Stoner_sludge",
+   "support": 2
+  },
+  {
+   "subject": "Sludge_metal",
+   "predicate": "stylisticOrigin",
+   "object": "Hardcore_punk",
+   "support": 1
+  },
+  {
+   "subject": "Sony_Music_Entertainment",
+   "predicate": "owner",
+   "object": "Sony_Corporation",
+   "support": 1
+  },
+  {
+   "subject": "Squeeze_(The_Velvet_Underground_album)",
+   "predicate": "followedBy",
+   "object": "1969:_The_Velvet_Underground_Live",
+   "support": 2
+  },
+  {
+   "subject": "Squeeze_(The_Velvet_Underground_album)",
+   "predicate": "genre",
+   "object": "Rock_music",
+   "support": 1
+  },
+  {
+   "subject": "Squeeze_(The_Velvet_Underground_album)",
+   "predicate": "precededBy",
+   "object": "Andy_Warhol's_Velvet_Underground_Featuring_Nico",
+   "support": 3
+  },
+  {
+   "subject": "Squeeze_(The_Velvet_Underground_album)",
+   "predicate": "producer",
+   "object": "The_Velvet_Underground",
+   "support": 1
+  },
+  {
+   "subject": "Stargate_(production_team)",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Benny_Blanco",
+   "support": 1
+  },
+  {
+   "subject": "Stargate_(production_team)",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Michael_Jackson",
+   "support": 1
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "budget",
+   "object": "2000000.0",
+   "support": 7
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "director",
+   "object": "Ray_Griggs_(director)",
+   "support": 9
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "distributor",
+   "object": "Lionsgate",
+   "support": 16
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "distributor",
+   "object": "Roadside_Attractions",
+   "support": 17
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "editing",
+   "object": "Stacy_Katzman",
+   "support": 11
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "gross",
+   "object": "30955.0",
+   "support": 7
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "language",
+   "object": "English_language",
+   "support": 14
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "runtime",
+   "object": "98.0",
+   "support": 17
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "starring",
+   "object": "Adam_West",
+   "support": 6
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "starring",
+   "object": "Danielle_Harris",
+   "support": 2
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "starring",
+   "object": "Justin_Whalin",
+   "support": 6
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "starring",
+   "object": "Michael_Rooker",
+   "support": 22
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "starring",
+   "object": "Tom_Lister,_Jr.",
+   "support": 3
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "starring",
+   "object": "Tom_Sizemore",
+   "support": 18
+  },
+  {
+   "subject": "Super_Capers",
+   "predicate": "writer",
+   "object": "Ray_Griggs_(director)",
+   "support": 13
+  },
+  {
+   "subject": "Swords,_Dublin",
+   "predicate": "isPartOf",
+   "object": "Leinster",
+   "support": 1
+  },
+  {
+   "subject": "Swords,_Dublin",
+   "predicate": "leaderTitle",
+   "object": "\"County Manager\"",
+   "support": 1
+  },
+  {
+   "subject": "Take_It_Off!",
+   "predicate": "followedBy",
+   "object": "'Til_Death_Do_Us_Part_(EP)",
+   "support": 2
+  },
+  {
+   "subject": "Take_It_Off!",
+   "predicate": "genre",
+   "object": "Noise_rock",
+   "support": 1
+  },
+  {
+   "subject": "Take_It_Off!",
+   "predicate": "precededBy",
+   "object": "Turn_Me_On_(album)",
+   "support": 1
+  },
+  {
+   "subject": "Take_It_Off!",
+   "predicate": "producer",
+   "object": "The_Honeymoon_Killers_(American_band)",
+   "support": 2
+  },
+  {
+   "subject": "Take_It_Off!",
+   "predicate": "producer",
+   "object": "Wharton_Tiers",
+   "support": 1
+  },
+  {
+   "subject": "Terence_Rattigan",
+   "predicate": "birthDate",
+   "object": "1911-01-01",
+   "support": 2
+  },
+  {
+   "subject": "Terence_Rattigan",
+   "predicate": "deathDate",
+   "object": "1977-11-30",
+   "support": 2
+  },
+  {
+   "subject": "Terence_Rattigan",
+   "predicate": "deathYear",
+   "object": "1977-01-01",
+   "support": 2
+  },
+  {
+   "subject": "Terence_Rattigan",
+   "predicate": "imdbId",
+   "object": "0711905",
+   "support": 1
+  },
+  {
+   "subject": "The_Fellowship_of_the_Ring",
+   "predicate": "author",
+   "object": "J._R._R._Tolkien",
+   "support": 16
+  },
+  {
+   "subject": "The_Fellowship_of_the_Ring",
+   "predicate": "followedBy",
+   "object": "The_Two_Towers",
+   "support": 16
+  },
+  {
+   "subject": "The_Fellowship_of_the_Ring",
+   "predicate": "literaryGenre",
+   "object": "Fantasy_(genre)",
+   "support": 12
+  },
+  {
+   "subject": "The_Fellowship_of_the_Ring",
+   "predicate": "precededBy",
+   "object": "The_Hobbit",
+   "support": 8
+  },
+  {
+   "subject": "The_Fellowship_of_the_Ring",
+   "predicate": "publisher",
+   "object": "George_Allen_&_Unwin",
+   "support": 14
+  },
+  {
+   "subject": "The_Fellowship_of_the_Ring",
+   "predicate": "releaseDate",
+   "object": "1954-07-29",
+   "support": 11
+  },
+  {
+   "subject": "The_Hobbit",
+   "predicate": "followedBy",
+   "object": "The_Lord_of_the_Rings",
+   "support": 1
+  },
+  {
+   "subject": "The_Hobbit",
+   "predicate": "literaryGenre",
+   "object": "High_fantasy",
+   "support": 2
+  },
+  {
+   "subject": "The_Hobbit",
+   "predicate": "literaryGenre",
+   "object": "Juvenile_fantasy",
+   "support": 2
+  },
+  {
+   "subject": "The_Hobbit",
+   "predicate": "releaseDate",
+   "object": "1937-09-21",
+   "support": 1
+  },
+  {
+   "subject": "The_Honeymoon_Killers_(American_band)",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Pussy_Galore_(band)",
+   "support": 1
+  },
+  {
+   "subject": "The_Honeymoon_Killers_(American_band)",
+   "predicate": "genre",
+   "object": "Noise_rock",
+   "support": 2
+  },
+  {
+   "subject": "The_Two_Towers",
+   "predicate": "author",
+   "object": "J._R._R._Tolkien",
+   "support": 1
+  },
+  {
+   "subject": "The_Two_Towers",
+   "predicate": "followedBy",
+   "object": "The_Return_of_the_King",
+   "support": 1
+  },
+  {
+   "subject": "The_Two_Towers",
+   "predicate": "precededBy",
+   "object": "The_Fellowship_of_the_Ring",
+   "support": 1
+  },
+  {
+   "subject": "The_Two_Towers",
+   "predicate": "publisher",
+   "object": "George_Allen_&_Unwin",
+   "support": 2
+  },
+  {
+   "subject": "The_Velvet_Underground",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Theatre_of_Eternal_Music",
+   "support": 2
+  },
+  {
+   "subject": "The_Velvet_Underground",
+   "predicate": "formerBandMember",
+   "object": "Lou_Reed",
+   "support": 2
+  },
+  {
+   "subject": "The_Velvet_Underground",
+   "predicate": "genre",
+   "object": "Proto-punk",
+   "support": 3
+  },
+  {
+   "subject": "Thurleigh",
+   "predicate": "areaCode",
+   "object": "01234",
+   "support": 1
+  },
+  {
+   "subject": "Thurleigh",
+   "predicate": "ceremonialCounty",
+   "object": "Bedfordshire",
+   "support": 1
+  },
+  {
+   "subject": "Thurleigh",
+   "predicate": "country",
+   "object": "United_Kingdom",
+   "support": 2
+  },
+  {
+   "subject": "Thurleigh",
+   "predicate": "postalCode",
+   "object": "MK44",
+   "support": 4
+  },
+  {
+   "subject": "Tokat",
+   "predicate": "areaCode",
+   "object": "\"+90 356\"",
+   "support": 1
+  },
+  {
+   "subject": "Tokat",
+   "predicate": "country",
+   "object": "Turkey",
+   "support": 1
+  },
+  {
+   "subject": "Tom_Sizemore",
+   "predicate": "activeYearsStartYear",
+   "object": "1989-01-01",
+   "support": 3
+  },
+  {
+   "subject": "Tom_Sizemore",
+   "predicate": "occupation",
+   "object": "Actor",
+   "support": 1
+  },
+  {
+   "subject": "Tom_Sizemore",
+   "predicate": "spouse",
+   "object": "Maeve_Quinlan",
+   "support": 1
+  },
+  {
+   "subject": "Train_(band)",
+   "predicate": "formerBandMember",
+   "object": "Charlie_Colin",
+   "support": 2
+  },
+  {
+   "subject": "Train_(band)",
+   "predicate": "formerBandMember",
+   "object": "Johnny_Colt",
+   "support": 1
+  },
+  {
+   "subject": "Train_(band)",
+   "predicate": "genre",
+   "object": "Pop_rock",
+   "support": 2
+  },
+  {
+   "subject": "Train_(band)",
+   "predicate": "recordLabel",
+   "object": "Warner_Music_Group",
+   "support": 2
+  },
+  {
+   "subject": "Trane",
+   "predicate": "foundationPlace",
+   "object": "La_Crosse,_Wisconsin",
+   "support": 3
+  },
+  {
+   "subject": "Trane",
+   "predicate": "foundingDate",
+   "object": "1913-01-01",
+   "support": 4
+  },
+  {
+   "subject": "Trane",
+   "predicate": "industry",
+   "object": "Building_materials",
+   "support": 4
+  },
+  {
+   "subject": "Trane",
+   "predicate": "location",
+   "object": "Ireland",
+   "support": 1
+  },
+  {
+   "subject": "Trane",
+   "predicate": "location",
+   "object": "Swords,_Dublin",
+   "support": 2
+  },
+  {
+   "subject": "Trane",
+   "predicate": "netIncome",
+   "object": "556300000",
+   "support": 1
+  },
+  {
+   "subject": "Trane",
+   "predicate": "numberOfEmployees",
+   "object": "29000",
+   "support": 1
+  },
+  {
+   "subject": "Trane",
+   "predicate": "operatingIncome",
+   "object": "875400000",
+   "support": 3
+  },
+  {
+   "subject": "Trane",
+   "predicate": "product",
+   "object": "HVAC",
+   "support": 1
+  },
+  {
+   "subject": "Trane",
+   "predicate": "revenue",
+   "object": "10264000000",
+   "support": 2
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "areaTotal",
+   "object": "783356.0",
+   "support": 3
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "capital",
+   "object": "Ankara",
+   "support": 2
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "currency",
+   "object": "Turkish_lira",
+   "support": 1
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "demonym",
+   "object": "Turk",
+   "support": 2
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "governmentType",
+   "object": "Unitary_state",
+   "support": 3
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "language",
+   "object": "Turkish_language",
+   "support": 2
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "leader",
+   "object": "Binali_Yıldırım",
+   "support": 2
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "leader",
+   "object": "Recep_Tayyip_Erdoğan",
+   "support": 2
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "leaderTitle",
+   "object": "President",
+   "support": 1
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "leaderTitle",
+   "object": "\"Prime Minister\"",
+   "support": 2
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "longName",
+   "object": "\"Republic of Turkey\"",
+   "support": 2
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "officialLanguage",
+   "object": "Turkish_language",
+   "support": 3
+  },
+  {
+   "subject": "Turkey",
+   "predicate": "percentageOfAreaWater",
+   "object": "1.3",
+   "support": 2
+  },
+  {
+   "subject": "Turkish_people",
+   "predicate": "language",
+   "object": "Turkish_language",
+   "support": 1
+  },
+  {
+   "subject": "Turkish_people",
+   "predicate": "religion",
+   "object": "Irreligion",
+   "support": 2
+  },
+  {
+   "subject": "Turn_Me_On_(album)",
+   "predicate": "artist",
+   "object": "The_Honeymoon_Killers_(American_band)",
+   "support": 12
+  },
+  {
+   "subject": "Turn_Me_On_(album)",
+   "predicate": "followedBy",
+   "object": "Take_It_Off!",
+   "support": 6
+  },
+  {
+   "subject": "Turn_Me_On_(album)",
+   "predicate": "genre",
+   "object": "Noise_rock",
+   "support": 12
+  },
+  {
+   "subject": "Turn_Me_On_(album)",
+   "predicate": "genre",
+   "object": "Punk_blues",
+   "support": 19
+  },
+  {
+   "subject": "Turn_Me_On_(album)",
+   "predicate": "precededBy",
+   "object": "Let_It_Breed",
+   "support": 10
+  },
+  {
+   "subject": "Turn_Me_On_(album)",
+   "predicate": "producer",
+   "object": "The_Honeymoon_Killers_(American_band)",
+   "support": 15
+  },
+  {
+   "subject": "Turn_Me_On_(album)",
+   "predicate": "producer",
+   "object": "Wharton_Tiers",
+   "support": 8
+  },
+  {
+   "subject": "Turn_Me_On_(album)",
+   "predicate": "runtime",
+   "object": "35.1",
+   "support": 16
+  },
+  {
+   "subject": "Twilight_(band)",
+   "predicate": "genre",
+   "object": "Black_metal",
+   "support": 1
+  },
+  {
+   "subject": "United_States",
+   "predicate": "areaTotal",
+   "object": "9833520000000.0",
+   "support": 3
+  },
+  {
+   "subject": "United_States",
+   "predicate": "capital",
+   "object": "Washington,_D.C.",
+   "support": 1
+  },
+  {
+   "subject": "United_States",
+   "predicate": "demonym",
+   "object": "American",
+   "support": 1
+  },
+  {
+   "subject": "United_States",
+   "predicate": "ethnicGroup",
+   "object": "African_Americans",
+   "support": 8
+  },
+  {
+   "subject": "United_States",
+   "predicate": "governmentType",
+   "object": "Federalism",
+   "support": 1
+  },
+  {
+   "subject": "United_States",
+   "predicate": "language",
+   "object": "English_language",
+   "support": 2
+  },
+  {
+   "subject": "United_States",
+   "predicate": "leader",
+   "object": "Joe_Biden",
+   "support": 1
+  },
+  {
+   "subject": "United_States",
+   "predicate": "leader",
+   "object": "John_Roberts",
+   "support": 3
+  },
+  {
+   "subject": "United_States",
+   "predicate": "leader",
+   "object": "Paul_Ryan",
+   "support": 1
+  },
+  {
+   "subject": "United_States",
+   "predicate": "leaderTitle",
+   "object": "\"Vice President\"",
+   "support": 3
+  },
+  {
+   "subject": "United_States",
+   "predicate": "longName",
+   "object": "United States of America",
+   "support": 1
+  },
+  {
+   "subject": "United_States",
+   "predicate": "motto",
+   "object": "\"In God we trust\"",
+   "support": 3
+  },
+  {
+   "subject": "United_States",
+   "predicate": "populationTotal",
+   "object": "324720797",
+   "support": 1
+  },
+  {
+   "subject": "United_States_Air_Force",
+   "predicate": "transportAircraft",
+   "object": "Boeing_C-17_Globemaster_III",
+   "support": 1
+  },
+  {
+   "subject": "Universal_Music_Group",
+   "predicate": "keyPerson",
+   "object": "Lucian_Grainge",
+   "support": 3
+  },
+  {
+   "subject": "Universal_Music_Group",
+   "predicate": "location",
+   "object": "Santa_Monica,_California",
+   "support": 1
+  },
+  {
+   "subject": "Universal_Music_Group",
+   "predicate": "parentCompany",
+   "object": "Vivendi",
+   "support": 1
+  },
+  {
+   "subject": "University_of_Burgundy",
+   "predicate": "campus",
+   "object": "Dijon",
+   "support": 19
+  },
+  {
+   "subject": "University_of_Burgundy",
+   "predicate": "city",
+   "object": "Dijon",
+   "support": 14
+  },
+  {
+   "subject": "University_of_Burgundy",
+   "predicate": "country",
+   "object": "France",
+   "support": 10
+  },
+  {
+   "subject": "University_of_Burgundy",
+   "predicate": "numberOfDoctoralStudents",
+   "object": "1299",
+   "support": 18
+  },
+  {
+   "subject": "University_of_Burgundy",
+   "predicate": "numberOfPostgraduateStudents",
+   "object": "9400",
+   "support": 10
+  },
+  {
+   "subject": "University_of_Burgundy",
+   "predicate": "numberOfStudents",
+   "object": "27400",
+   "support": 18
+  },
+  {
+   "subject": "University_of_Burgundy",
+   "predicate": "numberOfUndergraduateStudents",
+   "object": "16800",
+   "support": 14
+  },
+  {
+   "subject": "University_of_Burgundy",
+   "predicate": "staff",
+   "object": "2900",
+   "support": 18
+  },
+  {
+   "subject": "University_of_Cambridge",
+   "predicate": "affiliation",
+   "object": "League_of_European_Research_Universities",
+   "support": 1
+  },
+  {
+   "subject": "University_of_Cambridge",
+   "predicate": "chancellor",
+   "object": "David_Sainsbury,_Baron_Sainsbury_of_Turville",
+   "support": 4
+  },
+  {
+   "subject": "University_of_Cambridge",
+   "predicate": "country",
+   "object": "England",
+   "support": 1
+  },
+  {
+   "subject": "University_of_Cambridge",
+   "predicate": "type",
+   "object": "Research_university",
+   "support": 1
+  },
+  {
+   "subject": "University_of_Cambridge",
+   "predicate": "viceChancellor",
+   "object": "Leszek_Borysiewicz",
+   "support": 2
+  },
+  {
+   "subject": "Virginia",
+   "predicate": "country",
+   "object": "United_States",
+   "support": 1
+  },
+  {
+   "subject": "Visvesvaraya_Technological_University",
+   "predicate": "city",
+   "object": "Belgaum",
+   "support": 3
+  },
+  {
+   "subject": "Wharton_Tiers",
+   "predicate": "birthDate",
+   "object": "1953-01-01",
+   "support": 2
+  },
+  {
+   "subject": "Year_of_No_Light",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Altar_of_Plagues",
+   "support": 2
+  },
+  {
+   "subject": "Year_of_No_Light",
+   "predicate": "associatedBand/associatedMusicalArtist",
+   "object": "Monarch_(band)",
+   "support": 2
+  },
+  {
+   "subject": "Zaoyang",
+   "predicate": "isPartOf",
+   "object": "Hubei",
+   "support": 4
+  },
+  {
+   "subject": "Zaoyang",
+   "predicate": "isPartOf",
+   "object": "Xiangyang",
+   "support": 3
+  },
+  {
+   "subject": "Zaoyang",
+   "predicate": "utcOffset",
+   "object": "+8",
+   "support": 2
+  }
+ ]
+}
