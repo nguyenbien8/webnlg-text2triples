@@ -698,7 +698,7 @@ from the SFT adapter and runs 300 steps (1.1 GPU-hours); the adapter selected on
 validation (step 50) raises test micro-F1 to \textbf{46.6\%} (+2.9). Both precision
 (+3.3) and recall (+2.3) improve, exact-set accuracy rises from 25.1 to 28.2\%, and the
 gain is largest on unseen categories (19.1$\rightarrow$22.9\%). The training signal is
-sparse: the SFT policy already scores 0.95 F1 on its own training prompts, so in 72\%
+sparse: the SFT policy already scores 0.95 F1 on its own training prompts, so in 73\%
 of the groups all four samples receive the same reward and contribute no gradient
 (Fig.~\ref{fig:loss_llm}). Validation F1 changes by less than one point during RL
 (92.7$\rightarrow$93.4\%), so the test gain should be read with the single-seed
@@ -855,8 +855,9 @@ completely missing triples by 9\% (1,546$\rightarrow$1,400) and over-generation 
 symmetrically, unlike token-level likelihood.
 
 \textbf{Format errors.} Format is the easiest part of the task. Every trained
-system produces parsable output for at least 99\% of the texts: 0.17--1.0\% of the
-outputs are unparsable for the Transformers, 0.56\% for Qwen-SFT and 0.51\% after
+system produces parsable output for about 99\% of the texts or more: with beam search
+0.22--1.0\% of the outputs are unparsable for the Transformers (at most 2.6\% with
+greedy decoding), 0.56\% for Qwen-SFT and 0.51\% after
 GRPO. The rare failures share two patterns: a line with two or four fields instead of
 three (a qualifier appended as an extra field, e.g.\
 \texttt{Nord | album | "\ldots" | label | \ldots}, or a predicate without an object),
