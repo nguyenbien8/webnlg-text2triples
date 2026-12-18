@@ -263,7 +263,7 @@ a 37k vocabulary).
 \draw[->] (dsa)--(dln1); \draw[->] (dln1)--(dca); \draw[->] (dca)--(dln2);
 \draw[->] (dln2)--(dff); \draw[->] (dff)--(dln3); \draw[->] (dln3)--(proj); \draw[->] (proj)--(soft);
 \coordinate (mid) at ($(eln2.east)!0.5!(dca.west)$);
-\draw[->, thick] (eln2.north) -- ++(0,2.5mm) -| node[pos=0.25, above, font=\tiny] {memory}
+\draw[->, thick] (eln2.north) -- ($(eln2.north |- encbox.north)+(0,4mm)$) -| node[pos=0.25, above=0.6mm, font=\tiny] {memory}
   (mid |- dca.west) -- (dca.west);
 \end{tikzpicture}
 \caption{Block diagram of the implemented Transformer encoder--decoder (baseline,
