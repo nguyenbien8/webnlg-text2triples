@@ -119,13 +119,15 @@ def table_breakdown(res, out):
 \label{{tab:breakdown}}
 \scriptsize
 \setlength{{\tabcolsep}}{{3pt}}
-\begin{{tabular}}{{lcccc}}
+\begin{{adjustbox}}{{max width=\columnwidth}}
+\begin{{tabular}}{{l{'c' * len(MAIN)}}}
 \toprule
 Subset & {head} \\
 \midrule
 {chr(10).join(lines)}
 \bottomrule
 \end{{tabular}}
+\end{{adjustbox}}
 \end{{table}}
 """)
 
@@ -150,13 +152,15 @@ def table_predicates(res, out, k=15):
 \label{{tab:predicates}}
 \scriptsize
 \setlength{{\tabcolsep}}{{3pt}}
-\begin{{tabular}}{{lcccc}}
+\begin{{adjustbox}}{{max width=\columnwidth}}
+\begin{{tabular}}{{l{'c' * len(MAIN)}}}
 \toprule
 Relation & {head} \\
 \midrule
 {chr(10).join(lines)}
 \bottomrule
 \end{{tabular}}
+\end{{adjustbox}}
 \end{{table}}
 """)
 
@@ -183,13 +187,15 @@ def table_errors(res, out):
 \label{{tab:errors}}
 \scriptsize
 \setlength{{\tabcolsep}}{{3pt}}
-\begin{{tabular}}{{lcccc}}
+\begin{{adjustbox}}{{max width=\columnwidth}}
+\begin{{tabular}}{{l{'c' * len(MAIN)}}}
 \toprule
 Error type & {head} \\
 \midrule
 {chr(10).join(lines)}
 \bottomrule
 \end{{tabular}}
+\end{{adjustbox}}
 \end{{table}}
 """)
 
@@ -257,6 +263,7 @@ def table_kg(res, out):
 \label{{tab:kg}}
 \scriptsize
 \setlength{{\tabcolsep}}{{2.5pt}}
+\begin{{adjustbox}}{{max width=\columnwidth}}
 \begin{{tabular}}{{lccccccc}}
 \toprule
 System & Triples & Unique & Ent. & Rel. & P & R & F1 \\
@@ -264,6 +271,7 @@ System & Triples & Unique & Ent. & Rel. & P & R & F1 \\
 {chr(10).join(rows)}
 \bottomrule
 \end{{tabular}}
+\end{{adjustbox}}
 \end{{table}}
 """)
 
