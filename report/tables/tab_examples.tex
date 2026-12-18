@@ -6,28 +6,28 @@
 \begin{tabular}{p{0.97\textwidth}}
 \toprule
 \textbf{Text} (Astronaut): Nie Haisheng, born on October 13, 1964, worked as a fighter pilot. \\
-\textbf{Gold}: \texttt{Nie\_Haisheng | birthDate | 1964-10-13\\ Nie\_Haisheng | occupation | Fighter\_pilot} \\
-\textbf{TF-base} $\times$: \texttt{William\_Anders | birthDate | "1933-10-17"\\ William\_Anders | occupation | Fighter\_pilot} \\
-\textbf{TF-impr.} $\times$: \texttt{N.\_R.\_Pogson | birthDate | 1989-10-23\\ N.\_R.\_Pogson | occupation | Fighter\_pilot\\ N.\_R.\_Pogson | birthPlace | Nottingham} \\
-\textbf{TF-copy+sub.} $\times$: \texttt{Nie\_Ha | birthDate | 1964-10-13\\ Nie\_Ha | occupation | Fighter\_pilot\\ Nie\_Ha | birthYear | 1964} \\
-\textbf{Qwen-SFT} \checkmark: \texttt{Nie\_Haisheng | occupation | Fighter\_pilot\\ Nie\_Haisheng | birthDate | 1964-10-13} \\
-\textbf{Qwen-GRPO} \checkmark: \texttt{Nie\_Haisheng | occupation | Fighter\_pilot\\ Nie\_Haisheng | birthDate | 1964-10-13} \\
+\textbf{Gold}: \texttt{Nie\_Haisheng | birthDate | 1964-10-13\newline Nie\_Haisheng | occupation | Fighter\_pilot} \\
+\textbf{TF-base} $\times$: \texttt{William\_Anders | birthDate | "1933-10-17"\newline William\_Anders | occupation | Fighter\_pilot} \\
+\textbf{TF-impr.} $\times$: \texttt{N.\_R.\_Pogson | birthDate | 1989-10-23\newline N.\_R.\_Pogson | occupation | Fighter\_pilot\newline N.\_R.\_Pogson | birthPlace | Nottingham} \\
+\textbf{TF-copy+sub.} $\times$: \texttt{Nie\_Ha | birthDate | 1964-10-13\newline Nie\_Ha | occupation | Fighter\_pilot\newline Nie\_Ha | birthYear | 1964} \\
+\textbf{Qwen-SFT} \checkmark: \texttt{Nie\_Haisheng | occupation | Fighter\_pilot\newline Nie\_Haisheng | birthDate | 1964-10-13} \\
+\textbf{Qwen-GRPO} \checkmark: \texttt{Nie\_Haisheng | occupation | Fighter\_pilot\newline Nie\_Haisheng | birthDate | 1964-10-13} \\
 \midrule
 \textbf{Text} (SportsTeam): Estádio Municipal Coaracy da Mata Fonseca is the name of the ground of Agremiação Sportiva Arapiraquense in Arapiraca. Agremiação Sportiva Arapiraquense, nicknamed "Alvinegro", lay in the Campeonato Brasileiro Série C league from Brazil. \\
-\textbf{Gold}: \texttt{Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca | location | Arapiraca\\ Agremiação\_Sportiva\_Arapiraquense | league | Campeonato\_Brasileiro\_Série\_C\\ Campeonato\_Brasileiro\_Série\_C | country | Brazil\\ Agremiação\_Sportiva\_Arapiraquense | nickname | "''Alvinegro"\\ Agremiação\_Sportiva\_Arapiraquense | ground | Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca} \\
-\textbf{TF-base} $\times$: \texttt{Agremiação\_Sportiva\_Arapiraquense | league | Campeonato\_Brasileiro\_Série\_C\\ Agremiação\_Sportiva\_Arapiraquense | ground | Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca\\ Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca | location | Arapiraca} \\
-\textbf{TF-impr.} $\times$: \texttt{Agremiação\_Sportiva\_Arapiraquense | league | Campeonato\_Brasileiro\_Série\_C\\ Agremiação\_Sportiva\_Arapiraquense | ground | Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca\\ Campeonato\_Brasileiro\_Série\_C | country | Brazil\\ Campeonato\_Brasileiro\_Série\_C | champions | Vila\_Nova\_Futebol\_Clube} \\
-\textbf{TF-copy+sub.} $\times$: \texttt{Agremiação\_Sportiva\_Arapiraquense | ground | Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca\\ Agremiação\_Sportiva\_Arapiraquense | league | Campeonato\_Brasileiro\_Série\_C\\ Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca | location | Brazil\\ Campeonato\_Brasileiro\_Série\_C | country | Brazil} \\
-\textbf{Qwen-SFT} \checkmark: \texttt{Agremiação\_Sportiva\_Arapiraquense | nickname | "''Alvinegro"\\ Agremiação\_Sportiva\_Arapiraquense | league | Campeonato\_Brasileiro\_Série\_C\\ Campeonato\_Brasileiro\_Série\_C | country | Brazil\\ Agremiação\_Sportiva\_Arapiraquense | ground | Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca\\ Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca | location | Arapiraca} \\
-\textbf{Qwen-GRPO} \checkmark: \texttt{Agremiação\_Sportiva\_Arapiraquense | nickname | "''Alvinegro"\\ Agremiação\_Sportiva\_Arapiraquense | league | Campeonato\_Brasileiro\_Série\_C\\ Campeonato\_Brasileiro\_Série\_C | country | Brazil\\ Agremiação\_Sportiva\_Arapiraquense | ground | Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca\\ Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca | location | Arapiraca} \\
+\textbf{Gold}: \texttt{Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca | location | Arapiraca\newline Agremiação\_Sportiva\_Arapiraquense | league | Campeonato\_Brasileiro\_Série\_C\newline Campeonato\_Brasileiro\_Série\_C | country | Brazil\newline Agremiação\_Sportiva\_Arapiraquense | nickname | "''Alvinegro"\newline Agremiação\_Sportiva\_Arapiraquense | ground | Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca} \\
+\textbf{TF-base} $\times$: \texttt{Agremiação\_Sportiva\_Arapiraquense | league | Campeonato\_Brasileiro\_Série\_C\newline Agremiação\_Sportiva\_Arapiraquense | ground | Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca\newline Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca | location | Arapiraca} \\
+\textbf{TF-impr.} $\times$: \texttt{Agremiação\_Sportiva\_Arapiraquense | league | Campeonato\_Brasileiro\_Série\_C\newline Agremiação\_Sportiva\_Arapiraquense | ground | Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca\newline Campeonato\_Brasileiro\_Série\_C | country | Brazil\newline Campeonato\_Brasileiro\_Série\_C | champions | Vila\_Nova\_Futebol\_Clube} \\
+\textbf{TF-copy+sub.} $\times$: \texttt{Agremiação\_Sportiva\_Arapiraquense | ground | Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca\newline Agremiação\_Sportiva\_Arapiraquense | league | Campeonato\_Brasileiro\_Série\_C\newline Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca | location | Brazil\newline Campeonato\_Brasileiro\_Série\_C | country | Brazil} \\
+\textbf{Qwen-SFT} \checkmark: \texttt{Agremiação\_Sportiva\_Arapiraquense | nickname | "''Alvinegro"\newline Agremiação\_Sportiva\_Arapiraquense | league | Campeonato\_Brasileiro\_Série\_C\newline Campeonato\_Brasileiro\_Série\_C | country | Brazil\newline Agremiação\_Sportiva\_Arapiraquense | ground | Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca\newline Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca | location | Arapiraca} \\
+\textbf{Qwen-GRPO} \checkmark: \texttt{Agremiação\_Sportiva\_Arapiraquense | nickname | "''Alvinegro"\newline Agremiação\_Sportiva\_Arapiraquense | league | Campeonato\_Brasileiro\_Série\_C\newline Campeonato\_Brasileiro\_Série\_C | country | Brazil\newline Agremiação\_Sportiva\_Arapiraquense | ground | Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca\newline Estádio\_Municipal\_Coaracy\_da\_Mata\_Fonseca | location | Arapiraca} \\
 \midrule
 \textbf{Text} (Film): Super Capers was distributed by the public company Lionsgate. It was also distributed by Roadside Attractions. \\
-\textbf{Gold}: \texttt{Super\_Capers | distributor | Roadside\_Attractions\\ Lionsgate | type | Public\_company\\ Super\_Capers | distributor | Lionsgate} \\
-\textbf{TF-base} $\times$: \texttt{Batagor | dishVariation | Siomay\\ Siomay | dishVariation | Shumai} \\
-\textbf{TF-impr.} $\times$: \texttt{Marv\_Wolfman | type | S.A.\_(corporation)\\ Audi\_A1 | manufacturer | "ESA and events venue"} \\
-\textbf{TF-copy+sub.} $\times$: \texttt{Super\_Capers | type | Public\_company\\ Super\_Capers | subsidiary | Lionsgate} \\
-\textbf{Qwen-SFT} \checkmark: \texttt{Super\_Capers | distributor | Lionsgate\\ Lionsgate | type | Public\_company\\ Super\_Capers | distributor | Roadside\_Attractions} \\
-\textbf{Qwen-GRPO} \checkmark: \texttt{Super\_Capers | distributor | Lionsgate\\ Lionsgate | type | Public\_company\\ Super\_Capers | distributor | Roadside\_Attractions} \\
+\textbf{Gold}: \texttt{Super\_Capers | distributor | Roadside\_Attractions\newline Lionsgate | type | Public\_company\newline Super\_Capers | distributor | Lionsgate} \\
+\textbf{TF-base} $\times$: \texttt{Batagor | dishVariation | Siomay\newline Siomay | dishVariation | Shumai} \\
+\textbf{TF-impr.} $\times$: \texttt{Marv\_Wolfman | type | S.A.\_(corporation)\newline Audi\_A1 | manufacturer | "ESA and events venue"} \\
+\textbf{TF-copy+sub.} $\times$: \texttt{Super\_Capers | type | Public\_company\newline Super\_Capers | subsidiary | Lionsgate} \\
+\textbf{Qwen-SFT} \checkmark: \texttt{Super\_Capers | distributor | Lionsgate\newline Lionsgate | type | Public\_company\newline Super\_Capers | distributor | Roadside\_Attractions} \\
+\textbf{Qwen-GRPO} \checkmark: \texttt{Super\_Capers | distributor | Lionsgate\newline Lionsgate | type | Public\_company\newline Super\_Capers | distributor | Roadside\_Attractions} \\
 \bottomrule
 \end{tabular}
 \end{table*}

@@ -305,13 +305,15 @@ def table_examples(res, out, n=3):
     blocks = []
     for i in picks[:n]:
         r = base[i]
-        gold = r"\\ ".join(esc(t) for t in r["gold"])
+        # \newline (not \\) breaks lines inside a p-column cell without ending the table row
+        gold = r"\newline ".join(esc(t) for t in r["gold"])
         rows = [rf"\textbf{{Text}} ({esc(r['category'])}): {esc(r['text'])} \\",
                 rf"\textbf{{Gold}}: \texttt{{{gold}}} \\"]
         for l in labs:
-            p = preds[l][i]["prediction"].strip().replace("\n", r"\\ ")
+            lines_p = [x.strip() for x in preds[l][i]["prediction"].strip().split("\n") if x.strip()]
+            p = r"\newline ".join(esc(x) for x in lines_p) if lines_p else "(empty)"
             mark = r"\checkmark" if correct(l, i) else r"$\times$"
-            rows.append(rf"\textbf{{{l}}} {mark}: \texttt{{{esc(p).replace(esc(chr(92)*2), chr(92)*2) if p else '(empty)'}}} \\")
+            rows.append(rf"\textbf{{{l}}} {mark}: \texttt{{{p}}} \\")
         blocks.append("\n".join(rows))
     body = "\n\\midrule\n".join(blocks)
     write(os.path.join(out, "tab_examples.tex"), rf"""\begin{{table*}}[t]
